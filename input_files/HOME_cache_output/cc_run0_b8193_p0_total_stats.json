@@ -1,0 +1,18 @@
+{
+    "T00_discarded": 1694983,
+    "L20_hit": 11115192,
+    "L20_miss": 777401,
+    "L20_writeback": 59,
+    "L22_hit": 181422327,
+    "L22_miss": 1557211,
+    "L22_writeback": 13,
+    "L24_hit": 182178154,
+    "L24_miss": 1589276,
+    "L24_writeback": 14,
+    "L26_hit": 181161082,
+    "L26_miss": 1393776,
+    "L26_writeback": 15,
+    "L30_hit": 4502184,
+    "L30_miss": 815581,
+    "L30_writeback": 19
+}

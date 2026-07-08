@@ -1,0 +1,2001 @@
+Total adjusted IPs from CSV: 728
+Warning: The following adjusted IP addresses were not mapped to any basic block:
+  0x101a
+  0x162a
+  0x1663
+  0x9503
+  0x954a
+  0x9575
+  0x9625
+  0x9cba
+  0xe626
+  0xe71c
+  0xe745
+  0xe86c
+  0xe8be
+  0xe9dd
+  0xea58
+  0xeb25
+  0xed4f
+  0xeda7
+  0xeea6
+  0xeef8
+  0xef29
+  0xef5d
+  0xef77
+  0xefc5
+  0xefdf
+  0xf0ac
+  0xf347
+  0xf366
+  0xf39e
+  0xf3f9
+  0x10773
+  0x161df
+  0x16206
+  0x1622c
+  0x1626c
+  0x163d7
+  0x2944e
+  0x2afc3
+  0x2afed
+  0x2aff5
+  0x2b51e
+  0x2b6d2
+  0x2bbb1
+  0x3bb89
+  0x44445
+  0x44451
+  0x44504
+  0x4458b
+  0x445c1
+  0x46d3a
+  0x46d88
+  0x46e84
+  0x46fb6
+  0x4700e
+  0x47056
+  0x47086
+  0x470aa
+  0x470b6
+  0x5d3b2
+  0x69635
+  0x6965d
+  0x69e03
+  0x69eb4
+  0x89679
+  0x89690
+  0x92987
+  0x929a3
+  0x94f4a
+  0x954e9
+  0x9568f
+  0x956bb
+  0x95799
+  0x957bc
+  0x95a98
+  0x95b1d
+  0x95b52
+  0x95b62
+  0x95b72
+  0x95b82
+  0x95b92
+  0x95cb9
+  0x95e55
+  0x95ec2
+  0x961da
+  0x963e0
+  0x9640c
+  0x965a2
+  0x968f2
+  0x9692d
+  0x9696b
+  0x96aee
+  0x96b0c
+  0x96b43
+  0x96c31
+  0x96c5d
+  0x96c94
+  0x97519
+  0x97553
+  0x975d4
+  0x975ff
+  0x9762a
+  0x976ab
+  0x976d6
+  0x979fe
+  0x97a63
+  0x97aa7
+  0x97ae8
+  0x97c89
+  0x97cbd
+  0x97d25
+  0x97d59
+  0x97d8d
+  0x97dc1
+  0x97e5d
+  0x97e91
+  0x97ec5
+  0x97ef9
+  0x97f95
+  0x97ff4
+  0x9804a
+  0x9843e
+  0x98470
+  0x984c9
+  0x98502
+  0x98536
+  0x986e2
+  0x9874c
+  0x988f4
+  0x98993
+  0x98bf3
+  0x98cfc
+  0x98d98
+
+Basic Block Latency Summary:
+
+ Block 0 | Function: _init | Range: 0xd000 - 0xd000 | Average Latency: 0.00 ns | IP Count: 0
+  d000:	e9 fb 3f 0f 00       	jmp    101000 <_init_dyninst>
+
+ Block 1 | Function: _init | Range: 0xd005 - 0xd019 | Average Latency: 0.00 ns | IP Count: 0
+  d005:	83 ec 08             	sub    $0x8,%esp
+  d008:	48 8b 05 d1 9e 0d 00 	mov    0xd9ed1(%rip),%rax        # e6ee0 <__gmon_start__>
+  d00f:	48 85 c0             	test   %rax,%rax
+  d012:	74 02                	je     d016 <_init+0x16>
+  d014:	cc                   	int3
+  d015:	d0 e9                	shr    %cl
+  d017:	fb                   	sti
+  d018:	3f                   	(bad)
+  d019:	0f                   	.byte 0xf
+
+ Block 2 | Function: .plt | Range: 0xd020 - 0xd026 | Average Latency: 0.00 ns | IP Count: 0
+  d020:	ff 35 c2 95 0d 00    	push   0xd95c2(%rip)        # e65e8 <_GLOBAL_OFFSET_TABLE_+0x8>
+  d026:	f2 ff 25 c3 95 0d 00 	bnd jmp *0xd95c3(%rip)        # e65f0 <_GLOBAL_OFFSET_TABLE_+0x10>
+
+ Block 3 | Function: .plt | Range: 0xd02d - 0xd039 | Average Latency: 0.00 ns | IP Count: 0
+  d02d:	0f 1f 00             	nopl   (%rax)
+  d030:	f3 0f 1e fa          	endbr64
+  d034:	68 00 00 00 00       	push   $0x0
+  d039:	f2 e9 e1 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 4 | Function: .plt | Range: 0xd03f - 0xd049 | Average Latency: 0.00 ns | IP Count: 0
+  d03f:	90                   	nop
+  d040:	f3 0f 1e fa          	endbr64
+  d044:	68 01 00 00 00       	push   $0x1
+  d049:	f2 e9 d1 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 5 | Function: .plt | Range: 0xd04f - 0xd059 | Average Latency: 0.00 ns | IP Count: 0
+  d04f:	90                   	nop
+  d050:	f3 0f 1e fa          	endbr64
+  d054:	68 02 00 00 00       	push   $0x2
+  d059:	f2 e9 c1 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 6 | Function: .plt | Range: 0xd05f - 0xd069 | Average Latency: 0.00 ns | IP Count: 0
+  d05f:	90                   	nop
+  d060:	f3 0f 1e fa          	endbr64
+  d064:	68 03 00 00 00       	push   $0x3
+  d069:	f2 e9 b1 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 7 | Function: .plt | Range: 0xd06f - 0xd079 | Average Latency: 0.00 ns | IP Count: 0
+  d06f:	90                   	nop
+  d070:	f3 0f 1e fa          	endbr64
+  d074:	68 04 00 00 00       	push   $0x4
+  d079:	f2 e9 a1 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 8 | Function: .plt | Range: 0xd07f - 0xd089 | Average Latency: 0.00 ns | IP Count: 0
+  d07f:	90                   	nop
+  d080:	f3 0f 1e fa          	endbr64
+  d084:	68 05 00 00 00       	push   $0x5
+  d089:	f2 e9 91 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 9 | Function: .plt | Range: 0xd08f - 0xd099 | Average Latency: 0.00 ns | IP Count: 0
+  d08f:	90                   	nop
+  d090:	f3 0f 1e fa          	endbr64
+  d094:	68 06 00 00 00       	push   $0x6
+  d099:	f2 e9 81 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 10 | Function: .plt | Range: 0xd09f - 0xd0a9 | Average Latency: 0.00 ns | IP Count: 0
+  d09f:	90                   	nop
+  d0a0:	f3 0f 1e fa          	endbr64
+  d0a4:	68 07 00 00 00       	push   $0x7
+  d0a9:	f2 e9 71 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 11 | Function: .plt | Range: 0xd0af - 0xd0b9 | Average Latency: 0.00 ns | IP Count: 0
+  d0af:	90                   	nop
+  d0b0:	f3 0f 1e fa          	endbr64
+  d0b4:	68 08 00 00 00       	push   $0x8
+  d0b9:	f2 e9 61 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 12 | Function: .plt | Range: 0xd0bf - 0xd0c9 | Average Latency: 0.00 ns | IP Count: 0
+  d0bf:	90                   	nop
+  d0c0:	f3 0f 1e fa          	endbr64
+  d0c4:	68 09 00 00 00       	push   $0x9
+  d0c9:	f2 e9 51 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 13 | Function: .plt | Range: 0xd0cf - 0xd0d9 | Average Latency: 0.00 ns | IP Count: 0
+  d0cf:	90                   	nop
+  d0d0:	f3 0f 1e fa          	endbr64
+  d0d4:	68 0a 00 00 00       	push   $0xa
+  d0d9:	f2 e9 41 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 14 | Function: .plt | Range: 0xd0df - 0xd0e9 | Average Latency: 0.00 ns | IP Count: 0
+  d0df:	90                   	nop
+  d0e0:	f3 0f 1e fa          	endbr64
+  d0e4:	68 0b 00 00 00       	push   $0xb
+  d0e9:	f2 e9 31 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 15 | Function: .plt | Range: 0xd0ef - 0xd0f9 | Average Latency: 0.00 ns | IP Count: 0
+  d0ef:	90                   	nop
+  d0f0:	f3 0f 1e fa          	endbr64
+  d0f4:	68 0c 00 00 00       	push   $0xc
+  d0f9:	f2 e9 21 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 16 | Function: .plt | Range: 0xd0ff - 0xd109 | Average Latency: 0.00 ns | IP Count: 0
+  d0ff:	90                   	nop
+  d100:	f3 0f 1e fa          	endbr64
+  d104:	68 0d 00 00 00       	push   $0xd
+  d109:	f2 e9 11 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 17 | Function: .plt | Range: 0xd10f - 0xd119 | Average Latency: 0.00 ns | IP Count: 0
+  d10f:	90                   	nop
+  d110:	f3 0f 1e fa          	endbr64
+  d114:	68 0e 00 00 00       	push   $0xe
+  d119:	f2 e9 01 ff ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 18 | Function: .plt | Range: 0xd11f - 0xd129 | Average Latency: 0.00 ns | IP Count: 0
+  d11f:	90                   	nop
+  d120:	f3 0f 1e fa          	endbr64
+  d124:	68 0f 00 00 00       	push   $0xf
+  d129:	f2 e9 f1 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 19 | Function: .plt | Range: 0xd12f - 0xd139 | Average Latency: 0.00 ns | IP Count: 0
+  d12f:	90                   	nop
+  d130:	f3 0f 1e fa          	endbr64
+  d134:	68 10 00 00 00       	push   $0x10
+  d139:	f2 e9 e1 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 20 | Function: .plt | Range: 0xd13f - 0xd149 | Average Latency: 0.00 ns | IP Count: 0
+  d13f:	90                   	nop
+  d140:	f3 0f 1e fa          	endbr64
+  d144:	68 11 00 00 00       	push   $0x11
+  d149:	f2 e9 d1 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 21 | Function: .plt | Range: 0xd14f - 0xd159 | Average Latency: 0.00 ns | IP Count: 0
+  d14f:	90                   	nop
+  d150:	f3 0f 1e fa          	endbr64
+  d154:	68 12 00 00 00       	push   $0x12
+  d159:	f2 e9 c1 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 22 | Function: .plt | Range: 0xd15f - 0xd169 | Average Latency: 0.00 ns | IP Count: 0
+  d15f:	90                   	nop
+  d160:	f3 0f 1e fa          	endbr64
+  d164:	68 13 00 00 00       	push   $0x13
+  d169:	f2 e9 b1 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 23 | Function: .plt | Range: 0xd16f - 0xd179 | Average Latency: 0.00 ns | IP Count: 0
+  d16f:	90                   	nop
+  d170:	f3 0f 1e fa          	endbr64
+  d174:	68 14 00 00 00       	push   $0x14
+  d179:	f2 e9 a1 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 24 | Function: .plt | Range: 0xd17f - 0xd189 | Average Latency: 0.00 ns | IP Count: 0
+  d17f:	90                   	nop
+  d180:	f3 0f 1e fa          	endbr64
+  d184:	68 15 00 00 00       	push   $0x15
+  d189:	f2 e9 91 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 25 | Function: .plt | Range: 0xd18f - 0xd199 | Average Latency: 0.00 ns | IP Count: 0
+  d18f:	90                   	nop
+  d190:	f3 0f 1e fa          	endbr64
+  d194:	68 16 00 00 00       	push   $0x16
+  d199:	f2 e9 81 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 26 | Function: .plt | Range: 0xd19f - 0xd1a9 | Average Latency: 0.00 ns | IP Count: 0
+  d19f:	90                   	nop
+  d1a0:	f3 0f 1e fa          	endbr64
+  d1a4:	68 17 00 00 00       	push   $0x17
+  d1a9:	f2 e9 71 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 27 | Function: .plt | Range: 0xd1af - 0xd1b9 | Average Latency: 0.00 ns | IP Count: 0
+  d1af:	90                   	nop
+  d1b0:	f3 0f 1e fa          	endbr64
+  d1b4:	68 18 00 00 00       	push   $0x18
+  d1b9:	f2 e9 61 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 28 | Function: .plt | Range: 0xd1bf - 0xd1c9 | Average Latency: 0.00 ns | IP Count: 0
+  d1bf:	90                   	nop
+  d1c0:	f3 0f 1e fa          	endbr64
+  d1c4:	68 19 00 00 00       	push   $0x19
+  d1c9:	f2 e9 51 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 29 | Function: .plt | Range: 0xd1cf - 0xd1d9 | Average Latency: 0.00 ns | IP Count: 0
+  d1cf:	90                   	nop
+  d1d0:	f3 0f 1e fa          	endbr64
+  d1d4:	68 1a 00 00 00       	push   $0x1a
+  d1d9:	f2 e9 41 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 30 | Function: .plt | Range: 0xd1df - 0xd1e9 | Average Latency: 0.00 ns | IP Count: 0
+  d1df:	90                   	nop
+  d1e0:	f3 0f 1e fa          	endbr64
+  d1e4:	68 1b 00 00 00       	push   $0x1b
+  d1e9:	f2 e9 31 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 31 | Function: .plt | Range: 0xd1ef - 0xd1f9 | Average Latency: 0.00 ns | IP Count: 0
+  d1ef:	90                   	nop
+  d1f0:	f3 0f 1e fa          	endbr64
+  d1f4:	68 1c 00 00 00       	push   $0x1c
+  d1f9:	f2 e9 21 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 32 | Function: .plt | Range: 0xd1ff - 0xd209 | Average Latency: 0.00 ns | IP Count: 0
+  d1ff:	90                   	nop
+  d200:	f3 0f 1e fa          	endbr64
+  d204:	68 1d 00 00 00       	push   $0x1d
+  d209:	f2 e9 11 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 33 | Function: .plt | Range: 0xd20f - 0xd219 | Average Latency: 0.00 ns | IP Count: 0
+  d20f:	90                   	nop
+  d210:	f3 0f 1e fa          	endbr64
+  d214:	68 1e 00 00 00       	push   $0x1e
+  d219:	f2 e9 01 fe ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 34 | Function: .plt | Range: 0xd21f - 0xd229 | Average Latency: 0.00 ns | IP Count: 0
+  d21f:	90                   	nop
+  d220:	f3 0f 1e fa          	endbr64
+  d224:	68 1f 00 00 00       	push   $0x1f
+  d229:	f2 e9 f1 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 35 | Function: .plt | Range: 0xd22f - 0xd239 | Average Latency: 0.00 ns | IP Count: 0
+  d22f:	90                   	nop
+  d230:	f3 0f 1e fa          	endbr64
+  d234:	68 20 00 00 00       	push   $0x20
+  d239:	f2 e9 e1 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 36 | Function: .plt | Range: 0xd23f - 0xd249 | Average Latency: 0.00 ns | IP Count: 0
+  d23f:	90                   	nop
+  d240:	f3 0f 1e fa          	endbr64
+  d244:	68 21 00 00 00       	push   $0x21
+  d249:	f2 e9 d1 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 37 | Function: .plt | Range: 0xd24f - 0xd259 | Average Latency: 0.00 ns | IP Count: 0
+  d24f:	90                   	nop
+  d250:	f3 0f 1e fa          	endbr64
+  d254:	68 22 00 00 00       	push   $0x22
+  d259:	f2 e9 c1 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 38 | Function: .plt | Range: 0xd25f - 0xd269 | Average Latency: 0.00 ns | IP Count: 0
+  d25f:	90                   	nop
+  d260:	f3 0f 1e fa          	endbr64
+  d264:	68 23 00 00 00       	push   $0x23
+  d269:	f2 e9 b1 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 39 | Function: .plt | Range: 0xd26f - 0xd279 | Average Latency: 0.00 ns | IP Count: 0
+  d26f:	90                   	nop
+  d270:	f3 0f 1e fa          	endbr64
+  d274:	68 24 00 00 00       	push   $0x24
+  d279:	f2 e9 a1 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 40 | Function: .plt | Range: 0xd27f - 0xd289 | Average Latency: 0.00 ns | IP Count: 0
+  d27f:	90                   	nop
+  d280:	f3 0f 1e fa          	endbr64
+  d284:	68 25 00 00 00       	push   $0x25
+  d289:	f2 e9 91 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 41 | Function: .plt | Range: 0xd28f - 0xd299 | Average Latency: 0.00 ns | IP Count: 0
+  d28f:	90                   	nop
+  d290:	f3 0f 1e fa          	endbr64
+  d294:	68 26 00 00 00       	push   $0x26
+  d299:	f2 e9 81 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 42 | Function: .plt | Range: 0xd29f - 0xd2a9 | Average Latency: 0.00 ns | IP Count: 0
+  d29f:	90                   	nop
+  d2a0:	f3 0f 1e fa          	endbr64
+  d2a4:	68 27 00 00 00       	push   $0x27
+  d2a9:	f2 e9 71 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 43 | Function: .plt | Range: 0xd2af - 0xd2b9 | Average Latency: 0.00 ns | IP Count: 0
+  d2af:	90                   	nop
+  d2b0:	f3 0f 1e fa          	endbr64
+  d2b4:	68 28 00 00 00       	push   $0x28
+  d2b9:	f2 e9 61 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 44 | Function: .plt | Range: 0xd2bf - 0xd2c9 | Average Latency: 0.00 ns | IP Count: 0
+  d2bf:	90                   	nop
+  d2c0:	f3 0f 1e fa          	endbr64
+  d2c4:	68 29 00 00 00       	push   $0x29
+  d2c9:	f2 e9 51 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 45 | Function: .plt | Range: 0xd2cf - 0xd2d9 | Average Latency: 0.00 ns | IP Count: 0
+  d2cf:	90                   	nop
+  d2d0:	f3 0f 1e fa          	endbr64
+  d2d4:	68 2a 00 00 00       	push   $0x2a
+  d2d9:	f2 e9 41 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 46 | Function: .plt | Range: 0xd2df - 0xd2e9 | Average Latency: 0.00 ns | IP Count: 0
+  d2df:	90                   	nop
+  d2e0:	f3 0f 1e fa          	endbr64
+  d2e4:	68 2b 00 00 00       	push   $0x2b
+  d2e9:	f2 e9 31 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 47 | Function: .plt | Range: 0xd2ef - 0xd2f9 | Average Latency: 0.00 ns | IP Count: 0
+  d2ef:	90                   	nop
+  d2f0:	f3 0f 1e fa          	endbr64
+  d2f4:	68 2c 00 00 00       	push   $0x2c
+  d2f9:	f2 e9 21 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 48 | Function: .plt | Range: 0xd2ff - 0xd309 | Average Latency: 0.00 ns | IP Count: 0
+  d2ff:	90                   	nop
+  d300:	f3 0f 1e fa          	endbr64
+  d304:	68 2d 00 00 00       	push   $0x2d
+  d309:	f2 e9 11 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 49 | Function: .plt | Range: 0xd30f - 0xd319 | Average Latency: 0.00 ns | IP Count: 0
+  d30f:	90                   	nop
+  d310:	f3 0f 1e fa          	endbr64
+  d314:	68 2e 00 00 00       	push   $0x2e
+  d319:	f2 e9 01 fd ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 50 | Function: .plt | Range: 0xd31f - 0xd329 | Average Latency: 0.00 ns | IP Count: 0
+  d31f:	90                   	nop
+  d320:	f3 0f 1e fa          	endbr64
+  d324:	68 2f 00 00 00       	push   $0x2f
+  d329:	f2 e9 f1 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 51 | Function: .plt | Range: 0xd32f - 0xd339 | Average Latency: 0.00 ns | IP Count: 0
+  d32f:	90                   	nop
+  d330:	f3 0f 1e fa          	endbr64
+  d334:	68 30 00 00 00       	push   $0x30
+  d339:	f2 e9 e1 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 52 | Function: .plt | Range: 0xd33f - 0xd349 | Average Latency: 0.00 ns | IP Count: 0
+  d33f:	90                   	nop
+  d340:	f3 0f 1e fa          	endbr64
+  d344:	68 31 00 00 00       	push   $0x31
+  d349:	f2 e9 d1 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 53 | Function: .plt | Range: 0xd34f - 0xd359 | Average Latency: 0.00 ns | IP Count: 0
+  d34f:	90                   	nop
+  d350:	f3 0f 1e fa          	endbr64
+  d354:	68 32 00 00 00       	push   $0x32
+  d359:	f2 e9 c1 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 54 | Function: .plt | Range: 0xd35f - 0xd369 | Average Latency: 0.00 ns | IP Count: 0
+  d35f:	90                   	nop
+  d360:	f3 0f 1e fa          	endbr64
+  d364:	68 33 00 00 00       	push   $0x33
+  d369:	f2 e9 b1 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 55 | Function: .plt | Range: 0xd36f - 0xd379 | Average Latency: 0.00 ns | IP Count: 0
+  d36f:	90                   	nop
+  d370:	f3 0f 1e fa          	endbr64
+  d374:	68 34 00 00 00       	push   $0x34
+  d379:	f2 e9 a1 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 56 | Function: .plt | Range: 0xd37f - 0xd389 | Average Latency: 0.00 ns | IP Count: 0
+  d37f:	90                   	nop
+  d380:	f3 0f 1e fa          	endbr64
+  d384:	68 35 00 00 00       	push   $0x35
+  d389:	f2 e9 91 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 57 | Function: .plt | Range: 0xd38f - 0xd399 | Average Latency: 0.00 ns | IP Count: 0
+  d38f:	90                   	nop
+  d390:	f3 0f 1e fa          	endbr64
+  d394:	68 36 00 00 00       	push   $0x36
+  d399:	f2 e9 81 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 58 | Function: .plt | Range: 0xd39f - 0xd3a9 | Average Latency: 0.00 ns | IP Count: 0
+  d39f:	90                   	nop
+  d3a0:	f3 0f 1e fa          	endbr64
+  d3a4:	68 37 00 00 00       	push   $0x37
+  d3a9:	f2 e9 71 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 59 | Function: .plt | Range: 0xd3af - 0xd3b9 | Average Latency: 0.00 ns | IP Count: 0
+  d3af:	90                   	nop
+  d3b0:	f3 0f 1e fa          	endbr64
+  d3b4:	68 38 00 00 00       	push   $0x38
+  d3b9:	f2 e9 61 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 60 | Function: .plt | Range: 0xd3bf - 0xd3c9 | Average Latency: 0.00 ns | IP Count: 0
+  d3bf:	90                   	nop
+  d3c0:	f3 0f 1e fa          	endbr64
+  d3c4:	68 39 00 00 00       	push   $0x39
+  d3c9:	f2 e9 51 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 61 | Function: .plt | Range: 0xd3cf - 0xd3d9 | Average Latency: 0.00 ns | IP Count: 0
+  d3cf:	90                   	nop
+  d3d0:	f3 0f 1e fa          	endbr64
+  d3d4:	68 3a 00 00 00       	push   $0x3a
+  d3d9:	f2 e9 41 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 62 | Function: .plt | Range: 0xd3df - 0xd3e9 | Average Latency: 0.00 ns | IP Count: 0
+  d3df:	90                   	nop
+  d3e0:	f3 0f 1e fa          	endbr64
+  d3e4:	68 3b 00 00 00       	push   $0x3b
+  d3e9:	f2 e9 31 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 63 | Function: .plt | Range: 0xd3ef - 0xd3f9 | Average Latency: 0.00 ns | IP Count: 0
+  d3ef:	90                   	nop
+  d3f0:	f3 0f 1e fa          	endbr64
+  d3f4:	68 3c 00 00 00       	push   $0x3c
+  d3f9:	f2 e9 21 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 64 | Function: .plt | Range: 0xd3ff - 0xd409 | Average Latency: 0.00 ns | IP Count: 0
+  d3ff:	90                   	nop
+  d400:	f3 0f 1e fa          	endbr64
+  d404:	68 3d 00 00 00       	push   $0x3d
+  d409:	f2 e9 11 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 65 | Function: .plt | Range: 0xd40f - 0xd419 | Average Latency: 0.00 ns | IP Count: 0
+  d40f:	90                   	nop
+  d410:	f3 0f 1e fa          	endbr64
+  d414:	68 3e 00 00 00       	push   $0x3e
+  d419:	f2 e9 01 fc ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 66 | Function: .plt | Range: 0xd41f - 0xd429 | Average Latency: 0.00 ns | IP Count: 0
+  d41f:	90                   	nop
+  d420:	f3 0f 1e fa          	endbr64
+  d424:	68 3f 00 00 00       	push   $0x3f
+  d429:	f2 e9 f1 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 67 | Function: .plt | Range: 0xd42f - 0xd439 | Average Latency: 0.00 ns | IP Count: 0
+  d42f:	90                   	nop
+  d430:	f3 0f 1e fa          	endbr64
+  d434:	68 40 00 00 00       	push   $0x40
+  d439:	f2 e9 e1 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 68 | Function: .plt | Range: 0xd43f - 0xd449 | Average Latency: 0.00 ns | IP Count: 0
+  d43f:	90                   	nop
+  d440:	f3 0f 1e fa          	endbr64
+  d444:	68 41 00 00 00       	push   $0x41
+  d449:	f2 e9 d1 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 69 | Function: .plt | Range: 0xd44f - 0xd459 | Average Latency: 0.00 ns | IP Count: 0
+  d44f:	90                   	nop
+  d450:	f3 0f 1e fa          	endbr64
+  d454:	68 42 00 00 00       	push   $0x42
+  d459:	f2 e9 c1 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 70 | Function: .plt | Range: 0xd45f - 0xd469 | Average Latency: 0.00 ns | IP Count: 0
+  d45f:	90                   	nop
+  d460:	f3 0f 1e fa          	endbr64
+  d464:	68 43 00 00 00       	push   $0x43
+  d469:	f2 e9 b1 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 71 | Function: .plt | Range: 0xd46f - 0xd479 | Average Latency: 0.00 ns | IP Count: 0
+  d46f:	90                   	nop
+  d470:	f3 0f 1e fa          	endbr64
+  d474:	68 44 00 00 00       	push   $0x44
+  d479:	f2 e9 a1 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 72 | Function: .plt | Range: 0xd47f - 0xd489 | Average Latency: 0.00 ns | IP Count: 0
+  d47f:	90                   	nop
+  d480:	f3 0f 1e fa          	endbr64
+  d484:	68 45 00 00 00       	push   $0x45
+  d489:	f2 e9 91 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 73 | Function: .plt | Range: 0xd48f - 0xd499 | Average Latency: 0.00 ns | IP Count: 0
+  d48f:	90                   	nop
+  d490:	f3 0f 1e fa          	endbr64
+  d494:	68 46 00 00 00       	push   $0x46
+  d499:	f2 e9 81 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 74 | Function: .plt | Range: 0xd49f - 0xd4a9 | Average Latency: 0.00 ns | IP Count: 0
+  d49f:	90                   	nop
+  d4a0:	f3 0f 1e fa          	endbr64
+  d4a4:	68 47 00 00 00       	push   $0x47
+  d4a9:	f2 e9 71 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 75 | Function: .plt | Range: 0xd4af - 0xd4b9 | Average Latency: 0.00 ns | IP Count: 0
+  d4af:	90                   	nop
+  d4b0:	f3 0f 1e fa          	endbr64
+  d4b4:	68 48 00 00 00       	push   $0x48
+  d4b9:	f2 e9 61 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 76 | Function: .plt | Range: 0xd4bf - 0xd4c9 | Average Latency: 0.00 ns | IP Count: 0
+  d4bf:	90                   	nop
+  d4c0:	f3 0f 1e fa          	endbr64
+  d4c4:	68 49 00 00 00       	push   $0x49
+  d4c9:	f2 e9 51 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 77 | Function: .plt | Range: 0xd4cf - 0xd4d9 | Average Latency: 0.00 ns | IP Count: 0
+  d4cf:	90                   	nop
+  d4d0:	f3 0f 1e fa          	endbr64
+  d4d4:	68 4a 00 00 00       	push   $0x4a
+  d4d9:	f2 e9 41 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 78 | Function: .plt | Range: 0xd4df - 0xd4e9 | Average Latency: 0.00 ns | IP Count: 0
+  d4df:	90                   	nop
+  d4e0:	f3 0f 1e fa          	endbr64
+  d4e4:	68 4b 00 00 00       	push   $0x4b
+  d4e9:	f2 e9 31 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 79 | Function: .plt | Range: 0xd4ef - 0xd4f9 | Average Latency: 0.00 ns | IP Count: 0
+  d4ef:	90                   	nop
+  d4f0:	f3 0f 1e fa          	endbr64
+  d4f4:	68 4c 00 00 00       	push   $0x4c
+  d4f9:	f2 e9 21 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 80 | Function: .plt | Range: 0xd4ff - 0xd509 | Average Latency: 0.00 ns | IP Count: 0
+  d4ff:	90                   	nop
+  d500:	f3 0f 1e fa          	endbr64
+  d504:	68 4d 00 00 00       	push   $0x4d
+  d509:	f2 e9 11 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 81 | Function: .plt | Range: 0xd50f - 0xd519 | Average Latency: 0.00 ns | IP Count: 0
+  d50f:	90                   	nop
+  d510:	f3 0f 1e fa          	endbr64
+  d514:	68 4e 00 00 00       	push   $0x4e
+  d519:	f2 e9 01 fb ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 82 | Function: .plt | Range: 0xd51f - 0xd529 | Average Latency: 0.00 ns | IP Count: 0
+  d51f:	90                   	nop
+  d520:	f3 0f 1e fa          	endbr64
+  d524:	68 4f 00 00 00       	push   $0x4f
+  d529:	f2 e9 f1 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 83 | Function: .plt | Range: 0xd52f - 0xd539 | Average Latency: 0.00 ns | IP Count: 0
+  d52f:	90                   	nop
+  d530:	f3 0f 1e fa          	endbr64
+  d534:	68 50 00 00 00       	push   $0x50
+  d539:	f2 e9 e1 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 84 | Function: .plt | Range: 0xd53f - 0xd549 | Average Latency: 0.00 ns | IP Count: 0
+  d53f:	90                   	nop
+  d540:	f3 0f 1e fa          	endbr64
+  d544:	68 51 00 00 00       	push   $0x51
+  d549:	f2 e9 d1 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 85 | Function: .plt | Range: 0xd54f - 0xd559 | Average Latency: 0.00 ns | IP Count: 0
+  d54f:	90                   	nop
+  d550:	f3 0f 1e fa          	endbr64
+  d554:	68 52 00 00 00       	push   $0x52
+  d559:	f2 e9 c1 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 86 | Function: .plt | Range: 0xd55f - 0xd569 | Average Latency: 0.00 ns | IP Count: 0
+  d55f:	90                   	nop
+  d560:	f3 0f 1e fa          	endbr64
+  d564:	68 53 00 00 00       	push   $0x53
+  d569:	f2 e9 b1 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 87 | Function: .plt | Range: 0xd56f - 0xd579 | Average Latency: 0.00 ns | IP Count: 0
+  d56f:	90                   	nop
+  d570:	f3 0f 1e fa          	endbr64
+  d574:	68 54 00 00 00       	push   $0x54
+  d579:	f2 e9 a1 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 88 | Function: .plt | Range: 0xd57f - 0xd589 | Average Latency: 0.00 ns | IP Count: 0
+  d57f:	90                   	nop
+  d580:	f3 0f 1e fa          	endbr64
+  d584:	68 55 00 00 00       	push   $0x55
+  d589:	f2 e9 91 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 89 | Function: .plt | Range: 0xd58f - 0xd599 | Average Latency: 0.00 ns | IP Count: 0
+  d58f:	90                   	nop
+  d590:	f3 0f 1e fa          	endbr64
+  d594:	68 56 00 00 00       	push   $0x56
+  d599:	f2 e9 81 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 90 | Function: .plt | Range: 0xd59f - 0xd5a9 | Average Latency: 0.00 ns | IP Count: 0
+  d59f:	90                   	nop
+  d5a0:	f3 0f 1e fa          	endbr64
+  d5a4:	68 57 00 00 00       	push   $0x57
+  d5a9:	f2 e9 71 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 91 | Function: .plt | Range: 0xd5af - 0xd5b9 | Average Latency: 0.00 ns | IP Count: 0
+  d5af:	90                   	nop
+  d5b0:	f3 0f 1e fa          	endbr64
+  d5b4:	68 58 00 00 00       	push   $0x58
+  d5b9:	f2 e9 61 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 92 | Function: .plt | Range: 0xd5bf - 0xd5c9 | Average Latency: 0.00 ns | IP Count: 0
+  d5bf:	90                   	nop
+  d5c0:	f3 0f 1e fa          	endbr64
+  d5c4:	68 59 00 00 00       	push   $0x59
+  d5c9:	f2 e9 51 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 93 | Function: .plt | Range: 0xd5cf - 0xd5d9 | Average Latency: 0.00 ns | IP Count: 0
+  d5cf:	90                   	nop
+  d5d0:	f3 0f 1e fa          	endbr64
+  d5d4:	68 5a 00 00 00       	push   $0x5a
+  d5d9:	f2 e9 41 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 94 | Function: .plt | Range: 0xd5df - 0xd5e9 | Average Latency: 0.00 ns | IP Count: 0
+  d5df:	90                   	nop
+  d5e0:	f3 0f 1e fa          	endbr64
+  d5e4:	68 5b 00 00 00       	push   $0x5b
+  d5e9:	f2 e9 31 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 95 | Function: .plt | Range: 0xd5ef - 0xd5f9 | Average Latency: 0.00 ns | IP Count: 0
+  d5ef:	90                   	nop
+  d5f0:	f3 0f 1e fa          	endbr64
+  d5f4:	68 5c 00 00 00       	push   $0x5c
+  d5f9:	f2 e9 21 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 96 | Function: .plt | Range: 0xd5ff - 0xd609 | Average Latency: 0.00 ns | IP Count: 0
+  d5ff:	90                   	nop
+  d600:	f3 0f 1e fa          	endbr64
+  d604:	68 5d 00 00 00       	push   $0x5d
+  d609:	f2 e9 11 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 97 | Function: .plt | Range: 0xd60f - 0xd619 | Average Latency: 0.00 ns | IP Count: 0
+  d60f:	90                   	nop
+  d610:	f3 0f 1e fa          	endbr64
+  d614:	68 5e 00 00 00       	push   $0x5e
+  d619:	f2 e9 01 fa ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 98 | Function: .plt | Range: 0xd61f - 0xd629 | Average Latency: 0.00 ns | IP Count: 0
+  d61f:	90                   	nop
+  d620:	f3 0f 1e fa          	endbr64
+  d624:	68 5f 00 00 00       	push   $0x5f
+  d629:	f2 e9 f1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 99 | Function: .plt | Range: 0xd62f - 0xd639 | Average Latency: 0.00 ns | IP Count: 0
+  d62f:	90                   	nop
+  d630:	f3 0f 1e fa          	endbr64
+  d634:	68 60 00 00 00       	push   $0x60
+  d639:	f2 e9 e1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 100 | Function: .plt | Range: 0xd63f - 0xd649 | Average Latency: 0.00 ns | IP Count: 0
+  d63f:	90                   	nop
+  d640:	f3 0f 1e fa          	endbr64
+  d644:	68 61 00 00 00       	push   $0x61
+  d649:	f2 e9 d1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 101 | Function: .plt | Range: 0xd64f - 0xd659 | Average Latency: 0.00 ns | IP Count: 0
+  d64f:	90                   	nop
+  d650:	f3 0f 1e fa          	endbr64
+  d654:	68 62 00 00 00       	push   $0x62
+  d659:	f2 e9 c1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 102 | Function: .plt | Range: 0xd65f - 0xd669 | Average Latency: 0.00 ns | IP Count: 0
+  d65f:	90                   	nop
+  d660:	f3 0f 1e fa          	endbr64
+  d664:	68 63 00 00 00       	push   $0x63
+  d669:	f2 e9 b1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 103 | Function: .plt | Range: 0xd66f - 0xd679 | Average Latency: 0.00 ns | IP Count: 0
+  d66f:	90                   	nop
+  d670:	f3 0f 1e fa          	endbr64
+  d674:	68 64 00 00 00       	push   $0x64
+  d679:	f2 e9 a1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 104 | Function: .plt | Range: 0xd67f - 0xd689 | Average Latency: 0.00 ns | IP Count: 0
+  d67f:	90                   	nop
+  d680:	f3 0f 1e fa          	endbr64
+  d684:	68 65 00 00 00       	push   $0x65
+  d689:	f2 e9 91 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 105 | Function: .plt | Range: 0xd68f - 0xd699 | Average Latency: 0.00 ns | IP Count: 0
+  d68f:	90                   	nop
+  d690:	f3 0f 1e fa          	endbr64
+  d694:	68 66 00 00 00       	push   $0x66
+  d699:	f2 e9 81 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 106 | Function: .plt | Range: 0xd69f - 0xd6a9 | Average Latency: 0.00 ns | IP Count: 0
+  d69f:	90                   	nop
+  d6a0:	f3 0f 1e fa          	endbr64
+  d6a4:	68 67 00 00 00       	push   $0x67
+  d6a9:	f2 e9 71 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 107 | Function: .plt | Range: 0xd6af - 0xd6b9 | Average Latency: 0.00 ns | IP Count: 0
+  d6af:	90                   	nop
+  d6b0:	f3 0f 1e fa          	endbr64
+  d6b4:	68 68 00 00 00       	push   $0x68
+  d6b9:	f2 e9 61 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 108 | Function: .plt | Range: 0xd6bf - 0xd6c9 | Average Latency: 0.00 ns | IP Count: 0
+  d6bf:	90                   	nop
+  d6c0:	f3 0f 1e fa          	endbr64
+  d6c4:	68 69 00 00 00       	push   $0x69
+  d6c9:	f2 e9 51 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 109 | Function: .plt | Range: 0xd6cf - 0xd6d9 | Average Latency: 0.00 ns | IP Count: 0
+  d6cf:	90                   	nop
+  d6d0:	f3 0f 1e fa          	endbr64
+  d6d4:	68 6a 00 00 00       	push   $0x6a
+  d6d9:	f2 e9 41 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 110 | Function: .plt | Range: 0xd6df - 0xd6e9 | Average Latency: 0.00 ns | IP Count: 0
+  d6df:	90                   	nop
+  d6e0:	f3 0f 1e fa          	endbr64
+  d6e4:	68 6b 00 00 00       	push   $0x6b
+  d6e9:	f2 e9 31 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 111 | Function: .plt | Range: 0xd6ef - 0xd6f9 | Average Latency: 0.00 ns | IP Count: 0
+  d6ef:	90                   	nop
+  d6f0:	f3 0f 1e fa          	endbr64
+  d6f4:	68 6c 00 00 00       	push   $0x6c
+  d6f9:	f2 e9 21 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 112 | Function: .plt | Range: 0xd6ff - 0xd709 | Average Latency: 0.00 ns | IP Count: 0
+  d6ff:	90                   	nop
+  d700:	f3 0f 1e fa          	endbr64
+  d704:	68 6d 00 00 00       	push   $0x6d
+  d709:	f2 e9 11 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 113 | Function: .plt | Range: 0xd70f - 0xd719 | Average Latency: 0.00 ns | IP Count: 0
+  d70f:	90                   	nop
+  d710:	f3 0f 1e fa          	endbr64
+  d714:	68 6e 00 00 00       	push   $0x6e
+  d719:	f2 e9 01 f9 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 114 | Function: .plt | Range: 0xd71f - 0xd729 | Average Latency: 0.00 ns | IP Count: 0
+  d71f:	90                   	nop
+  d720:	f3 0f 1e fa          	endbr64
+  d724:	68 6f 00 00 00       	push   $0x6f
+  d729:	f2 e9 f1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 115 | Function: .plt | Range: 0xd72f - 0xd739 | Average Latency: 0.00 ns | IP Count: 0
+  d72f:	90                   	nop
+  d730:	f3 0f 1e fa          	endbr64
+  d734:	68 70 00 00 00       	push   $0x70
+  d739:	f2 e9 e1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 116 | Function: .plt | Range: 0xd73f - 0xd749 | Average Latency: 0.00 ns | IP Count: 0
+  d73f:	90                   	nop
+  d740:	f3 0f 1e fa          	endbr64
+  d744:	68 71 00 00 00       	push   $0x71
+  d749:	f2 e9 d1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 117 | Function: .plt | Range: 0xd74f - 0xd759 | Average Latency: 0.00 ns | IP Count: 0
+  d74f:	90                   	nop
+  d750:	f3 0f 1e fa          	endbr64
+  d754:	68 72 00 00 00       	push   $0x72
+  d759:	f2 e9 c1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 118 | Function: .plt | Range: 0xd75f - 0xd769 | Average Latency: 0.00 ns | IP Count: 0
+  d75f:	90                   	nop
+  d760:	f3 0f 1e fa          	endbr64
+  d764:	68 73 00 00 00       	push   $0x73
+  d769:	f2 e9 b1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 119 | Function: .plt | Range: 0xd76f - 0xd779 | Average Latency: 0.00 ns | IP Count: 0
+  d76f:	90                   	nop
+  d770:	f3 0f 1e fa          	endbr64
+  d774:	68 74 00 00 00       	push   $0x74
+  d779:	f2 e9 a1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 120 | Function: .plt | Range: 0xd77f - 0xd789 | Average Latency: 0.00 ns | IP Count: 0
+  d77f:	90                   	nop
+  d780:	f3 0f 1e fa          	endbr64
+  d784:	68 75 00 00 00       	push   $0x75
+  d789:	f2 e9 91 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 121 | Function: .plt | Range: 0xd78f - 0xd799 | Average Latency: 0.00 ns | IP Count: 0
+  d78f:	90                   	nop
+  d790:	f3 0f 1e fa          	endbr64
+  d794:	68 76 00 00 00       	push   $0x76
+  d799:	f2 e9 81 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 122 | Function: .plt | Range: 0xd79f - 0xd7a9 | Average Latency: 0.00 ns | IP Count: 0
+  d79f:	90                   	nop
+  d7a0:	f3 0f 1e fa          	endbr64
+  d7a4:	68 77 00 00 00       	push   $0x77
+  d7a9:	f2 e9 71 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 123 | Function: .plt | Range: 0xd7af - 0xd7b9 | Average Latency: 0.00 ns | IP Count: 0
+  d7af:	90                   	nop
+  d7b0:	f3 0f 1e fa          	endbr64
+  d7b4:	68 78 00 00 00       	push   $0x78
+  d7b9:	f2 e9 61 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 124 | Function: .plt | Range: 0xd7bf - 0xd7c9 | Average Latency: 0.00 ns | IP Count: 0
+  d7bf:	90                   	nop
+  d7c0:	f3 0f 1e fa          	endbr64
+  d7c4:	68 79 00 00 00       	push   $0x79
+  d7c9:	f2 e9 51 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 125 | Function: .plt | Range: 0xd7cf - 0xd7d9 | Average Latency: 0.00 ns | IP Count: 0
+  d7cf:	90                   	nop
+  d7d0:	f3 0f 1e fa          	endbr64
+  d7d4:	68 7a 00 00 00       	push   $0x7a
+  d7d9:	f2 e9 41 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 126 | Function: .plt | Range: 0xd7df - 0xd7e9 | Average Latency: 0.00 ns | IP Count: 0
+  d7df:	90                   	nop
+  d7e0:	f3 0f 1e fa          	endbr64
+  d7e4:	68 7b 00 00 00       	push   $0x7b
+  d7e9:	f2 e9 31 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 127 | Function: .plt | Range: 0xd7ef - 0xd7f9 | Average Latency: 0.00 ns | IP Count: 0
+  d7ef:	90                   	nop
+  d7f0:	f3 0f 1e fa          	endbr64
+  d7f4:	68 7c 00 00 00       	push   $0x7c
+  d7f9:	f2 e9 21 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 128 | Function: .plt | Range: 0xd7ff - 0xd809 | Average Latency: 0.00 ns | IP Count: 0
+  d7ff:	90                   	nop
+  d800:	f3 0f 1e fa          	endbr64
+  d804:	68 7d 00 00 00       	push   $0x7d
+  d809:	f2 e9 11 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 129 | Function: .plt | Range: 0xd80f - 0xd819 | Average Latency: 0.00 ns | IP Count: 0
+  d80f:	90                   	nop
+  d810:	f3 0f 1e fa          	endbr64
+  d814:	68 7e 00 00 00       	push   $0x7e
+  d819:	f2 e9 01 f8 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 130 | Function: .plt | Range: 0xd81f - 0xd829 | Average Latency: 0.00 ns | IP Count: 0
+  d81f:	90                   	nop
+  d820:	f3 0f 1e fa          	endbr64
+  d824:	68 7f 00 00 00       	push   $0x7f
+  d829:	f2 e9 f1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 131 | Function: .plt | Range: 0xd82f - 0xd839 | Average Latency: 0.00 ns | IP Count: 0
+  d82f:	90                   	nop
+  d830:	f3 0f 1e fa          	endbr64
+  d834:	68 80 00 00 00       	push   $0x80
+  d839:	f2 e9 e1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 132 | Function: .plt | Range: 0xd83f - 0xd849 | Average Latency: 0.00 ns | IP Count: 0
+  d83f:	90                   	nop
+  d840:	f3 0f 1e fa          	endbr64
+  d844:	68 81 00 00 00       	push   $0x81
+  d849:	f2 e9 d1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 133 | Function: .plt | Range: 0xd84f - 0xd859 | Average Latency: 0.00 ns | IP Count: 0
+  d84f:	90                   	nop
+  d850:	f3 0f 1e fa          	endbr64
+  d854:	68 82 00 00 00       	push   $0x82
+  d859:	f2 e9 c1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 134 | Function: .plt | Range: 0xd85f - 0xd869 | Average Latency: 0.00 ns | IP Count: 0
+  d85f:	90                   	nop
+  d860:	f3 0f 1e fa          	endbr64
+  d864:	68 83 00 00 00       	push   $0x83
+  d869:	f2 e9 b1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 135 | Function: .plt | Range: 0xd86f - 0xd879 | Average Latency: 0.00 ns | IP Count: 0
+  d86f:	90                   	nop
+  d870:	f3 0f 1e fa          	endbr64
+  d874:	68 84 00 00 00       	push   $0x84
+  d879:	f2 e9 a1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 136 | Function: .plt | Range: 0xd87f - 0xd889 | Average Latency: 0.00 ns | IP Count: 0
+  d87f:	90                   	nop
+  d880:	f3 0f 1e fa          	endbr64
+  d884:	68 85 00 00 00       	push   $0x85
+  d889:	f2 e9 91 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 137 | Function: .plt | Range: 0xd88f - 0xd899 | Average Latency: 0.00 ns | IP Count: 0
+  d88f:	90                   	nop
+  d890:	f3 0f 1e fa          	endbr64
+  d894:	68 86 00 00 00       	push   $0x86
+  d899:	f2 e9 81 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 138 | Function: .plt | Range: 0xd89f - 0xd8a9 | Average Latency: 0.00 ns | IP Count: 0
+  d89f:	90                   	nop
+  d8a0:	f3 0f 1e fa          	endbr64
+  d8a4:	68 87 00 00 00       	push   $0x87
+  d8a9:	f2 e9 71 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 139 | Function: .plt | Range: 0xd8af - 0xd8b9 | Average Latency: 0.00 ns | IP Count: 0
+  d8af:	90                   	nop
+  d8b0:	f3 0f 1e fa          	endbr64
+  d8b4:	68 88 00 00 00       	push   $0x88
+  d8b9:	f2 e9 61 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 140 | Function: .plt | Range: 0xd8bf - 0xd8c9 | Average Latency: 0.00 ns | IP Count: 0
+  d8bf:	90                   	nop
+  d8c0:	f3 0f 1e fa          	endbr64
+  d8c4:	68 89 00 00 00       	push   $0x89
+  d8c9:	f2 e9 51 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 141 | Function: .plt | Range: 0xd8cf - 0xd8d9 | Average Latency: 0.00 ns | IP Count: 0
+  d8cf:	90                   	nop
+  d8d0:	f3 0f 1e fa          	endbr64
+  d8d4:	68 8a 00 00 00       	push   $0x8a
+  d8d9:	f2 e9 41 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 142 | Function: .plt | Range: 0xd8df - 0xd8e9 | Average Latency: 0.00 ns | IP Count: 0
+  d8df:	90                   	nop
+  d8e0:	f3 0f 1e fa          	endbr64
+  d8e4:	68 8b 00 00 00       	push   $0x8b
+  d8e9:	f2 e9 31 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 143 | Function: .plt | Range: 0xd8ef - 0xd8f9 | Average Latency: 0.00 ns | IP Count: 0
+  d8ef:	90                   	nop
+  d8f0:	f3 0f 1e fa          	endbr64
+  d8f4:	68 8c 00 00 00       	push   $0x8c
+  d8f9:	f2 e9 21 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 144 | Function: .plt | Range: 0xd8ff - 0xd909 | Average Latency: 0.00 ns | IP Count: 0
+  d8ff:	90                   	nop
+  d900:	f3 0f 1e fa          	endbr64
+  d904:	68 8d 00 00 00       	push   $0x8d
+  d909:	f2 e9 11 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 145 | Function: .plt | Range: 0xd90f - 0xd919 | Average Latency: 0.00 ns | IP Count: 0
+  d90f:	90                   	nop
+  d910:	f3 0f 1e fa          	endbr64
+  d914:	68 8e 00 00 00       	push   $0x8e
+  d919:	f2 e9 01 f7 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 146 | Function: .plt | Range: 0xd91f - 0xd929 | Average Latency: 0.00 ns | IP Count: 0
+  d91f:	90                   	nop
+  d920:	f3 0f 1e fa          	endbr64
+  d924:	68 8f 00 00 00       	push   $0x8f
+  d929:	f2 e9 f1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 147 | Function: .plt | Range: 0xd92f - 0xd939 | Average Latency: 0.00 ns | IP Count: 0
+  d92f:	90                   	nop
+  d930:	f3 0f 1e fa          	endbr64
+  d934:	68 90 00 00 00       	push   $0x90
+  d939:	f2 e9 e1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 148 | Function: .plt | Range: 0xd93f - 0xd949 | Average Latency: 0.00 ns | IP Count: 0
+  d93f:	90                   	nop
+  d940:	f3 0f 1e fa          	endbr64
+  d944:	68 91 00 00 00       	push   $0x91
+  d949:	f2 e9 d1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 149 | Function: .plt | Range: 0xd94f - 0xd959 | Average Latency: 0.00 ns | IP Count: 0
+  d94f:	90                   	nop
+  d950:	f3 0f 1e fa          	endbr64
+  d954:	68 92 00 00 00       	push   $0x92
+  d959:	f2 e9 c1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 150 | Function: .plt | Range: 0xd95f - 0xd969 | Average Latency: 0.00 ns | IP Count: 0
+  d95f:	90                   	nop
+  d960:	f3 0f 1e fa          	endbr64
+  d964:	68 93 00 00 00       	push   $0x93
+  d969:	f2 e9 b1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 151 | Function: .plt | Range: 0xd96f - 0xd979 | Average Latency: 0.00 ns | IP Count: 0
+  d96f:	90                   	nop
+  d970:	f3 0f 1e fa          	endbr64
+  d974:	68 94 00 00 00       	push   $0x94
+  d979:	f2 e9 a1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 152 | Function: .plt | Range: 0xd97f - 0xd989 | Average Latency: 0.00 ns | IP Count: 0
+  d97f:	90                   	nop
+  d980:	f3 0f 1e fa          	endbr64
+  d984:	68 95 00 00 00       	push   $0x95
+  d989:	f2 e9 91 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 153 | Function: .plt | Range: 0xd98f - 0xd999 | Average Latency: 0.00 ns | IP Count: 0
+  d98f:	90                   	nop
+  d990:	f3 0f 1e fa          	endbr64
+  d994:	68 96 00 00 00       	push   $0x96
+  d999:	f2 e9 81 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 154 | Function: .plt | Range: 0xd99f - 0xd9a9 | Average Latency: 0.00 ns | IP Count: 0
+  d99f:	90                   	nop
+  d9a0:	f3 0f 1e fa          	endbr64
+  d9a4:	68 97 00 00 00       	push   $0x97
+  d9a9:	f2 e9 71 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 155 | Function: .plt | Range: 0xd9af - 0xd9b9 | Average Latency: 0.00 ns | IP Count: 0
+  d9af:	90                   	nop
+  d9b0:	f3 0f 1e fa          	endbr64
+  d9b4:	68 98 00 00 00       	push   $0x98
+  d9b9:	f2 e9 61 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 156 | Function: .plt | Range: 0xd9bf - 0xd9c9 | Average Latency: 0.00 ns | IP Count: 0
+  d9bf:	90                   	nop
+  d9c0:	f3 0f 1e fa          	endbr64
+  d9c4:	68 99 00 00 00       	push   $0x99
+  d9c9:	f2 e9 51 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 157 | Function: .plt | Range: 0xd9cf - 0xd9d9 | Average Latency: 0.00 ns | IP Count: 0
+  d9cf:	90                   	nop
+  d9d0:	f3 0f 1e fa          	endbr64
+  d9d4:	68 9a 00 00 00       	push   $0x9a
+  d9d9:	f2 e9 41 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 158 | Function: .plt | Range: 0xd9df - 0xd9e9 | Average Latency: 0.00 ns | IP Count: 0
+  d9df:	90                   	nop
+  d9e0:	f3 0f 1e fa          	endbr64
+  d9e4:	68 9b 00 00 00       	push   $0x9b
+  d9e9:	f2 e9 31 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 159 | Function: .plt | Range: 0xd9ef - 0xd9f9 | Average Latency: 0.00 ns | IP Count: 0
+  d9ef:	90                   	nop
+  d9f0:	f3 0f 1e fa          	endbr64
+  d9f4:	68 9c 00 00 00       	push   $0x9c
+  d9f9:	f2 e9 21 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 160 | Function: .plt | Range: 0xd9ff - 0xda09 | Average Latency: 0.00 ns | IP Count: 0
+  d9ff:	90                   	nop
+  da00:	f3 0f 1e fa          	endbr64
+  da04:	68 9d 00 00 00       	push   $0x9d
+  da09:	f2 e9 11 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 161 | Function: .plt | Range: 0xda0f - 0xda19 | Average Latency: 0.00 ns | IP Count: 0
+  da0f:	90                   	nop
+  da10:	f3 0f 1e fa          	endbr64
+  da14:	68 9e 00 00 00       	push   $0x9e
+  da19:	f2 e9 01 f6 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 162 | Function: .plt | Range: 0xda1f - 0xda29 | Average Latency: 0.00 ns | IP Count: 0
+  da1f:	90                   	nop
+  da20:	f3 0f 1e fa          	endbr64
+  da24:	68 9f 00 00 00       	push   $0x9f
+  da29:	f2 e9 f1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 163 | Function: .plt | Range: 0xda2f - 0xda39 | Average Latency: 0.00 ns | IP Count: 0
+  da2f:	90                   	nop
+  da30:	f3 0f 1e fa          	endbr64
+  da34:	68 a0 00 00 00       	push   $0xa0
+  da39:	f2 e9 e1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 164 | Function: .plt | Range: 0xda3f - 0xda49 | Average Latency: 0.00 ns | IP Count: 0
+  da3f:	90                   	nop
+  da40:	f3 0f 1e fa          	endbr64
+  da44:	68 a1 00 00 00       	push   $0xa1
+  da49:	f2 e9 d1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 165 | Function: .plt | Range: 0xda4f - 0xda59 | Average Latency: 0.00 ns | IP Count: 0
+  da4f:	90                   	nop
+  da50:	f3 0f 1e fa          	endbr64
+  da54:	68 a2 00 00 00       	push   $0xa2
+  da59:	f2 e9 c1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 166 | Function: .plt | Range: 0xda5f - 0xda69 | Average Latency: 0.00 ns | IP Count: 0
+  da5f:	90                   	nop
+  da60:	f3 0f 1e fa          	endbr64
+  da64:	68 a3 00 00 00       	push   $0xa3
+  da69:	f2 e9 b1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 167 | Function: .plt | Range: 0xda6f - 0xda79 | Average Latency: 0.00 ns | IP Count: 0
+  da6f:	90                   	nop
+  da70:	f3 0f 1e fa          	endbr64
+  da74:	68 a4 00 00 00       	push   $0xa4
+  da79:	f2 e9 a1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 168 | Function: .plt | Range: 0xda7f - 0xda89 | Average Latency: 0.00 ns | IP Count: 0
+  da7f:	90                   	nop
+  da80:	f3 0f 1e fa          	endbr64
+  da84:	68 a5 00 00 00       	push   $0xa5
+  da89:	f2 e9 91 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 169 | Function: .plt | Range: 0xda8f - 0xda99 | Average Latency: 0.00 ns | IP Count: 0
+  da8f:	90                   	nop
+  da90:	f3 0f 1e fa          	endbr64
+  da94:	68 a6 00 00 00       	push   $0xa6
+  da99:	f2 e9 81 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 170 | Function: .plt | Range: 0xda9f - 0xdaa9 | Average Latency: 0.00 ns | IP Count: 0
+  da9f:	90                   	nop
+  daa0:	f3 0f 1e fa          	endbr64
+  daa4:	68 a7 00 00 00       	push   $0xa7
+  daa9:	f2 e9 71 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 171 | Function: .plt | Range: 0xdaaf - 0xdab9 | Average Latency: 0.00 ns | IP Count: 0
+  daaf:	90                   	nop
+  dab0:	f3 0f 1e fa          	endbr64
+  dab4:	68 a8 00 00 00       	push   $0xa8
+  dab9:	f2 e9 61 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 172 | Function: .plt | Range: 0xdabf - 0xdac9 | Average Latency: 0.00 ns | IP Count: 0
+  dabf:	90                   	nop
+  dac0:	f3 0f 1e fa          	endbr64
+  dac4:	68 a9 00 00 00       	push   $0xa9
+  dac9:	f2 e9 51 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 173 | Function: .plt | Range: 0xdacf - 0xdad9 | Average Latency: 0.00 ns | IP Count: 0
+  dacf:	90                   	nop
+  dad0:	f3 0f 1e fa          	endbr64
+  dad4:	68 aa 00 00 00       	push   $0xaa
+  dad9:	f2 e9 41 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 174 | Function: .plt | Range: 0xdadf - 0xdae9 | Average Latency: 0.00 ns | IP Count: 0
+  dadf:	90                   	nop
+  dae0:	f3 0f 1e fa          	endbr64
+  dae4:	68 ab 00 00 00       	push   $0xab
+  dae9:	f2 e9 31 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 175 | Function: .plt | Range: 0xdaef - 0xdaf9 | Average Latency: 0.00 ns | IP Count: 0
+  daef:	90                   	nop
+  daf0:	f3 0f 1e fa          	endbr64
+  daf4:	68 ac 00 00 00       	push   $0xac
+  daf9:	f2 e9 21 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 176 | Function: .plt | Range: 0xdaff - 0xdb09 | Average Latency: 0.00 ns | IP Count: 0
+  daff:	90                   	nop
+  db00:	f3 0f 1e fa          	endbr64
+  db04:	68 ad 00 00 00       	push   $0xad
+  db09:	f2 e9 11 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 177 | Function: .plt | Range: 0xdb0f - 0xdb19 | Average Latency: 0.00 ns | IP Count: 0
+  db0f:	90                   	nop
+  db10:	f3 0f 1e fa          	endbr64
+  db14:	68 ae 00 00 00       	push   $0xae
+  db19:	f2 e9 01 f5 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 178 | Function: .plt | Range: 0xdb1f - 0xdb29 | Average Latency: 0.00 ns | IP Count: 0
+  db1f:	90                   	nop
+  db20:	f3 0f 1e fa          	endbr64
+  db24:	68 af 00 00 00       	push   $0xaf
+  db29:	f2 e9 f1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 179 | Function: .plt | Range: 0xdb2f - 0xdb39 | Average Latency: 0.00 ns | IP Count: 0
+  db2f:	90                   	nop
+  db30:	f3 0f 1e fa          	endbr64
+  db34:	68 b0 00 00 00       	push   $0xb0
+  db39:	f2 e9 e1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 180 | Function: .plt | Range: 0xdb3f - 0xdb49 | Average Latency: 0.00 ns | IP Count: 0
+  db3f:	90                   	nop
+  db40:	f3 0f 1e fa          	endbr64
+  db44:	68 b1 00 00 00       	push   $0xb1
+  db49:	f2 e9 d1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 181 | Function: .plt | Range: 0xdb4f - 0xdb59 | Average Latency: 0.00 ns | IP Count: 0
+  db4f:	90                   	nop
+  db50:	f3 0f 1e fa          	endbr64
+  db54:	68 b2 00 00 00       	push   $0xb2
+  db59:	f2 e9 c1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 182 | Function: .plt | Range: 0xdb5f - 0xdb69 | Average Latency: 0.00 ns | IP Count: 0
+  db5f:	90                   	nop
+  db60:	f3 0f 1e fa          	endbr64
+  db64:	68 b3 00 00 00       	push   $0xb3
+  db69:	f2 e9 b1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 183 | Function: .plt | Range: 0xdb6f - 0xdb79 | Average Latency: 0.00 ns | IP Count: 0
+  db6f:	90                   	nop
+  db70:	f3 0f 1e fa          	endbr64
+  db74:	68 b4 00 00 00       	push   $0xb4
+  db79:	f2 e9 a1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 184 | Function: .plt | Range: 0xdb7f - 0xdb89 | Average Latency: 0.00 ns | IP Count: 0
+  db7f:	90                   	nop
+  db80:	f3 0f 1e fa          	endbr64
+  db84:	68 b5 00 00 00       	push   $0xb5
+  db89:	f2 e9 91 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 185 | Function: .plt | Range: 0xdb8f - 0xdb99 | Average Latency: 0.00 ns | IP Count: 0
+  db8f:	90                   	nop
+  db90:	f3 0f 1e fa          	endbr64
+  db94:	68 b6 00 00 00       	push   $0xb6
+  db99:	f2 e9 81 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 186 | Function: .plt | Range: 0xdb9f - 0xdba9 | Average Latency: 0.00 ns | IP Count: 0
+  db9f:	90                   	nop
+  dba0:	f3 0f 1e fa          	endbr64
+  dba4:	68 b7 00 00 00       	push   $0xb7
+  dba9:	f2 e9 71 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 187 | Function: .plt | Range: 0xdbaf - 0xdbb9 | Average Latency: 0.00 ns | IP Count: 0
+  dbaf:	90                   	nop
+  dbb0:	f3 0f 1e fa          	endbr64
+  dbb4:	68 b8 00 00 00       	push   $0xb8
+  dbb9:	f2 e9 61 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 188 | Function: .plt | Range: 0xdbbf - 0xdbc9 | Average Latency: 0.00 ns | IP Count: 0
+  dbbf:	90                   	nop
+  dbc0:	f3 0f 1e fa          	endbr64
+  dbc4:	68 b9 00 00 00       	push   $0xb9
+  dbc9:	f2 e9 51 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 189 | Function: .plt | Range: 0xdbcf - 0xdbd9 | Average Latency: 0.00 ns | IP Count: 0
+  dbcf:	90                   	nop
+  dbd0:	f3 0f 1e fa          	endbr64
+  dbd4:	68 ba 00 00 00       	push   $0xba
+  dbd9:	f2 e9 41 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 190 | Function: .plt | Range: 0xdbdf - 0xdbe9 | Average Latency: 0.00 ns | IP Count: 0
+  dbdf:	90                   	nop
+  dbe0:	f3 0f 1e fa          	endbr64
+  dbe4:	68 bb 00 00 00       	push   $0xbb
+  dbe9:	f2 e9 31 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 191 | Function: .plt | Range: 0xdbef - 0xdbf9 | Average Latency: 0.00 ns | IP Count: 0
+  dbef:	90                   	nop
+  dbf0:	f3 0f 1e fa          	endbr64
+  dbf4:	68 bc 00 00 00       	push   $0xbc
+  dbf9:	f2 e9 21 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 192 | Function: .plt | Range: 0xdbff - 0xdc09 | Average Latency: 0.00 ns | IP Count: 0
+  dbff:	90                   	nop
+  dc00:	f3 0f 1e fa          	endbr64
+  dc04:	68 bd 00 00 00       	push   $0xbd
+  dc09:	f2 e9 11 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 193 | Function: .plt | Range: 0xdc0f - 0xdc19 | Average Latency: 0.00 ns | IP Count: 0
+  dc0f:	90                   	nop
+  dc10:	f3 0f 1e fa          	endbr64
+  dc14:	68 be 00 00 00       	push   $0xbe
+  dc19:	f2 e9 01 f4 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 194 | Function: .plt | Range: 0xdc1f - 0xdc29 | Average Latency: 0.00 ns | IP Count: 0
+  dc1f:	90                   	nop
+  dc20:	f3 0f 1e fa          	endbr64
+  dc24:	68 bf 00 00 00       	push   $0xbf
+  dc29:	f2 e9 f1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 195 | Function: .plt | Range: 0xdc2f - 0xdc39 | Average Latency: 0.00 ns | IP Count: 0
+  dc2f:	90                   	nop
+  dc30:	f3 0f 1e fa          	endbr64
+  dc34:	68 c0 00 00 00       	push   $0xc0
+  dc39:	f2 e9 e1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 196 | Function: .plt | Range: 0xdc3f - 0xdc49 | Average Latency: 0.00 ns | IP Count: 0
+  dc3f:	90                   	nop
+  dc40:	f3 0f 1e fa          	endbr64
+  dc44:	68 c1 00 00 00       	push   $0xc1
+  dc49:	f2 e9 d1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 197 | Function: .plt | Range: 0xdc4f - 0xdc59 | Average Latency: 0.00 ns | IP Count: 0
+  dc4f:	90                   	nop
+  dc50:	f3 0f 1e fa          	endbr64
+  dc54:	68 c2 00 00 00       	push   $0xc2
+  dc59:	f2 e9 c1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 198 | Function: .plt | Range: 0xdc5f - 0xdc69 | Average Latency: 0.00 ns | IP Count: 0
+  dc5f:	90                   	nop
+  dc60:	f3 0f 1e fa          	endbr64
+  dc64:	68 c3 00 00 00       	push   $0xc3
+  dc69:	f2 e9 b1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 199 | Function: .plt | Range: 0xdc6f - 0xdc79 | Average Latency: 0.00 ns | IP Count: 0
+  dc6f:	90                   	nop
+  dc70:	f3 0f 1e fa          	endbr64
+  dc74:	68 c4 00 00 00       	push   $0xc4
+  dc79:	f2 e9 a1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 200 | Function: .plt | Range: 0xdc7f - 0xdc89 | Average Latency: 0.00 ns | IP Count: 0
+  dc7f:	90                   	nop
+  dc80:	f3 0f 1e fa          	endbr64
+  dc84:	68 c5 00 00 00       	push   $0xc5
+  dc89:	f2 e9 91 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 201 | Function: .plt | Range: 0xdc8f - 0xdc99 | Average Latency: 0.00 ns | IP Count: 0
+  dc8f:	90                   	nop
+  dc90:	f3 0f 1e fa          	endbr64
+  dc94:	68 c6 00 00 00       	push   $0xc6
+  dc99:	f2 e9 81 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 202 | Function: .plt | Range: 0xdc9f - 0xdca9 | Average Latency: 0.00 ns | IP Count: 0
+  dc9f:	90                   	nop
+  dca0:	f3 0f 1e fa          	endbr64
+  dca4:	68 c7 00 00 00       	push   $0xc7
+  dca9:	f2 e9 71 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 203 | Function: .plt | Range: 0xdcaf - 0xdcb9 | Average Latency: 0.00 ns | IP Count: 0
+  dcaf:	90                   	nop
+  dcb0:	f3 0f 1e fa          	endbr64
+  dcb4:	68 c8 00 00 00       	push   $0xc8
+  dcb9:	f2 e9 61 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 204 | Function: .plt | Range: 0xdcbf - 0xdcc9 | Average Latency: 0.00 ns | IP Count: 0
+  dcbf:	90                   	nop
+  dcc0:	f3 0f 1e fa          	endbr64
+  dcc4:	68 c9 00 00 00       	push   $0xc9
+  dcc9:	f2 e9 51 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 205 | Function: .plt | Range: 0xdccf - 0xdcd9 | Average Latency: 0.00 ns | IP Count: 0
+  dccf:	90                   	nop
+  dcd0:	f3 0f 1e fa          	endbr64
+  dcd4:	68 ca 00 00 00       	push   $0xca
+  dcd9:	f2 e9 41 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 206 | Function: .plt | Range: 0xdcdf - 0xdce9 | Average Latency: 0.00 ns | IP Count: 0
+  dcdf:	90                   	nop
+  dce0:	f3 0f 1e fa          	endbr64
+  dce4:	68 cb 00 00 00       	push   $0xcb
+  dce9:	f2 e9 31 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 207 | Function: .plt | Range: 0xdcef - 0xdcf9 | Average Latency: 0.00 ns | IP Count: 0
+  dcef:	90                   	nop
+  dcf0:	f3 0f 1e fa          	endbr64
+  dcf4:	68 cc 00 00 00       	push   $0xcc
+  dcf9:	f2 e9 21 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 208 | Function: .plt | Range: 0xdcff - 0xdd09 | Average Latency: 0.00 ns | IP Count: 0
+  dcff:	90                   	nop
+  dd00:	f3 0f 1e fa          	endbr64
+  dd04:	68 cd 00 00 00       	push   $0xcd
+  dd09:	f2 e9 11 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 209 | Function: .plt | Range: 0xdd0f - 0xdd19 | Average Latency: 0.00 ns | IP Count: 0
+  dd0f:	90                   	nop
+  dd10:	f3 0f 1e fa          	endbr64
+  dd14:	68 ce 00 00 00       	push   $0xce
+  dd19:	f2 e9 01 f3 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 210 | Function: .plt | Range: 0xdd1f - 0xdd29 | Average Latency: 0.00 ns | IP Count: 0
+  dd1f:	90                   	nop
+  dd20:	f3 0f 1e fa          	endbr64
+  dd24:	68 cf 00 00 00       	push   $0xcf
+  dd29:	f2 e9 f1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 211 | Function: .plt | Range: 0xdd2f - 0xdd39 | Average Latency: 0.00 ns | IP Count: 0
+  dd2f:	90                   	nop
+  dd30:	f3 0f 1e fa          	endbr64
+  dd34:	68 d0 00 00 00       	push   $0xd0
+  dd39:	f2 e9 e1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 212 | Function: .plt | Range: 0xdd3f - 0xdd49 | Average Latency: 0.00 ns | IP Count: 0
+  dd3f:	90                   	nop
+  dd40:	f3 0f 1e fa          	endbr64
+  dd44:	68 d1 00 00 00       	push   $0xd1
+  dd49:	f2 e9 d1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 213 | Function: .plt | Range: 0xdd4f - 0xdd59 | Average Latency: 0.00 ns | IP Count: 0
+  dd4f:	90                   	nop
+  dd50:	f3 0f 1e fa          	endbr64
+  dd54:	68 d2 00 00 00       	push   $0xd2
+  dd59:	f2 e9 c1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 214 | Function: .plt | Range: 0xdd5f - 0xdd69 | Average Latency: 0.00 ns | IP Count: 0
+  dd5f:	90                   	nop
+  dd60:	f3 0f 1e fa          	endbr64
+  dd64:	68 d3 00 00 00       	push   $0xd3
+  dd69:	f2 e9 b1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 215 | Function: .plt | Range: 0xdd6f - 0xdd79 | Average Latency: 0.00 ns | IP Count: 0
+  dd6f:	90                   	nop
+  dd70:	f3 0f 1e fa          	endbr64
+  dd74:	68 d4 00 00 00       	push   $0xd4
+  dd79:	f2 e9 a1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 216 | Function: .plt | Range: 0xdd7f - 0xdd89 | Average Latency: 0.00 ns | IP Count: 0
+  dd7f:	90                   	nop
+  dd80:	f3 0f 1e fa          	endbr64
+  dd84:	68 d5 00 00 00       	push   $0xd5
+  dd89:	f2 e9 91 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 217 | Function: .plt | Range: 0xdd8f - 0xdd99 | Average Latency: 0.00 ns | IP Count: 0
+  dd8f:	90                   	nop
+  dd90:	f3 0f 1e fa          	endbr64
+  dd94:	68 d6 00 00 00       	push   $0xd6
+  dd99:	f2 e9 81 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 218 | Function: .plt | Range: 0xdd9f - 0xdda9 | Average Latency: 0.00 ns | IP Count: 0
+  dd9f:	90                   	nop
+  dda0:	f3 0f 1e fa          	endbr64
+  dda4:	68 d7 00 00 00       	push   $0xd7
+  dda9:	f2 e9 71 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 219 | Function: .plt | Range: 0xddaf - 0xddb9 | Average Latency: 0.00 ns | IP Count: 0
+  ddaf:	90                   	nop
+  ddb0:	f3 0f 1e fa          	endbr64
+  ddb4:	68 d8 00 00 00       	push   $0xd8
+  ddb9:	f2 e9 61 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 220 | Function: .plt | Range: 0xddbf - 0xddc9 | Average Latency: 0.00 ns | IP Count: 0
+  ddbf:	90                   	nop
+  ddc0:	f3 0f 1e fa          	endbr64
+  ddc4:	68 d9 00 00 00       	push   $0xd9
+  ddc9:	f2 e9 51 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 221 | Function: .plt | Range: 0xddcf - 0xddd9 | Average Latency: 0.00 ns | IP Count: 0
+  ddcf:	90                   	nop
+  ddd0:	f3 0f 1e fa          	endbr64
+  ddd4:	68 da 00 00 00       	push   $0xda
+  ddd9:	f2 e9 41 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 222 | Function: .plt | Range: 0xdddf - 0xdde9 | Average Latency: 0.00 ns | IP Count: 0
+  dddf:	90                   	nop
+  dde0:	f3 0f 1e fa          	endbr64
+  dde4:	68 db 00 00 00       	push   $0xdb
+  dde9:	f2 e9 31 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 223 | Function: .plt | Range: 0xddef - 0xddf9 | Average Latency: 0.00 ns | IP Count: 0
+  ddef:	90                   	nop
+  ddf0:	f3 0f 1e fa          	endbr64
+  ddf4:	68 dc 00 00 00       	push   $0xdc
+  ddf9:	f2 e9 21 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 224 | Function: .plt | Range: 0xddff - 0xde09 | Average Latency: 0.00 ns | IP Count: 0
+  ddff:	90                   	nop
+  de00:	f3 0f 1e fa          	endbr64
+  de04:	68 dd 00 00 00       	push   $0xdd
+  de09:	f2 e9 11 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 225 | Function: .plt | Range: 0xde0f - 0xde19 | Average Latency: 0.00 ns | IP Count: 0
+  de0f:	90                   	nop
+  de10:	f3 0f 1e fa          	endbr64
+  de14:	68 de 00 00 00       	push   $0xde
+  de19:	f2 e9 01 f2 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 226 | Function: .plt | Range: 0xde1f - 0xde29 | Average Latency: 0.00 ns | IP Count: 0
+  de1f:	90                   	nop
+  de20:	f3 0f 1e fa          	endbr64
+  de24:	68 df 00 00 00       	push   $0xdf
+  de29:	f2 e9 f1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 227 | Function: .plt | Range: 0xde2f - 0xde39 | Average Latency: 0.00 ns | IP Count: 0
+  de2f:	90                   	nop
+  de30:	f3 0f 1e fa          	endbr64
+  de34:	68 e0 00 00 00       	push   $0xe0
+  de39:	f2 e9 e1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 228 | Function: .plt | Range: 0xde3f - 0xde49 | Average Latency: 0.00 ns | IP Count: 0
+  de3f:	90                   	nop
+  de40:	f3 0f 1e fa          	endbr64
+  de44:	68 e1 00 00 00       	push   $0xe1
+  de49:	f2 e9 d1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 229 | Function: .plt | Range: 0xde4f - 0xde59 | Average Latency: 0.00 ns | IP Count: 0
+  de4f:	90                   	nop
+  de50:	f3 0f 1e fa          	endbr64
+  de54:	68 e2 00 00 00       	push   $0xe2
+  de59:	f2 e9 c1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 230 | Function: .plt | Range: 0xde5f - 0xde69 | Average Latency: 0.00 ns | IP Count: 0
+  de5f:	90                   	nop
+  de60:	f3 0f 1e fa          	endbr64
+  de64:	68 e3 00 00 00       	push   $0xe3
+  de69:	f2 e9 b1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 231 | Function: .plt | Range: 0xde6f - 0xde79 | Average Latency: 0.00 ns | IP Count: 0
+  de6f:	90                   	nop
+  de70:	f3 0f 1e fa          	endbr64
+  de74:	68 e4 00 00 00       	push   $0xe4
+  de79:	f2 e9 a1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 232 | Function: .plt | Range: 0xde7f - 0xde89 | Average Latency: 0.00 ns | IP Count: 0
+  de7f:	90                   	nop
+  de80:	f3 0f 1e fa          	endbr64
+  de84:	68 e5 00 00 00       	push   $0xe5
+  de89:	f2 e9 91 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 233 | Function: .plt | Range: 0xde8f - 0xde99 | Average Latency: 0.00 ns | IP Count: 0
+  de8f:	90                   	nop
+  de90:	f3 0f 1e fa          	endbr64
+  de94:	68 e6 00 00 00       	push   $0xe6
+  de99:	f2 e9 81 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 234 | Function: .plt | Range: 0xde9f - 0xdea9 | Average Latency: 0.00 ns | IP Count: 0
+  de9f:	90                   	nop
+  dea0:	f3 0f 1e fa          	endbr64
+  dea4:	68 e7 00 00 00       	push   $0xe7
+  dea9:	f2 e9 71 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 235 | Function: .plt | Range: 0xdeaf - 0xdeb9 | Average Latency: 0.00 ns | IP Count: 0
+  deaf:	90                   	nop
+  deb0:	f3 0f 1e fa          	endbr64
+  deb4:	68 e8 00 00 00       	push   $0xe8
+  deb9:	f2 e9 61 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 236 | Function: .plt | Range: 0xdebf - 0xdec9 | Average Latency: 0.00 ns | IP Count: 0
+  debf:	90                   	nop
+  dec0:	f3 0f 1e fa          	endbr64
+  dec4:	68 e9 00 00 00       	push   $0xe9
+  dec9:	f2 e9 51 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 237 | Function: .plt | Range: 0xdecf - 0xded9 | Average Latency: 0.00 ns | IP Count: 0
+  decf:	90                   	nop
+  ded0:	f3 0f 1e fa          	endbr64
+  ded4:	68 ea 00 00 00       	push   $0xea
+  ded9:	f2 e9 41 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 238 | Function: .plt | Range: 0xdedf - 0xdee9 | Average Latency: 0.00 ns | IP Count: 0
+  dedf:	90                   	nop
+  dee0:	f3 0f 1e fa          	endbr64
+  dee4:	68 eb 00 00 00       	push   $0xeb
+  dee9:	f2 e9 31 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 239 | Function: .plt | Range: 0xdeef - 0xdef9 | Average Latency: 0.00 ns | IP Count: 0
+  deef:	90                   	nop
+  def0:	f3 0f 1e fa          	endbr64
+  def4:	68 ec 00 00 00       	push   $0xec
+  def9:	f2 e9 21 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 240 | Function: .plt | Range: 0xdeff - 0xdf09 | Average Latency: 0.00 ns | IP Count: 0
+  deff:	90                   	nop
+  df00:	f3 0f 1e fa          	endbr64
+  df04:	68 ed 00 00 00       	push   $0xed
+  df09:	f2 e9 11 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 241 | Function: .plt | Range: 0xdf0f - 0xdf19 | Average Latency: 0.00 ns | IP Count: 0
+  df0f:	90                   	nop
+  df10:	f3 0f 1e fa          	endbr64
+  df14:	68 ee 00 00 00       	push   $0xee
+  df19:	f2 e9 01 f1 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 242 | Function: .plt | Range: 0xdf1f - 0xdf29 | Average Latency: 0.00 ns | IP Count: 0
+  df1f:	90                   	nop
+  df20:	f3 0f 1e fa          	endbr64
+  df24:	68 ef 00 00 00       	push   $0xef
+  df29:	f2 e9 f1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 243 | Function: .plt | Range: 0xdf2f - 0xdf39 | Average Latency: 0.00 ns | IP Count: 0
+  df2f:	90                   	nop
+  df30:	f3 0f 1e fa          	endbr64
+  df34:	68 f0 00 00 00       	push   $0xf0
+  df39:	f2 e9 e1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 244 | Function: .plt | Range: 0xdf3f - 0xdf49 | Average Latency: 0.00 ns | IP Count: 0
+  df3f:	90                   	nop
+  df40:	f3 0f 1e fa          	endbr64
+  df44:	68 f1 00 00 00       	push   $0xf1
+  df49:	f2 e9 d1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 245 | Function: .plt | Range: 0xdf4f - 0xdf59 | Average Latency: 0.00 ns | IP Count: 0
+  df4f:	90                   	nop
+  df50:	f3 0f 1e fa          	endbr64
+  df54:	68 f2 00 00 00       	push   $0xf2
+  df59:	f2 e9 c1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 246 | Function: .plt | Range: 0xdf5f - 0xdf69 | Average Latency: 0.00 ns | IP Count: 0
+  df5f:	90                   	nop
+  df60:	f3 0f 1e fa          	endbr64
+  df64:	68 f3 00 00 00       	push   $0xf3
+  df69:	f2 e9 b1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 247 | Function: .plt | Range: 0xdf6f - 0xdf79 | Average Latency: 0.00 ns | IP Count: 0
+  df6f:	90                   	nop
+  df70:	f3 0f 1e fa          	endbr64
+  df74:	68 f4 00 00 00       	push   $0xf4
+  df79:	f2 e9 a1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 248 | Function: .plt | Range: 0xdf7f - 0xdf89 | Average Latency: 0.00 ns | IP Count: 0
+  df7f:	90                   	nop
+  df80:	f3 0f 1e fa          	endbr64
+  df84:	68 f5 00 00 00       	push   $0xf5
+  df89:	f2 e9 91 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 249 | Function: .plt | Range: 0xdf8f - 0xdf99 | Average Latency: 0.00 ns | IP Count: 0
+  df8f:	90                   	nop
+  df90:	f3 0f 1e fa          	endbr64
+  df94:	68 f6 00 00 00       	push   $0xf6
+  df99:	f2 e9 81 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 250 | Function: .plt | Range: 0xdf9f - 0xdfa9 | Average Latency: 0.00 ns | IP Count: 0
+  df9f:	90                   	nop
+  dfa0:	f3 0f 1e fa          	endbr64
+  dfa4:	68 f7 00 00 00       	push   $0xf7
+  dfa9:	f2 e9 71 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 251 | Function: .plt | Range: 0xdfaf - 0xdfb9 | Average Latency: 0.00 ns | IP Count: 0
+  dfaf:	90                   	nop
+  dfb0:	f3 0f 1e fa          	endbr64
+  dfb4:	68 f8 00 00 00       	push   $0xf8
+  dfb9:	f2 e9 61 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 252 | Function: .plt | Range: 0xdfbf - 0xdfc9 | Average Latency: 0.00 ns | IP Count: 0
+  dfbf:	90                   	nop
+  dfc0:	f3 0f 1e fa          	endbr64
+  dfc4:	68 f9 00 00 00       	push   $0xf9
+  dfc9:	f2 e9 51 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 253 | Function: .plt | Range: 0xdfcf - 0xdfd9 | Average Latency: 0.00 ns | IP Count: 0
+  dfcf:	90                   	nop
+  dfd0:	f3 0f 1e fa          	endbr64
+  dfd4:	68 fa 00 00 00       	push   $0xfa
+  dfd9:	f2 e9 41 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 254 | Function: .plt | Range: 0xdfdf - 0xdfe9 | Average Latency: 0.00 ns | IP Count: 0
+  dfdf:	90                   	nop
+  dfe0:	f3 0f 1e fa          	endbr64
+  dfe4:	68 fb 00 00 00       	push   $0xfb
+  dfe9:	f2 e9 31 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 255 | Function: .plt | Range: 0xdfef - 0xdff9 | Average Latency: 0.00 ns | IP Count: 0
+  dfef:	90                   	nop
+  dff0:	f3 0f 1e fa          	endbr64
+  dff4:	68 fc 00 00 00       	push   $0xfc
+  dff9:	f2 e9 21 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 256 | Function: .plt | Range: 0xdfff - 0xe009 | Average Latency: 0.00 ns | IP Count: 0
+  dfff:	90                   	nop
+  e000:	f3 0f 1e fa          	endbr64
+  e004:	68 fd 00 00 00       	push   $0xfd
+  e009:	f2 e9 11 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 257 | Function: .plt | Range: 0xe00f - 0xe019 | Average Latency: 0.00 ns | IP Count: 0
+  e00f:	90                   	nop
+  e010:	f3 0f 1e fa          	endbr64
+  e014:	68 fe 00 00 00       	push   $0xfe
+  e019:	f2 e9 01 f0 ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 258 | Function: .plt | Range: 0xe01f - 0xe029 | Average Latency: 0.00 ns | IP Count: 0
+  e01f:	90                   	nop
+  e020:	f3 0f 1e fa          	endbr64
+  e024:	68 ff 00 00 00       	push   $0xff
+  e029:	f2 e9 f1 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 259 | Function: .plt | Range: 0xe02f - 0xe039 | Average Latency: 0.00 ns | IP Count: 0
+  e02f:	90                   	nop
+  e030:	f3 0f 1e fa          	endbr64
+  e034:	68 00 01 00 00       	push   $0x100
+  e039:	f2 e9 e1 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 260 | Function: .plt | Range: 0xe03f - 0xe049 | Average Latency: 0.00 ns | IP Count: 0
+  e03f:	90                   	nop
+  e040:	f3 0f 1e fa          	endbr64
+  e044:	68 01 01 00 00       	push   $0x101
+  e049:	f2 e9 d1 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 261 | Function: .plt | Range: 0xe04f - 0xe059 | Average Latency: 0.00 ns | IP Count: 0
+  e04f:	90                   	nop
+  e050:	f3 0f 1e fa          	endbr64
+  e054:	68 02 01 00 00       	push   $0x102
+  e059:	f2 e9 c1 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 262 | Function: .plt | Range: 0xe05f - 0xe069 | Average Latency: 0.00 ns | IP Count: 0
+  e05f:	90                   	nop
+  e060:	f3 0f 1e fa          	endbr64
+  e064:	68 03 01 00 00       	push   $0x103
+  e069:	f2 e9 b1 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 263 | Function: .plt | Range: 0xe06f - 0xe079 | Average Latency: 0.00 ns | IP Count: 0
+  e06f:	90                   	nop
+  e070:	f3 0f 1e fa          	endbr64
+  e074:	68 04 01 00 00       	push   $0x104
+  e079:	f2 e9 a1 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 264 | Function: .plt | Range: 0xe07f - 0xe089 | Average Latency: 0.00 ns | IP Count: 0
+  e07f:	90                   	nop
+  e080:	f3 0f 1e fa          	endbr64
+  e084:	68 05 01 00 00       	push   $0x105
+  e089:	f2 e9 91 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 265 | Function: .plt | Range: 0xe08f - 0xe099 | Average Latency: 0.00 ns | IP Count: 0
+  e08f:	90                   	nop
+  e090:	f3 0f 1e fa          	endbr64
+  e094:	68 06 01 00 00       	push   $0x106
+  e099:	f2 e9 81 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 266 | Function: .plt | Range: 0xe09f - 0xe0a9 | Average Latency: 0.00 ns | IP Count: 0
+  e09f:	90                   	nop
+  e0a0:	f3 0f 1e fa          	endbr64
+  e0a4:	68 07 01 00 00       	push   $0x107
+  e0a9:	f2 e9 71 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 267 | Function: .plt | Range: 0xe0af - 0xe0b9 | Average Latency: 0.00 ns | IP Count: 0
+  e0af:	90                   	nop
+  e0b0:	f3 0f 1e fa          	endbr64
+  e0b4:	68 08 01 00 00       	push   $0x108
+  e0b9:	f2 e9 61 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 268 | Function: .plt | Range: 0xe0bf - 0xe0c9 | Average Latency: 0.00 ns | IP Count: 0
+  e0bf:	90                   	nop
+  e0c0:	f3 0f 1e fa          	endbr64
+  e0c4:	68 09 01 00 00       	push   $0x109
+  e0c9:	f2 e9 51 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 269 | Function: .plt | Range: 0xe0cf - 0xe0d9 | Average Latency: 0.00 ns | IP Count: 0
+  e0cf:	90                   	nop
+  e0d0:	f3 0f 1e fa          	endbr64
+  e0d4:	68 0a 01 00 00       	push   $0x10a
+  e0d9:	f2 e9 41 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 270 | Function: .plt | Range: 0xe0df - 0xe0e9 | Average Latency: 0.00 ns | IP Count: 0
+  e0df:	90                   	nop
+  e0e0:	f3 0f 1e fa          	endbr64
+  e0e4:	68 0b 01 00 00       	push   $0x10b
+  e0e9:	f2 e9 31 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 271 | Function: .plt | Range: 0xe0ef - 0xe0f9 | Average Latency: 0.00 ns | IP Count: 0
+  e0ef:	90                   	nop
+  e0f0:	f3 0f 1e fa          	endbr64
+  e0f4:	68 0c 01 00 00       	push   $0x10c
+  e0f9:	f2 e9 21 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 272 | Function: .plt | Range: 0xe0ff - 0xe109 | Average Latency: 0.00 ns | IP Count: 0
+  e0ff:	90                   	nop
+  e100:	f3 0f 1e fa          	endbr64
+  e104:	68 0d 01 00 00       	push   $0x10d
+  e109:	f2 e9 11 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 273 | Function: .plt | Range: 0xe10f - 0xe119 | Average Latency: 0.00 ns | IP Count: 0
+  e10f:	90                   	nop
+  e110:	f3 0f 1e fa          	endbr64
+  e114:	68 0e 01 00 00       	push   $0x10e
+  e119:	f2 e9 01 ef ff ff    	bnd jmp d020 <_init+0x20>
+
+ Block 274 | Function: .plt | Range: 0xe11f - 0xe11f | Average Latency: 0.00 ns | IP Count: 0
+  e11f:	90                   	nop
+
+ Block 275 | Function: __cxa_finalize@plt | Range: 0xe120 - 0xe124 | Average Latency: 0.00 ns | IP Count: 0
+  e120:	f3 0f 1e fa          	endbr64
+  e124:	f2 ff 25 8d 8d 0d 00 	bnd jmp *0xd8d8d(%rip)        # e6eb8 <__cxa_finalize@GLIBC_2.2.5>
+
+ Block 276 | Function: __cxa_finalize@plt | Range: 0xe12b - 0xe12b | Average Latency: 0.00 ns | IP Count: 0
+  e12b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 277 | Function: MPI_Type_get_envelope@plt | Range: 0xe130 - 0xe134 | Average Latency: 0.00 ns | IP Count: 0
+  e130:	f3 0f 1e fa          	endbr64
+  e134:	f2 ff 25 bd 84 0d 00 	bnd jmp *0xd84bd(%rip)        # e65f8 <MPI_Type_get_envelope@Base>
+
+ Block 278 | Function: MPI_Type_get_envelope@plt | Range: 0xe13b - 0xe13b | Average Latency: 0.00 ns | IP Count: 0
+  e13b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 279 | Function: MPI_Abort@plt | Range: 0xe140 - 0xe144 | Average Latency: 0.00 ns | IP Count: 0
+  e140:	f3 0f 1e fa          	endbr64
+  e144:	f2 ff 25 b5 84 0d 00 	bnd jmp *0xd84b5(%rip)        # e6600 <MPI_Abort@Base>
+
+ Block 280 | Function: MPI_Abort@plt | Range: 0xe14b - 0xe14b | Average Latency: 0.00 ns | IP Count: 0
+  e14b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 281 | Function: MPI_Topo_test@plt | Range: 0xe150 - 0xe154 | Average Latency: 0.00 ns | IP Count: 0
+  e150:	f3 0f 1e fa          	endbr64
+  e154:	f2 ff 25 ad 84 0d 00 	bnd jmp *0xd84ad(%rip)        # e6608 <MPI_Topo_test@Base>
+
+ Block 282 | Function: MPI_Topo_test@plt | Range: 0xe15b - 0xe15b | Average Latency: 0.00 ns | IP Count: 0
+  e15b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 283 | Function: _ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev@plt | Range: 0xe160 - 0xe164 | Average Latency: 0.00 ns | IP Count: 0
+  e160:	f3 0f 1e fa          	endbr64
+  e164:	f2 ff 25 a5 84 0d 00 	bnd jmp *0xd84a5(%rip)        # e6610 <_ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev@GLIBCXX_3.4>
+
+ Block 284 | Function: _ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev@plt | Range: 0xe16b - 0xe16b | Average Latency: 0.00 ns | IP Count: 0
+  e16b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 285 | Function: _ZSt24__throw_out_of_range_fmtPKcz@plt | Range: 0xe170 - 0xe174 | Average Latency: 0.00 ns | IP Count: 0
+  e170:	f3 0f 1e fa          	endbr64
+  e174:	f2 ff 25 9d 84 0d 00 	bnd jmp *0xd849d(%rip)        # e6618 <_ZSt24__throw_out_of_range_fmtPKcz@GLIBCXX_3.4.20>
+
+ Block 286 | Function: _ZSt24__throw_out_of_range_fmtPKcz@plt | Range: 0xe17b - 0xe17b | Average Latency: 0.00 ns | IP Count: 0
+  e17b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 287 | Function: _ZSt19__throw_logic_errorPKc@plt | Range: 0xe180 - 0xe184 | Average Latency: 0.00 ns | IP Count: 0
+  e180:	f3 0f 1e fa          	endbr64
+  e184:	f2 ff 25 95 84 0d 00 	bnd jmp *0xd8495(%rip)        # e6620 <_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4>
+
+ Block 288 | Function: _ZSt19__throw_logic_errorPKc@plt | Range: 0xe18b - 0xe18b | Average Latency: 0.00 ns | IP Count: 0
+  e18b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 289 | Function: MPI_Group_excl@plt | Range: 0xe190 - 0xe194 | Average Latency: 0.00 ns | IP Count: 0
+  e190:	f3 0f 1e fa          	endbr64
+  e194:	f2 ff 25 8d 84 0d 00 	bnd jmp *0xd848d(%rip)        # e6628 <MPI_Group_excl@Base>
+
+ Block 290 | Function: MPI_Group_excl@plt | Range: 0xe19b - 0xe19b | Average Latency: 0.00 ns | IP Count: 0
+  e19b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 291 | Function: __cxa_begin_catch@plt | Range: 0xe1a0 - 0xe1a4 | Average Latency: 0.00 ns | IP Count: 0
+  e1a0:	f3 0f 1e fa          	endbr64
+  e1a4:	f2 ff 25 85 84 0d 00 	bnd jmp *0xd8485(%rip)        # e6630 <__cxa_begin_catch@CXXABI_1.3>
+
+ Block 292 | Function: __cxa_begin_catch@plt | Range: 0xe1ab - 0xe1ab | Average Latency: 0.00 ns | IP Count: 0
+  e1ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 293 | Function: MPI_Type_create_subarray@plt | Range: 0xe1b0 - 0xe1b4 | Average Latency: 0.00 ns | IP Count: 0
+  e1b0:	f3 0f 1e fa          	endbr64
+  e1b4:	f2 ff 25 7d 84 0d 00 	bnd jmp *0xd847d(%rip)        # e6638 <MPI_Type_create_subarray@Base>
+
+ Block 294 | Function: MPI_Type_create_subarray@plt | Range: 0xe1bb - 0xe1bb | Average Latency: 0.00 ns | IP Count: 0
+  e1bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 295 | Function: memcpy@plt | Range: 0xe1c0 - 0xe1c4 | Average Latency: 0.00 ns | IP Count: 0
+  e1c0:	f3 0f 1e fa          	endbr64
+  e1c4:	f2 ff 25 75 84 0d 00 	bnd jmp *0xd8475(%rip)        # e6640 <memcpy@GLIBC_2.14>
+
+ Block 296 | Function: memcpy@plt | Range: 0xe1cb - 0xe1cb | Average Latency: 0.00 ns | IP Count: 0
+  e1cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 297 | Function: _ZSt17__throw_bad_allocv@plt | Range: 0xe1d0 - 0xe1d4 | Average Latency: 0.00 ns | IP Count: 0
+  e1d0:	f3 0f 1e fa          	endbr64
+  e1d4:	f2 ff 25 6d 84 0d 00 	bnd jmp *0xd846d(%rip)        # e6648 <_ZSt17__throw_bad_allocv@GLIBCXX_3.4>
+
+ Block 298 | Function: _ZSt17__throw_bad_allocv@plt | Range: 0xe1db - 0xe1db | Average Latency: 0.00 ns | IP Count: 0
+  e1db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 299 | Function: MPI_Win_get_name@plt | Range: 0xe1e0 - 0xe1e4 | Average Latency: 0.00 ns | IP Count: 0
+  e1e0:	f3 0f 1e fa          	endbr64
+  e1e4:	f2 ff 25 65 84 0d 00 	bnd jmp *0xd8465(%rip)        # e6650 <MPI_Win_get_name@Base>
+
+ Block 300 | Function: MPI_Win_get_name@plt | Range: 0xe1eb - 0xe1eb | Average Latency: 0.00 ns | IP Count: 0
+  e1eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 301 | Function: stat@plt | Range: 0xe1f0 - 0xe1f4 | Average Latency: 0.00 ns | IP Count: 0
+  e1f0:	f3 0f 1e fa          	endbr64
+  e1f4:	f2 ff 25 5d 84 0d 00 	bnd jmp *0xd845d(%rip)        # e6658 <stat@GLIBC_2.33>
+
+ Block 302 | Function: stat@plt | Range: 0xe1fb - 0xe1fb | Average Latency: 0.00 ns | IP Count: 0
+  e1fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 303 | Function: MPI_Wtime@plt | Range: 0xe200 - 0xe204 | Average Latency: 0.00 ns | IP Count: 0
+  e200:	f3 0f 1e fa          	endbr64
+  e204:	f2 ff 25 55 84 0d 00 	bnd jmp *0xd8455(%rip)        # e6660 <MPI_Wtime@Base>
+
+ Block 304 | Function: MPI_Wtime@plt | Range: 0xe20b - 0xe20b | Average Latency: 0.00 ns | IP Count: 0
+  e20b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 305 | Function: _ZdlPvm@plt | Range: 0xe210 - 0xe214 | Average Latency: 0.00 ns | IP Count: 0
+  e210:	f3 0f 1e fa          	endbr64
+  e214:	f2 ff 25 4d 84 0d 00 	bnd jmp *0xd844d(%rip)        # e6668 <_ZdlPvm@CXXABI_1.3.9>
+
+ Block 306 | Function: _ZdlPvm@plt | Range: 0xe21b - 0xe21b | Average Latency: 0.00 ns | IP Count: 0
+  e21b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 307 | Function: MPI_Comm_dup@plt | Range: 0xe220 - 0xe224 | Average Latency: 0.00 ns | IP Count: 0
+  e220:	f3 0f 1e fa          	endbr64
+  e224:	f2 ff 25 45 84 0d 00 	bnd jmp *0xd8445(%rip)        # e6670 <MPI_Comm_dup@Base>
+
+ Block 308 | Function: MPI_Comm_dup@plt | Range: 0xe22b - 0xe22b | Average Latency: 0.00 ns | IP Count: 0
+  e22b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 309 | Function: MPI_Graph_create@plt | Range: 0xe230 - 0xe234 | Average Latency: 0.00 ns | IP Count: 0
+  e230:	f3 0f 1e fa          	endbr64
+  e234:	f2 ff 25 3d 84 0d 00 	bnd jmp *0xd843d(%rip)        # e6678 <MPI_Graph_create@Base>
+
+ Block 310 | Function: MPI_Graph_create@plt | Range: 0xe23b - 0xe23b | Average Latency: 0.00 ns | IP Count: 0
+  e23b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 311 | Function: access@plt | Range: 0xe240 - 0xe244 | Average Latency: 0.00 ns | IP Count: 0
+  e240:	f3 0f 1e fa          	endbr64
+  e244:	f2 ff 25 35 84 0d 00 	bnd jmp *0xd8435(%rip)        # e6680 <access@GLIBC_2.2.5>
+
+ Block 312 | Function: access@plt | Range: 0xe24b - 0xe24b | Average Latency: 0.00 ns | IP Count: 0
+  e24b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 313 | Function: exp@plt | Range: 0xe250 - 0xe254 | Average Latency: 0.00 ns | IP Count: 0
+  e250:	f3 0f 1e fa          	endbr64
+  e254:	f2 ff 25 2d 84 0d 00 	bnd jmp *0xd842d(%rip)        # e6688 <exp@GLIBC_2.29>
+
+ Block 314 | Function: exp@plt | Range: 0xe25b - 0xe25b | Average Latency: 0.00 ns | IP Count: 0
+  e25b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 315 | Function: MPI_Get_count@plt | Range: 0xe260 - 0xe264 | Average Latency: 0.00 ns | IP Count: 0
+  e260:	f3 0f 1e fa          	endbr64
+  e264:	f2 ff 25 25 84 0d 00 	bnd jmp *0xd8425(%rip)        # e6690 <MPI_Get_count@Base>
+
+ Block 316 | Function: MPI_Get_count@plt | Range: 0xe26b - 0xe26b | Average Latency: 0.00 ns | IP Count: 0
+  e26b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 317 | Function: strncpy@plt | Range: 0xe270 - 0xe274 | Average Latency: 0.00 ns | IP Count: 0
+  e270:	f3 0f 1e fa          	endbr64
+  e274:	f2 ff 25 1d 84 0d 00 	bnd jmp *0xd841d(%rip)        # e6698 <strncpy@GLIBC_2.2.5>
+
+ Block 318 | Function: strncpy@plt | Range: 0xe27b - 0xe27b | Average Latency: 0.00 ns | IP Count: 0
+  e27b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 319 | Function: _Znwm@plt | Range: 0xe280 - 0xe284 | Average Latency: 0.00 ns | IP Count: 0
+  e280:	f3 0f 1e fa          	endbr64
+  e284:	f2 ff 25 15 84 0d 00 	bnd jmp *0xd8415(%rip)        # e66a0 <_Znwm@GLIBCXX_3.4>
+
+ Block 320 | Function: _Znwm@plt | Range: 0xe28b - 0xe28b | Average Latency: 0.00 ns | IP Count: 0
+  e28b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 321 | Function: MPI_Op_free@plt | Range: 0xe290 - 0xe294 | Average Latency: 0.00 ns | IP Count: 0
+  e290:	f3 0f 1e fa          	endbr64
+  e294:	f2 ff 25 0d 84 0d 00 	bnd jmp *0xd840d(%rip)        # e66a8 <MPI_Op_free@Base>
+
+ Block 322 | Function: MPI_Op_free@plt | Range: 0xe29b - 0xe29b | Average Latency: 0.00 ns | IP Count: 0
+  e29b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 323 | Function: memmove@plt | Range: 0xe2a0 - 0xe2a4 | Average Latency: 0.00 ns | IP Count: 0
+  e2a0:	f3 0f 1e fa          	endbr64
+  e2a4:	f2 ff 25 05 84 0d 00 	bnd jmp *0xd8405(%rip)        # e66b0 <memmove@GLIBC_2.2.5>
+
+ Block 324 | Function: memmove@plt | Range: 0xe2ab - 0xe2ab | Average Latency: 0.00 ns | IP Count: 0
+  e2ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 325 | Function: GOMP_atomic_end@plt | Range: 0xe2b0 - 0xe2b4 | Average Latency: 0.00 ns | IP Count: 0
+  e2b0:	f3 0f 1e fa          	endbr64
+  e2b4:	f2 ff 25 fd 83 0d 00 	bnd jmp *0xd83fd(%rip)        # e66b8 <GOMP_atomic_end@GOMP_1.0>
+
+ Block 326 | Function: GOMP_atomic_end@plt | Range: 0xe2bb - 0xe2bb | Average Latency: 0.00 ns | IP Count: 0
+  e2bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 327 | Function: _ZNSi7getlineEPclc@plt | Range: 0xe2c0 - 0xe2c4 | Average Latency: 0.00 ns | IP Count: 0
+  e2c0:	f3 0f 1e fa          	endbr64
+  e2c4:	f2 ff 25 f5 83 0d 00 	bnd jmp *0xd83f5(%rip)        # e66c0 <_ZNSi7getlineEPclc@GLIBCXX_3.4>
+
+ Block 328 | Function: _ZNSi7getlineEPclc@plt | Range: 0xe2cb - 0xe2cb | Average Latency: 0.00 ns | IP Count: 0
+  e2cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 329 | Function: __isoc99_fscanf@plt | Range: 0xe2d0 - 0xe2d4 | Average Latency: 0.00 ns | IP Count: 0
+  e2d0:	f3 0f 1e fa          	endbr64
+  e2d4:	f2 ff 25 ed 83 0d 00 	bnd jmp *0xd83ed(%rip)        # e66c8 <__isoc99_fscanf@GLIBC_2.7>
+
+ Block 330 | Function: __isoc99_fscanf@plt | Range: 0xe2db - 0xe2db | Average Latency: 0.00 ns | IP Count: 0
+  e2db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 331 | Function: MPI_Graph_neighbors@plt | Range: 0xe2e0 - 0xe2e4 | Average Latency: 0.00 ns | IP Count: 0
+  e2e0:	f3 0f 1e fa          	endbr64
+  e2e4:	f2 ff 25 e5 83 0d 00 	bnd jmp *0xd83e5(%rip)        # e66d0 <MPI_Graph_neighbors@Base>
+
+ Block 332 | Function: MPI_Graph_neighbors@plt | Range: 0xe2eb - 0xe2eb | Average Latency: 0.00 ns | IP Count: 0
+  e2eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 333 | Function: MPI_Grequest_complete@plt | Range: 0xe2f0 - 0xe2f4 | Average Latency: 0.00 ns | IP Count: 0
+  e2f0:	f3 0f 1e fa          	endbr64
+  e2f4:	f2 ff 25 dd 83 0d 00 	bnd jmp *0xd83dd(%rip)        # e66d8 <MPI_Grequest_complete@Base>
+
+ Block 334 | Function: MPI_Grequest_complete@plt | Range: 0xe2fb - 0xe2fb | Average Latency: 0.00 ns | IP Count: 0
+  e2fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+ Block 335 | Function: _ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv@plt | Range: 0xe300 - 0xe304 | Average Latency: 0.00 ns | IP Count: 0
+  e300:	f3 0f 1e fa          	endbr64
+  e304:	f2 ff 25 d5 83 0d 00 	bnd jmp *0xd83d5(%rip)        # e66e0 <_ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv@GLIBCXX_3.4>
+
+ Block 336 | Function: _ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv@plt | Range: 0xe30b - 0xe30b | Average Latency: 0.00 ns | IP Count: 0
+  e30b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+

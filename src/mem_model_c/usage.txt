@@ -1,0 +1,26 @@
+# Compile
+make
+
+# Run with default settings (both models, both file modes, built-in example app list)
+./dram_simulator --input-dir <dir with *_dram_input.csv>
+
+# Run only contention model (Model 1)
+./dram_simulator --contention-only --input-dir <dir>
+
+# Run only queue model (Model 2)
+./dram_simulator --queue-only --input-dir <dir>
+
+# Run only without file writing
+./dram_simulator --no-files-only --input-dir <dir>
+
+# Run only with file writing
+./dram_simulator --files-only --input-dir <dir>
+
+# Select applications / run numbers
+./dram_simulator --input-dir <dir> --apps bc,bfs,cc --runs 0,1
+
+# Set custom output directory / config file
+./dram_simulator --input-dir <dir> --output ./results --config memory_config.ini
+
+# Compile debug version
+make debug

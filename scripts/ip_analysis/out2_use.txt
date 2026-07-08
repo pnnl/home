@@ -1,0 +1,220 @@
+Total IPs from CSV: 728
+
+Basic Block Latency Summary:
+
+ Block 26416 | Function: .dyninstInst | Range: 0x101016 - 0x10101f | Average Latency: 48.40 ns | IP Count: 1
+
+ Block 26460 | Function: .dyninstInst | Range: 0x10161c - 0x101671 | Average Latency: 103.32 ns | IP Count: 3
+
+ Block 27516 | Function: .dyninstInst | Range: 0x1094ff - 0x109584 | Average Latency: 81.16 ns | IP Count: 3
+
+ Block 27522 | Function: .dyninstInst | Range: 0x109625 - 0x10963b | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 27592 | Function: .dyninstInst | Range: 0x109cb1 - 0x109cdf | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 27996 | Function: .dyninstInst | Range: 0x10e60c - 0x10e64a | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 27999 | Function: .dyninstInst | Range: 0x10e6a1 - 0x10e6c5 | Average Latency: 50.40 ns | IP Count: 1
+
+ Block 28002 | Function: .dyninstInst | Range: 0x10e71c - 0x10e740 | Average Latency: 76.86 ns | IP Count: 1
+
+ Block 28003 | Function: .dyninstInst | Range: 0x10e745 - 0x10e769 | Average Latency: 103.32 ns | IP Count: 1
+
+ Block 28007 | Function: .dyninstInst | Range: 0x10e7f1 - 0x10e815 | Average Latency: 128.78 ns | IP Count: 1
+
+ Block 28010 | Function: .dyninstInst | Range: 0x10e86c - 0x10e890 | Average Latency: 155.24 ns | IP Count: 1
+
+ Block 28012 | Function: .dyninstInst | Range: 0x10e8be - 0x10e8e2 | Average Latency: 181.70 ns | IP Count: 1
+
+ Block 28014 | Function: .dyninstInst | Range: 0x10e910 - 0x10e934 | Average Latency: 207.16 ns | IP Count: 1
+
+ Block 28019 | Function: .dyninstInst | Range: 0x10e9dd - 0x10ea01 | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 28022 | Function: .dyninstInst | Range: 0x10ea58 - 0x10ea7c | Average Latency: 50.40 ns | IP Count: 1
+
+ Block 28025 | Function: .dyninstInst | Range: 0x10ead3 - 0x10eaf7 | Average Latency: 76.86 ns | IP Count: 1
+
+ Block 28027 | Function: .dyninstInst | Range: 0x10eb25 - 0x10eb49 | Average Latency: 103.32 ns | IP Count: 1
+
+ Block 28030 | Function: .dyninstInst | Range: 0x10eba0 - 0x10ebc4 | Average Latency: 129.78 ns | IP Count: 1
+
+ Block 28032 | Function: .dyninstInst | Range: 0x10ebf2 - 0x10ec16 | Average Latency: 156.24 ns | IP Count: 1
+
+ Block 28038 | Function: .dyninstInst | Range: 0x10ed25 - 0x10ed61 | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 28040 | Function: .dyninstInst | Range: 0x10ed9b - 0x10edd2 | Average Latency: 23.94 ns | IP Count: 2
+
+ Block 28042 | Function: .dyninstInst | Range: 0x10ee0c - 0x10ee43 | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 28045 | Function: .dyninstInst | Range: 0x10eea6 - 0x10eeca | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 28047 | Function: .dyninstInst | Range: 0x10eef8 - 0x10ef24 | Average Latency: 50.40 ns | IP Count: 1
+
+ Block 28048 | Function: .dyninstInst | Range: 0x10ef29 - 0x10ef3e | Average Latency: 76.86 ns | IP Count: 1
+
+ Block 28049 | Function: .dyninstInst | Range: 0x10ef43 - 0x10ef58 | Average Latency: 103.32 ns | IP Count: 1
+
+ Block 28050 | Function: .dyninstInst | Range: 0x10ef5d - 0x10ef72 | Average Latency: 129.78 ns | IP Count: 1
+
+ Block 28051 | Function: .dyninstInst | Range: 0x10ef77 - 0x10ef8c | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 28052 | Function: .dyninstInst | Range: 0x10ef91 - 0x10efa6 | Average Latency: 50.40 ns | IP Count: 1
+
+ Block 28053 | Function: .dyninstInst | Range: 0x10efab - 0x10efc0 | Average Latency: 76.86 ns | IP Count: 1
+
+ Block 28054 | Function: .dyninstInst | Range: 0x10efc5 - 0x10efda | Average Latency: 103.32 ns | IP Count: 1
+
+ Block 28055 | Function: .dyninstInst | Range: 0x10efdf - 0x10f003 | Average Latency: 129.78 ns | IP Count: 1
+
+ Block 28057 | Function: .dyninstInst | Range: 0x10f031 - 0x10f055 | Average Latency: 156.24 ns | IP Count: 1
+
+ Block 28060 | Function: .dyninstInst | Range: 0x10f0ac - 0x10f0d0 | Average Latency: 182.70 ns | IP Count: 1
+
+ Block 28068 | Function: .dyninstInst | Range: 0x10f1f4 - 0x10f218 | Average Latency: 209.16 ns | IP Count: 1
+
+ Block 28080 | Function: .dyninstInst | Range: 0x10f343 - 0x10f3aa | Average Latency: 66.06 ns | IP Count: 7
+
+ Block 28082 | Function: .dyninstInst | Range: 0x10f3b6 - 0x10f561 | Average Latency: 109.10 ns | IP Count: 97
+
+ Block 28123 | Function: .dyninstInst | Range: 0x11073f - 0x1108d0 | Average Latency: 191.13 ns | IP Count: 2
+
+ Block 28198 | Function: .dyninstInst | Range: 0x111190 - 0x1111af | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 28810 | Function: .dyninstInst | Range: 0x116120 - 0x1162ef | Average Latency: 76.20 ns | IP Count: 7
+
+ Block 28812 | Function: .dyninstInst | Range: 0x11635a - 0x1164f1 | Average Latency: 48.64 ns | IP Count: 6
+
+ Block 28817 | Function: .dyninstInst | Range: 0x116a8b - 0x116d07 | Average Latency: 47.21 ns | IP Count: 3
+
+ Block 28818 | Function: .dyninstInst | Range: 0x116d0c - 0x116d41 | Average Latency: 94.76 ns | IP Count: 1
+
+ Block 29847 | Function: .dyninstInst | Range: 0x1293fb - 0x1294a3 | Average Latency: 135.89 ns | IP Count: 5
+
+ Block 29965 | Function: .dyninstInst | Range: 0x12ad97 - 0x12ae38 | Average Latency: 41.58 ns | IP Count: 1
+
+ Block 29970 | Function: .dyninstInst | Range: 0x12af56 - 0x12affa | Average Latency: 112.64 ns | IP Count: 4
+
+ Block 30006 | Function: .dyninstInst | Range: 0x12b426 - 0x12b4b9 | Average Latency: 62.37 ns | IP Count: 2
+
+ Block 30007 | Function: .dyninstInst | Range: 0x12b4be - 0x12b564 | Average Latency: 135.13 ns | IP Count: 4
+
+ Block 30008 | Function: .dyninstInst | Range: 0x12b569 - 0x12b5a2 | Average Latency: 51.92 ns | IP Count: 1
+
+ Block 30009 | Function: .dyninstInst | Range: 0x12b5a7 - 0x12b657 | Average Latency: 167.21 ns | IP Count: 2
+
+ Block 30011 | Function: .dyninstInst | Range: 0x12b6bc - 0x12b708 | Average Latency: 27.38 ns | IP Count: 2
+
+ Block 30014 | Function: .dyninstInst | Range: 0x12b72f - 0x12b779 | Average Latency: 43.34 ns | IP Count: 1
+
+ Block 30017 | Function: .dyninstInst | Range: 0x12b79d - 0x12b7e7 | Average Latency: 275.02 ns | IP Count: 1
+
+ Block 30042 | Function: .dyninstInst | Range: 0x12bb86 - 0x12bbd3 | Average Latency: 340.17 ns | IP Count: 2
+
+ Block 30043 | Function: .dyninstInst | Range: 0x12bbd8 - 0x12bdfc | Average Latency: 39.69 ns | IP Count: 2
+
+ Block 30226 | Function: .dyninstInst | Range: 0x12d9a8 - 0x12d9f4 | Average Latency: 25.20 ns | IP Count: 2
+
+ Block 30261 | Function: .dyninstInst | Range: 0x12df73 - 0x12dfbd | Average Latency: 38.88 ns | IP Count: 1
+
+ Block 31749 | Function: .dyninstInst | Range: 0x13a8b4 - 0x13ab27 | Average Latency: 171.21 ns | IP Count: 3
+
+ Block 31808 | Function: .dyninstInst | Range: 0x13b694 - 0x13c110 | Average Latency: 78.12 ns | IP Count: 7
+
+ Block 31809 | Function: .dyninstInst | Range: 0x13c115 - 0x13c134 | Average Latency: 180.70 ns | IP Count: 1
+
+ Block 31810 | Function: .dyninstInst | Range: 0x13c139 - 0x13c21b | Average Latency: 207.16 ns | IP Count: 1
+
+ Block 31993 | Function: .dyninstInst | Range: 0x13e1bd - 0x13e1cb | Average Latency: 118.70 ns | IP Count: 1
+
+ Block 31994 | Function: .dyninstInst | Range: 0x13e1d0 - 0x13e1ee | Average Latency: 52.38 ns | IP Count: 1
+
+ Block 32057 | Function: .dyninstInst | Range: 0x13f53e - 0x13f57d | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 32061 | Function: .dyninstInst | Range: 0x13f621 - 0x13f662 | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 32063 | Function: .dyninstInst | Range: 0x13f69c - 0x13f6e5 | Average Latency: 37.17 ns | IP Count: 2
+
+ Block 32101 | Function: .dyninstInst | Range: 0x13fdf6 - 0x13fe60 | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 32103 | Function: .dyninstInst | Range: 0x13fe8f - 0x13fed6 | Average Latency: 47.88 ns | IP Count: 1
+
+ Block 32580 | Function: .dyninstInst | Range: 0x14436f - 0x1443dd | Average Latency: 263.03 ns | IP Count: 2
+
+ Block 32582 | Function: .dyninstInst | Range: 0x1443f6 - 0x144495 | Average Latency: 256.02 ns | IP Count: 5
+
+ Block 32586 | Function: .dyninstInst | Range: 0x1444f8 - 0x14451b | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 32588 | Function: .dyninstInst | Range: 0x14453b - 0x1445e8 | Average Latency: 23.94 ns | IP Count: 3
+
+ Block 32589 | Function: .dyninstInst | Range: 0x1445ed - 0x144645 | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 32610 | Function: .dyninstInst | Range: 0x144a99 - 0x144adc | Average Latency: 75.12 ns | IP Count: 1
+
+ Block 32876 | Function: .dyninstInst | Range: 0x146d36 - 0x146eec | Average Latency: 108.22 ns | IP Count: 9
+
+ Block 32883 | Function: .dyninstInst | Range: 0x146f39 - 0x147222 | Average Latency: 94.89 ns | IP Count: 17
+
+ Block 32885 | Function: .dyninstInst | Range: 0x147233 - 0x14747a | Average Latency: 248.85 ns | IP Count: 8
+
+ Block 32891 | Function: .dyninstInst | Range: 0x1474e2 - 0x147513 | Average Latency: 76.86 ns | IP Count: 1
+
+ Block 33011 | Function: .dyninstInst | Range: 0x148323 - 0x148355 | Average Latency: 38.40 ns | IP Count: 1
+
+ Block 33016 | Function: .dyninstInst | Range: 0x1483cc - 0x1483fe | Average Latency: 39.06 ns | IP Count: 4
+
+ Block 33018 | Function: .dyninstInst | Range: 0x14840a - 0x1484b7 | Average Latency: 461.07 ns | IP Count: 180515
+
+ Block 33020 | Function: .dyninstInst | Range: 0x1484c3 - 0x148503 | Average Latency: 75.98 ns | IP Count: 3
+
+ Block 33022 | Function: .dyninstInst | Range: 0x14850f - 0x1485c9 | Average Latency: 196.67 ns | IP Count: 47508
+
+ Block 33744 | Function: .dyninstInst | Range: 0x15d378 - 0x15d4dc | Average Latency: 132.59 ns | IP Count: 39
+
+ Block 33745 | Function: .dyninstInst | Range: 0x15d4de - 0x15d58c | Average Latency: 141.87 ns | IP Count: 35
+
+ Block 33763 | Function: .dyninstInst | Range: 0x15dd0d - 0x15de71 | Average Latency: 111.05 ns | IP Count: 31
+
+ Block 33764 | Function: .dyninstInst | Range: 0x15de73 - 0x15df21 | Average Latency: 124.81 ns | IP Count: 32
+
+ Block 34457 | Function: .dyninstInst | Range: 0x1694e8 - 0x16987b | Average Latency: 190.19 ns | IP Count: 1686
+
+ Block 34464 | Function: .dyninstInst | Range: 0x169b21 - 0x169b66 | Average Latency: 56.56 ns | IP Count: 1
+
+ Block 34466 | Function: .dyninstInst | Range: 0x169b72 - 0x16a178 | Average Latency: 187.22 ns | IP Count: 4683
+
+ Block 34471 | Function: .dyninstInst | Range: 0x16a26d - 0x16a407 | Average Latency: 195.56 ns | IP Count: 2430
+
+ Block 34474 | Function: .dyninstInst | Range: 0x16a445 - 0x16a4a8 | Average Latency: 95.76 ns | IP Count: 1
+
+ Block 34476 | Function: .dyninstInst | Range: 0x16a4b5 - 0x16a8b3 | Average Latency: 196.94 ns | IP Count: 375
+
+ Block 34606 | Function: .dyninstInst | Range: 0x174475 - 0x174d50 | Average Latency: 140.32 ns | IP Count: 5182
+
+ Block 34646 | Function: .dyninstInst | Range: 0x181e1e - 0x181f38 | Average Latency: 150.28 ns | IP Count: 1
+
+ Block 34791 | Function: .dyninstInst | Range: 0x186914 - 0x186b41 | Average Latency: 200.04 ns | IP Count: 1
+
+ Block 34793 | Function: .dyninstInst | Range: 0x186b5a - 0x18b641 | Average Latency: 171.97 ns | IP Count: 272016
+
+ Block 34794 | Function: .dyninstInst | Range: 0x18b646 - 0x18b6b2 | Average Latency: 33.07 ns | IP Count: 4
+
+ Block 34797 | Function: .dyninstInst | Range: 0x192945 - 0x19a152 | Average Latency: 179.46 ns | IP Count: 9404
+
+ Block 34802 | Function: .dyninstInst | Range: 0x19a3cd - 0x19a3fb | Average Latency: 23.94 ns | IP Count: 1
+
+ Block 36764 | Function: .dyninstInst | Range: 0x1c1550 - 0x1c170d | Average Latency: 116.07 ns | IP Count: 2
+
+ Block 36776 | Function: .dyninstInst | Range: 0x1c196d - 0x1c1a12 | Average Latency: 205.54 ns | IP Count: 4
+
+ Block 37060 | Function: .dyninstInst | Range: 0x1c5e16 - 0x1c5e3e | Average Latency: 39.69 ns | IP Count: 2
+
+ Block 37061 | Function: .dyninstInst | Range: 0x1c5e43 - 0x1c5e70 | Average Latency: 78.38 ns | IP Count: 1
+
+ Block 37062 | Function: .dyninstInst | Range: 0x1c5e75 - 0x1c5ed8 | Average Latency: 26.46 ns | IP Count: 1
+
+Function-Level Aggregation (Total IPs Mapped):
+ Function '.dyninstInst': Total IPs = 524225
+
+Summary:
+Total Blocks hit: 105
+Total Functions hit: 1

@@ -1,0 +1,2001 @@
+
+sw4lite-memgaze:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+000000000000d000 <_init>:
+    d000:	e9 fb 3f 0f 00       	jmp    101000 <_init_dyninst>
+    d005:	83 ec 08             	sub    $0x8,%esp
+    d008:	48 8b 05 d1 9e 0d 00 	mov    0xd9ed1(%rip),%rax        # e6ee0 <__gmon_start__>
+    d00f:	48 85 c0             	test   %rax,%rax
+    d012:	74 02                	je     d016 <_init+0x16>
+    d014:	cc                   	int3   
+    d015:	d0 e9                	shr    %cl
+    d017:	fb                   	sti    
+    d018:	3f                   	(bad)  
+    d019:	0f                   	.byte 0xf
+	...
+
+Disassembly of section .plt:
+
+000000000000d020 <.plt>:
+    d020:	ff 35 c2 95 0d 00    	push   0xd95c2(%rip)        # e65e8 <_GLOBAL_OFFSET_TABLE_+0x8>
+    d026:	f2 ff 25 c3 95 0d 00 	bnd jmp *0xd95c3(%rip)        # e65f0 <_GLOBAL_OFFSET_TABLE_+0x10>
+    d02d:	0f 1f 00             	nopl   (%rax)
+    d030:	f3 0f 1e fa          	endbr64 
+    d034:	68 00 00 00 00       	push   $0x0
+    d039:	f2 e9 e1 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d03f:	90                   	nop
+    d040:	f3 0f 1e fa          	endbr64 
+    d044:	68 01 00 00 00       	push   $0x1
+    d049:	f2 e9 d1 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d04f:	90                   	nop
+    d050:	f3 0f 1e fa          	endbr64 
+    d054:	68 02 00 00 00       	push   $0x2
+    d059:	f2 e9 c1 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d05f:	90                   	nop
+    d060:	f3 0f 1e fa          	endbr64 
+    d064:	68 03 00 00 00       	push   $0x3
+    d069:	f2 e9 b1 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d06f:	90                   	nop
+    d070:	f3 0f 1e fa          	endbr64 
+    d074:	68 04 00 00 00       	push   $0x4
+    d079:	f2 e9 a1 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d07f:	90                   	nop
+    d080:	f3 0f 1e fa          	endbr64 
+    d084:	68 05 00 00 00       	push   $0x5
+    d089:	f2 e9 91 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d08f:	90                   	nop
+    d090:	f3 0f 1e fa          	endbr64 
+    d094:	68 06 00 00 00       	push   $0x6
+    d099:	f2 e9 81 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d09f:	90                   	nop
+    d0a0:	f3 0f 1e fa          	endbr64 
+    d0a4:	68 07 00 00 00       	push   $0x7
+    d0a9:	f2 e9 71 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d0af:	90                   	nop
+    d0b0:	f3 0f 1e fa          	endbr64 
+    d0b4:	68 08 00 00 00       	push   $0x8
+    d0b9:	f2 e9 61 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d0bf:	90                   	nop
+    d0c0:	f3 0f 1e fa          	endbr64 
+    d0c4:	68 09 00 00 00       	push   $0x9
+    d0c9:	f2 e9 51 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d0cf:	90                   	nop
+    d0d0:	f3 0f 1e fa          	endbr64 
+    d0d4:	68 0a 00 00 00       	push   $0xa
+    d0d9:	f2 e9 41 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d0df:	90                   	nop
+    d0e0:	f3 0f 1e fa          	endbr64 
+    d0e4:	68 0b 00 00 00       	push   $0xb
+    d0e9:	f2 e9 31 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d0ef:	90                   	nop
+    d0f0:	f3 0f 1e fa          	endbr64 
+    d0f4:	68 0c 00 00 00       	push   $0xc
+    d0f9:	f2 e9 21 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d0ff:	90                   	nop
+    d100:	f3 0f 1e fa          	endbr64 
+    d104:	68 0d 00 00 00       	push   $0xd
+    d109:	f2 e9 11 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d10f:	90                   	nop
+    d110:	f3 0f 1e fa          	endbr64 
+    d114:	68 0e 00 00 00       	push   $0xe
+    d119:	f2 e9 01 ff ff ff    	bnd jmp d020 <_init+0x20>
+    d11f:	90                   	nop
+    d120:	f3 0f 1e fa          	endbr64 
+    d124:	68 0f 00 00 00       	push   $0xf
+    d129:	f2 e9 f1 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d12f:	90                   	nop
+    d130:	f3 0f 1e fa          	endbr64 
+    d134:	68 10 00 00 00       	push   $0x10
+    d139:	f2 e9 e1 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d13f:	90                   	nop
+    d140:	f3 0f 1e fa          	endbr64 
+    d144:	68 11 00 00 00       	push   $0x11
+    d149:	f2 e9 d1 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d14f:	90                   	nop
+    d150:	f3 0f 1e fa          	endbr64 
+    d154:	68 12 00 00 00       	push   $0x12
+    d159:	f2 e9 c1 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d15f:	90                   	nop
+    d160:	f3 0f 1e fa          	endbr64 
+    d164:	68 13 00 00 00       	push   $0x13
+    d169:	f2 e9 b1 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d16f:	90                   	nop
+    d170:	f3 0f 1e fa          	endbr64 
+    d174:	68 14 00 00 00       	push   $0x14
+    d179:	f2 e9 a1 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d17f:	90                   	nop
+    d180:	f3 0f 1e fa          	endbr64 
+    d184:	68 15 00 00 00       	push   $0x15
+    d189:	f2 e9 91 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d18f:	90                   	nop
+    d190:	f3 0f 1e fa          	endbr64 
+    d194:	68 16 00 00 00       	push   $0x16
+    d199:	f2 e9 81 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d19f:	90                   	nop
+    d1a0:	f3 0f 1e fa          	endbr64 
+    d1a4:	68 17 00 00 00       	push   $0x17
+    d1a9:	f2 e9 71 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d1af:	90                   	nop
+    d1b0:	f3 0f 1e fa          	endbr64 
+    d1b4:	68 18 00 00 00       	push   $0x18
+    d1b9:	f2 e9 61 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d1bf:	90                   	nop
+    d1c0:	f3 0f 1e fa          	endbr64 
+    d1c4:	68 19 00 00 00       	push   $0x19
+    d1c9:	f2 e9 51 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d1cf:	90                   	nop
+    d1d0:	f3 0f 1e fa          	endbr64 
+    d1d4:	68 1a 00 00 00       	push   $0x1a
+    d1d9:	f2 e9 41 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d1df:	90                   	nop
+    d1e0:	f3 0f 1e fa          	endbr64 
+    d1e4:	68 1b 00 00 00       	push   $0x1b
+    d1e9:	f2 e9 31 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d1ef:	90                   	nop
+    d1f0:	f3 0f 1e fa          	endbr64 
+    d1f4:	68 1c 00 00 00       	push   $0x1c
+    d1f9:	f2 e9 21 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d1ff:	90                   	nop
+    d200:	f3 0f 1e fa          	endbr64 
+    d204:	68 1d 00 00 00       	push   $0x1d
+    d209:	f2 e9 11 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d20f:	90                   	nop
+    d210:	f3 0f 1e fa          	endbr64 
+    d214:	68 1e 00 00 00       	push   $0x1e
+    d219:	f2 e9 01 fe ff ff    	bnd jmp d020 <_init+0x20>
+    d21f:	90                   	nop
+    d220:	f3 0f 1e fa          	endbr64 
+    d224:	68 1f 00 00 00       	push   $0x1f
+    d229:	f2 e9 f1 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d22f:	90                   	nop
+    d230:	f3 0f 1e fa          	endbr64 
+    d234:	68 20 00 00 00       	push   $0x20
+    d239:	f2 e9 e1 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d23f:	90                   	nop
+    d240:	f3 0f 1e fa          	endbr64 
+    d244:	68 21 00 00 00       	push   $0x21
+    d249:	f2 e9 d1 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d24f:	90                   	nop
+    d250:	f3 0f 1e fa          	endbr64 
+    d254:	68 22 00 00 00       	push   $0x22
+    d259:	f2 e9 c1 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d25f:	90                   	nop
+    d260:	f3 0f 1e fa          	endbr64 
+    d264:	68 23 00 00 00       	push   $0x23
+    d269:	f2 e9 b1 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d26f:	90                   	nop
+    d270:	f3 0f 1e fa          	endbr64 
+    d274:	68 24 00 00 00       	push   $0x24
+    d279:	f2 e9 a1 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d27f:	90                   	nop
+    d280:	f3 0f 1e fa          	endbr64 
+    d284:	68 25 00 00 00       	push   $0x25
+    d289:	f2 e9 91 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d28f:	90                   	nop
+    d290:	f3 0f 1e fa          	endbr64 
+    d294:	68 26 00 00 00       	push   $0x26
+    d299:	f2 e9 81 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d29f:	90                   	nop
+    d2a0:	f3 0f 1e fa          	endbr64 
+    d2a4:	68 27 00 00 00       	push   $0x27
+    d2a9:	f2 e9 71 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d2af:	90                   	nop
+    d2b0:	f3 0f 1e fa          	endbr64 
+    d2b4:	68 28 00 00 00       	push   $0x28
+    d2b9:	f2 e9 61 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d2bf:	90                   	nop
+    d2c0:	f3 0f 1e fa          	endbr64 
+    d2c4:	68 29 00 00 00       	push   $0x29
+    d2c9:	f2 e9 51 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d2cf:	90                   	nop
+    d2d0:	f3 0f 1e fa          	endbr64 
+    d2d4:	68 2a 00 00 00       	push   $0x2a
+    d2d9:	f2 e9 41 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d2df:	90                   	nop
+    d2e0:	f3 0f 1e fa          	endbr64 
+    d2e4:	68 2b 00 00 00       	push   $0x2b
+    d2e9:	f2 e9 31 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d2ef:	90                   	nop
+    d2f0:	f3 0f 1e fa          	endbr64 
+    d2f4:	68 2c 00 00 00       	push   $0x2c
+    d2f9:	f2 e9 21 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d2ff:	90                   	nop
+    d300:	f3 0f 1e fa          	endbr64 
+    d304:	68 2d 00 00 00       	push   $0x2d
+    d309:	f2 e9 11 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d30f:	90                   	nop
+    d310:	f3 0f 1e fa          	endbr64 
+    d314:	68 2e 00 00 00       	push   $0x2e
+    d319:	f2 e9 01 fd ff ff    	bnd jmp d020 <_init+0x20>
+    d31f:	90                   	nop
+    d320:	f3 0f 1e fa          	endbr64 
+    d324:	68 2f 00 00 00       	push   $0x2f
+    d329:	f2 e9 f1 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d32f:	90                   	nop
+    d330:	f3 0f 1e fa          	endbr64 
+    d334:	68 30 00 00 00       	push   $0x30
+    d339:	f2 e9 e1 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d33f:	90                   	nop
+    d340:	f3 0f 1e fa          	endbr64 
+    d344:	68 31 00 00 00       	push   $0x31
+    d349:	f2 e9 d1 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d34f:	90                   	nop
+    d350:	f3 0f 1e fa          	endbr64 
+    d354:	68 32 00 00 00       	push   $0x32
+    d359:	f2 e9 c1 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d35f:	90                   	nop
+    d360:	f3 0f 1e fa          	endbr64 
+    d364:	68 33 00 00 00       	push   $0x33
+    d369:	f2 e9 b1 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d36f:	90                   	nop
+    d370:	f3 0f 1e fa          	endbr64 
+    d374:	68 34 00 00 00       	push   $0x34
+    d379:	f2 e9 a1 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d37f:	90                   	nop
+    d380:	f3 0f 1e fa          	endbr64 
+    d384:	68 35 00 00 00       	push   $0x35
+    d389:	f2 e9 91 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d38f:	90                   	nop
+    d390:	f3 0f 1e fa          	endbr64 
+    d394:	68 36 00 00 00       	push   $0x36
+    d399:	f2 e9 81 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d39f:	90                   	nop
+    d3a0:	f3 0f 1e fa          	endbr64 
+    d3a4:	68 37 00 00 00       	push   $0x37
+    d3a9:	f2 e9 71 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d3af:	90                   	nop
+    d3b0:	f3 0f 1e fa          	endbr64 
+    d3b4:	68 38 00 00 00       	push   $0x38
+    d3b9:	f2 e9 61 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d3bf:	90                   	nop
+    d3c0:	f3 0f 1e fa          	endbr64 
+    d3c4:	68 39 00 00 00       	push   $0x39
+    d3c9:	f2 e9 51 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d3cf:	90                   	nop
+    d3d0:	f3 0f 1e fa          	endbr64 
+    d3d4:	68 3a 00 00 00       	push   $0x3a
+    d3d9:	f2 e9 41 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d3df:	90                   	nop
+    d3e0:	f3 0f 1e fa          	endbr64 
+    d3e4:	68 3b 00 00 00       	push   $0x3b
+    d3e9:	f2 e9 31 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d3ef:	90                   	nop
+    d3f0:	f3 0f 1e fa          	endbr64 
+    d3f4:	68 3c 00 00 00       	push   $0x3c
+    d3f9:	f2 e9 21 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d3ff:	90                   	nop
+    d400:	f3 0f 1e fa          	endbr64 
+    d404:	68 3d 00 00 00       	push   $0x3d
+    d409:	f2 e9 11 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d40f:	90                   	nop
+    d410:	f3 0f 1e fa          	endbr64 
+    d414:	68 3e 00 00 00       	push   $0x3e
+    d419:	f2 e9 01 fc ff ff    	bnd jmp d020 <_init+0x20>
+    d41f:	90                   	nop
+    d420:	f3 0f 1e fa          	endbr64 
+    d424:	68 3f 00 00 00       	push   $0x3f
+    d429:	f2 e9 f1 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d42f:	90                   	nop
+    d430:	f3 0f 1e fa          	endbr64 
+    d434:	68 40 00 00 00       	push   $0x40
+    d439:	f2 e9 e1 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d43f:	90                   	nop
+    d440:	f3 0f 1e fa          	endbr64 
+    d444:	68 41 00 00 00       	push   $0x41
+    d449:	f2 e9 d1 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d44f:	90                   	nop
+    d450:	f3 0f 1e fa          	endbr64 
+    d454:	68 42 00 00 00       	push   $0x42
+    d459:	f2 e9 c1 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d45f:	90                   	nop
+    d460:	f3 0f 1e fa          	endbr64 
+    d464:	68 43 00 00 00       	push   $0x43
+    d469:	f2 e9 b1 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d46f:	90                   	nop
+    d470:	f3 0f 1e fa          	endbr64 
+    d474:	68 44 00 00 00       	push   $0x44
+    d479:	f2 e9 a1 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d47f:	90                   	nop
+    d480:	f3 0f 1e fa          	endbr64 
+    d484:	68 45 00 00 00       	push   $0x45
+    d489:	f2 e9 91 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d48f:	90                   	nop
+    d490:	f3 0f 1e fa          	endbr64 
+    d494:	68 46 00 00 00       	push   $0x46
+    d499:	f2 e9 81 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d49f:	90                   	nop
+    d4a0:	f3 0f 1e fa          	endbr64 
+    d4a4:	68 47 00 00 00       	push   $0x47
+    d4a9:	f2 e9 71 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d4af:	90                   	nop
+    d4b0:	f3 0f 1e fa          	endbr64 
+    d4b4:	68 48 00 00 00       	push   $0x48
+    d4b9:	f2 e9 61 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d4bf:	90                   	nop
+    d4c0:	f3 0f 1e fa          	endbr64 
+    d4c4:	68 49 00 00 00       	push   $0x49
+    d4c9:	f2 e9 51 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d4cf:	90                   	nop
+    d4d0:	f3 0f 1e fa          	endbr64 
+    d4d4:	68 4a 00 00 00       	push   $0x4a
+    d4d9:	f2 e9 41 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d4df:	90                   	nop
+    d4e0:	f3 0f 1e fa          	endbr64 
+    d4e4:	68 4b 00 00 00       	push   $0x4b
+    d4e9:	f2 e9 31 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d4ef:	90                   	nop
+    d4f0:	f3 0f 1e fa          	endbr64 
+    d4f4:	68 4c 00 00 00       	push   $0x4c
+    d4f9:	f2 e9 21 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d4ff:	90                   	nop
+    d500:	f3 0f 1e fa          	endbr64 
+    d504:	68 4d 00 00 00       	push   $0x4d
+    d509:	f2 e9 11 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d50f:	90                   	nop
+    d510:	f3 0f 1e fa          	endbr64 
+    d514:	68 4e 00 00 00       	push   $0x4e
+    d519:	f2 e9 01 fb ff ff    	bnd jmp d020 <_init+0x20>
+    d51f:	90                   	nop
+    d520:	f3 0f 1e fa          	endbr64 
+    d524:	68 4f 00 00 00       	push   $0x4f
+    d529:	f2 e9 f1 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d52f:	90                   	nop
+    d530:	f3 0f 1e fa          	endbr64 
+    d534:	68 50 00 00 00       	push   $0x50
+    d539:	f2 e9 e1 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d53f:	90                   	nop
+    d540:	f3 0f 1e fa          	endbr64 
+    d544:	68 51 00 00 00       	push   $0x51
+    d549:	f2 e9 d1 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d54f:	90                   	nop
+    d550:	f3 0f 1e fa          	endbr64 
+    d554:	68 52 00 00 00       	push   $0x52
+    d559:	f2 e9 c1 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d55f:	90                   	nop
+    d560:	f3 0f 1e fa          	endbr64 
+    d564:	68 53 00 00 00       	push   $0x53
+    d569:	f2 e9 b1 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d56f:	90                   	nop
+    d570:	f3 0f 1e fa          	endbr64 
+    d574:	68 54 00 00 00       	push   $0x54
+    d579:	f2 e9 a1 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d57f:	90                   	nop
+    d580:	f3 0f 1e fa          	endbr64 
+    d584:	68 55 00 00 00       	push   $0x55
+    d589:	f2 e9 91 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d58f:	90                   	nop
+    d590:	f3 0f 1e fa          	endbr64 
+    d594:	68 56 00 00 00       	push   $0x56
+    d599:	f2 e9 81 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d59f:	90                   	nop
+    d5a0:	f3 0f 1e fa          	endbr64 
+    d5a4:	68 57 00 00 00       	push   $0x57
+    d5a9:	f2 e9 71 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d5af:	90                   	nop
+    d5b0:	f3 0f 1e fa          	endbr64 
+    d5b4:	68 58 00 00 00       	push   $0x58
+    d5b9:	f2 e9 61 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d5bf:	90                   	nop
+    d5c0:	f3 0f 1e fa          	endbr64 
+    d5c4:	68 59 00 00 00       	push   $0x59
+    d5c9:	f2 e9 51 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d5cf:	90                   	nop
+    d5d0:	f3 0f 1e fa          	endbr64 
+    d5d4:	68 5a 00 00 00       	push   $0x5a
+    d5d9:	f2 e9 41 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d5df:	90                   	nop
+    d5e0:	f3 0f 1e fa          	endbr64 
+    d5e4:	68 5b 00 00 00       	push   $0x5b
+    d5e9:	f2 e9 31 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d5ef:	90                   	nop
+    d5f0:	f3 0f 1e fa          	endbr64 
+    d5f4:	68 5c 00 00 00       	push   $0x5c
+    d5f9:	f2 e9 21 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d5ff:	90                   	nop
+    d600:	f3 0f 1e fa          	endbr64 
+    d604:	68 5d 00 00 00       	push   $0x5d
+    d609:	f2 e9 11 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d60f:	90                   	nop
+    d610:	f3 0f 1e fa          	endbr64 
+    d614:	68 5e 00 00 00       	push   $0x5e
+    d619:	f2 e9 01 fa ff ff    	bnd jmp d020 <_init+0x20>
+    d61f:	90                   	nop
+    d620:	f3 0f 1e fa          	endbr64 
+    d624:	68 5f 00 00 00       	push   $0x5f
+    d629:	f2 e9 f1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d62f:	90                   	nop
+    d630:	f3 0f 1e fa          	endbr64 
+    d634:	68 60 00 00 00       	push   $0x60
+    d639:	f2 e9 e1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d63f:	90                   	nop
+    d640:	f3 0f 1e fa          	endbr64 
+    d644:	68 61 00 00 00       	push   $0x61
+    d649:	f2 e9 d1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d64f:	90                   	nop
+    d650:	f3 0f 1e fa          	endbr64 
+    d654:	68 62 00 00 00       	push   $0x62
+    d659:	f2 e9 c1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d65f:	90                   	nop
+    d660:	f3 0f 1e fa          	endbr64 
+    d664:	68 63 00 00 00       	push   $0x63
+    d669:	f2 e9 b1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d66f:	90                   	nop
+    d670:	f3 0f 1e fa          	endbr64 
+    d674:	68 64 00 00 00       	push   $0x64
+    d679:	f2 e9 a1 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d67f:	90                   	nop
+    d680:	f3 0f 1e fa          	endbr64 
+    d684:	68 65 00 00 00       	push   $0x65
+    d689:	f2 e9 91 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d68f:	90                   	nop
+    d690:	f3 0f 1e fa          	endbr64 
+    d694:	68 66 00 00 00       	push   $0x66
+    d699:	f2 e9 81 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d69f:	90                   	nop
+    d6a0:	f3 0f 1e fa          	endbr64 
+    d6a4:	68 67 00 00 00       	push   $0x67
+    d6a9:	f2 e9 71 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d6af:	90                   	nop
+    d6b0:	f3 0f 1e fa          	endbr64 
+    d6b4:	68 68 00 00 00       	push   $0x68
+    d6b9:	f2 e9 61 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d6bf:	90                   	nop
+    d6c0:	f3 0f 1e fa          	endbr64 
+    d6c4:	68 69 00 00 00       	push   $0x69
+    d6c9:	f2 e9 51 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d6cf:	90                   	nop
+    d6d0:	f3 0f 1e fa          	endbr64 
+    d6d4:	68 6a 00 00 00       	push   $0x6a
+    d6d9:	f2 e9 41 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d6df:	90                   	nop
+    d6e0:	f3 0f 1e fa          	endbr64 
+    d6e4:	68 6b 00 00 00       	push   $0x6b
+    d6e9:	f2 e9 31 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d6ef:	90                   	nop
+    d6f0:	f3 0f 1e fa          	endbr64 
+    d6f4:	68 6c 00 00 00       	push   $0x6c
+    d6f9:	f2 e9 21 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d6ff:	90                   	nop
+    d700:	f3 0f 1e fa          	endbr64 
+    d704:	68 6d 00 00 00       	push   $0x6d
+    d709:	f2 e9 11 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d70f:	90                   	nop
+    d710:	f3 0f 1e fa          	endbr64 
+    d714:	68 6e 00 00 00       	push   $0x6e
+    d719:	f2 e9 01 f9 ff ff    	bnd jmp d020 <_init+0x20>
+    d71f:	90                   	nop
+    d720:	f3 0f 1e fa          	endbr64 
+    d724:	68 6f 00 00 00       	push   $0x6f
+    d729:	f2 e9 f1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d72f:	90                   	nop
+    d730:	f3 0f 1e fa          	endbr64 
+    d734:	68 70 00 00 00       	push   $0x70
+    d739:	f2 e9 e1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d73f:	90                   	nop
+    d740:	f3 0f 1e fa          	endbr64 
+    d744:	68 71 00 00 00       	push   $0x71
+    d749:	f2 e9 d1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d74f:	90                   	nop
+    d750:	f3 0f 1e fa          	endbr64 
+    d754:	68 72 00 00 00       	push   $0x72
+    d759:	f2 e9 c1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d75f:	90                   	nop
+    d760:	f3 0f 1e fa          	endbr64 
+    d764:	68 73 00 00 00       	push   $0x73
+    d769:	f2 e9 b1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d76f:	90                   	nop
+    d770:	f3 0f 1e fa          	endbr64 
+    d774:	68 74 00 00 00       	push   $0x74
+    d779:	f2 e9 a1 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d77f:	90                   	nop
+    d780:	f3 0f 1e fa          	endbr64 
+    d784:	68 75 00 00 00       	push   $0x75
+    d789:	f2 e9 91 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d78f:	90                   	nop
+    d790:	f3 0f 1e fa          	endbr64 
+    d794:	68 76 00 00 00       	push   $0x76
+    d799:	f2 e9 81 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d79f:	90                   	nop
+    d7a0:	f3 0f 1e fa          	endbr64 
+    d7a4:	68 77 00 00 00       	push   $0x77
+    d7a9:	f2 e9 71 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d7af:	90                   	nop
+    d7b0:	f3 0f 1e fa          	endbr64 
+    d7b4:	68 78 00 00 00       	push   $0x78
+    d7b9:	f2 e9 61 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d7bf:	90                   	nop
+    d7c0:	f3 0f 1e fa          	endbr64 
+    d7c4:	68 79 00 00 00       	push   $0x79
+    d7c9:	f2 e9 51 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d7cf:	90                   	nop
+    d7d0:	f3 0f 1e fa          	endbr64 
+    d7d4:	68 7a 00 00 00       	push   $0x7a
+    d7d9:	f2 e9 41 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d7df:	90                   	nop
+    d7e0:	f3 0f 1e fa          	endbr64 
+    d7e4:	68 7b 00 00 00       	push   $0x7b
+    d7e9:	f2 e9 31 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d7ef:	90                   	nop
+    d7f0:	f3 0f 1e fa          	endbr64 
+    d7f4:	68 7c 00 00 00       	push   $0x7c
+    d7f9:	f2 e9 21 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d7ff:	90                   	nop
+    d800:	f3 0f 1e fa          	endbr64 
+    d804:	68 7d 00 00 00       	push   $0x7d
+    d809:	f2 e9 11 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d80f:	90                   	nop
+    d810:	f3 0f 1e fa          	endbr64 
+    d814:	68 7e 00 00 00       	push   $0x7e
+    d819:	f2 e9 01 f8 ff ff    	bnd jmp d020 <_init+0x20>
+    d81f:	90                   	nop
+    d820:	f3 0f 1e fa          	endbr64 
+    d824:	68 7f 00 00 00       	push   $0x7f
+    d829:	f2 e9 f1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d82f:	90                   	nop
+    d830:	f3 0f 1e fa          	endbr64 
+    d834:	68 80 00 00 00       	push   $0x80
+    d839:	f2 e9 e1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d83f:	90                   	nop
+    d840:	f3 0f 1e fa          	endbr64 
+    d844:	68 81 00 00 00       	push   $0x81
+    d849:	f2 e9 d1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d84f:	90                   	nop
+    d850:	f3 0f 1e fa          	endbr64 
+    d854:	68 82 00 00 00       	push   $0x82
+    d859:	f2 e9 c1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d85f:	90                   	nop
+    d860:	f3 0f 1e fa          	endbr64 
+    d864:	68 83 00 00 00       	push   $0x83
+    d869:	f2 e9 b1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d86f:	90                   	nop
+    d870:	f3 0f 1e fa          	endbr64 
+    d874:	68 84 00 00 00       	push   $0x84
+    d879:	f2 e9 a1 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d87f:	90                   	nop
+    d880:	f3 0f 1e fa          	endbr64 
+    d884:	68 85 00 00 00       	push   $0x85
+    d889:	f2 e9 91 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d88f:	90                   	nop
+    d890:	f3 0f 1e fa          	endbr64 
+    d894:	68 86 00 00 00       	push   $0x86
+    d899:	f2 e9 81 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d89f:	90                   	nop
+    d8a0:	f3 0f 1e fa          	endbr64 
+    d8a4:	68 87 00 00 00       	push   $0x87
+    d8a9:	f2 e9 71 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d8af:	90                   	nop
+    d8b0:	f3 0f 1e fa          	endbr64 
+    d8b4:	68 88 00 00 00       	push   $0x88
+    d8b9:	f2 e9 61 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d8bf:	90                   	nop
+    d8c0:	f3 0f 1e fa          	endbr64 
+    d8c4:	68 89 00 00 00       	push   $0x89
+    d8c9:	f2 e9 51 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d8cf:	90                   	nop
+    d8d0:	f3 0f 1e fa          	endbr64 
+    d8d4:	68 8a 00 00 00       	push   $0x8a
+    d8d9:	f2 e9 41 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d8df:	90                   	nop
+    d8e0:	f3 0f 1e fa          	endbr64 
+    d8e4:	68 8b 00 00 00       	push   $0x8b
+    d8e9:	f2 e9 31 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d8ef:	90                   	nop
+    d8f0:	f3 0f 1e fa          	endbr64 
+    d8f4:	68 8c 00 00 00       	push   $0x8c
+    d8f9:	f2 e9 21 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d8ff:	90                   	nop
+    d900:	f3 0f 1e fa          	endbr64 
+    d904:	68 8d 00 00 00       	push   $0x8d
+    d909:	f2 e9 11 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d90f:	90                   	nop
+    d910:	f3 0f 1e fa          	endbr64 
+    d914:	68 8e 00 00 00       	push   $0x8e
+    d919:	f2 e9 01 f7 ff ff    	bnd jmp d020 <_init+0x20>
+    d91f:	90                   	nop
+    d920:	f3 0f 1e fa          	endbr64 
+    d924:	68 8f 00 00 00       	push   $0x8f
+    d929:	f2 e9 f1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d92f:	90                   	nop
+    d930:	f3 0f 1e fa          	endbr64 
+    d934:	68 90 00 00 00       	push   $0x90
+    d939:	f2 e9 e1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d93f:	90                   	nop
+    d940:	f3 0f 1e fa          	endbr64 
+    d944:	68 91 00 00 00       	push   $0x91
+    d949:	f2 e9 d1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d94f:	90                   	nop
+    d950:	f3 0f 1e fa          	endbr64 
+    d954:	68 92 00 00 00       	push   $0x92
+    d959:	f2 e9 c1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d95f:	90                   	nop
+    d960:	f3 0f 1e fa          	endbr64 
+    d964:	68 93 00 00 00       	push   $0x93
+    d969:	f2 e9 b1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d96f:	90                   	nop
+    d970:	f3 0f 1e fa          	endbr64 
+    d974:	68 94 00 00 00       	push   $0x94
+    d979:	f2 e9 a1 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d97f:	90                   	nop
+    d980:	f3 0f 1e fa          	endbr64 
+    d984:	68 95 00 00 00       	push   $0x95
+    d989:	f2 e9 91 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d98f:	90                   	nop
+    d990:	f3 0f 1e fa          	endbr64 
+    d994:	68 96 00 00 00       	push   $0x96
+    d999:	f2 e9 81 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d99f:	90                   	nop
+    d9a0:	f3 0f 1e fa          	endbr64 
+    d9a4:	68 97 00 00 00       	push   $0x97
+    d9a9:	f2 e9 71 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d9af:	90                   	nop
+    d9b0:	f3 0f 1e fa          	endbr64 
+    d9b4:	68 98 00 00 00       	push   $0x98
+    d9b9:	f2 e9 61 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d9bf:	90                   	nop
+    d9c0:	f3 0f 1e fa          	endbr64 
+    d9c4:	68 99 00 00 00       	push   $0x99
+    d9c9:	f2 e9 51 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d9cf:	90                   	nop
+    d9d0:	f3 0f 1e fa          	endbr64 
+    d9d4:	68 9a 00 00 00       	push   $0x9a
+    d9d9:	f2 e9 41 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d9df:	90                   	nop
+    d9e0:	f3 0f 1e fa          	endbr64 
+    d9e4:	68 9b 00 00 00       	push   $0x9b
+    d9e9:	f2 e9 31 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d9ef:	90                   	nop
+    d9f0:	f3 0f 1e fa          	endbr64 
+    d9f4:	68 9c 00 00 00       	push   $0x9c
+    d9f9:	f2 e9 21 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    d9ff:	90                   	nop
+    da00:	f3 0f 1e fa          	endbr64 
+    da04:	68 9d 00 00 00       	push   $0x9d
+    da09:	f2 e9 11 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    da0f:	90                   	nop
+    da10:	f3 0f 1e fa          	endbr64 
+    da14:	68 9e 00 00 00       	push   $0x9e
+    da19:	f2 e9 01 f6 ff ff    	bnd jmp d020 <_init+0x20>
+    da1f:	90                   	nop
+    da20:	f3 0f 1e fa          	endbr64 
+    da24:	68 9f 00 00 00       	push   $0x9f
+    da29:	f2 e9 f1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da2f:	90                   	nop
+    da30:	f3 0f 1e fa          	endbr64 
+    da34:	68 a0 00 00 00       	push   $0xa0
+    da39:	f2 e9 e1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da3f:	90                   	nop
+    da40:	f3 0f 1e fa          	endbr64 
+    da44:	68 a1 00 00 00       	push   $0xa1
+    da49:	f2 e9 d1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da4f:	90                   	nop
+    da50:	f3 0f 1e fa          	endbr64 
+    da54:	68 a2 00 00 00       	push   $0xa2
+    da59:	f2 e9 c1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da5f:	90                   	nop
+    da60:	f3 0f 1e fa          	endbr64 
+    da64:	68 a3 00 00 00       	push   $0xa3
+    da69:	f2 e9 b1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da6f:	90                   	nop
+    da70:	f3 0f 1e fa          	endbr64 
+    da74:	68 a4 00 00 00       	push   $0xa4
+    da79:	f2 e9 a1 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da7f:	90                   	nop
+    da80:	f3 0f 1e fa          	endbr64 
+    da84:	68 a5 00 00 00       	push   $0xa5
+    da89:	f2 e9 91 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da8f:	90                   	nop
+    da90:	f3 0f 1e fa          	endbr64 
+    da94:	68 a6 00 00 00       	push   $0xa6
+    da99:	f2 e9 81 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    da9f:	90                   	nop
+    daa0:	f3 0f 1e fa          	endbr64 
+    daa4:	68 a7 00 00 00       	push   $0xa7
+    daa9:	f2 e9 71 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    daaf:	90                   	nop
+    dab0:	f3 0f 1e fa          	endbr64 
+    dab4:	68 a8 00 00 00       	push   $0xa8
+    dab9:	f2 e9 61 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    dabf:	90                   	nop
+    dac0:	f3 0f 1e fa          	endbr64 
+    dac4:	68 a9 00 00 00       	push   $0xa9
+    dac9:	f2 e9 51 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    dacf:	90                   	nop
+    dad0:	f3 0f 1e fa          	endbr64 
+    dad4:	68 aa 00 00 00       	push   $0xaa
+    dad9:	f2 e9 41 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    dadf:	90                   	nop
+    dae0:	f3 0f 1e fa          	endbr64 
+    dae4:	68 ab 00 00 00       	push   $0xab
+    dae9:	f2 e9 31 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    daef:	90                   	nop
+    daf0:	f3 0f 1e fa          	endbr64 
+    daf4:	68 ac 00 00 00       	push   $0xac
+    daf9:	f2 e9 21 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    daff:	90                   	nop
+    db00:	f3 0f 1e fa          	endbr64 
+    db04:	68 ad 00 00 00       	push   $0xad
+    db09:	f2 e9 11 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    db0f:	90                   	nop
+    db10:	f3 0f 1e fa          	endbr64 
+    db14:	68 ae 00 00 00       	push   $0xae
+    db19:	f2 e9 01 f5 ff ff    	bnd jmp d020 <_init+0x20>
+    db1f:	90                   	nop
+    db20:	f3 0f 1e fa          	endbr64 
+    db24:	68 af 00 00 00       	push   $0xaf
+    db29:	f2 e9 f1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db2f:	90                   	nop
+    db30:	f3 0f 1e fa          	endbr64 
+    db34:	68 b0 00 00 00       	push   $0xb0
+    db39:	f2 e9 e1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db3f:	90                   	nop
+    db40:	f3 0f 1e fa          	endbr64 
+    db44:	68 b1 00 00 00       	push   $0xb1
+    db49:	f2 e9 d1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db4f:	90                   	nop
+    db50:	f3 0f 1e fa          	endbr64 
+    db54:	68 b2 00 00 00       	push   $0xb2
+    db59:	f2 e9 c1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db5f:	90                   	nop
+    db60:	f3 0f 1e fa          	endbr64 
+    db64:	68 b3 00 00 00       	push   $0xb3
+    db69:	f2 e9 b1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db6f:	90                   	nop
+    db70:	f3 0f 1e fa          	endbr64 
+    db74:	68 b4 00 00 00       	push   $0xb4
+    db79:	f2 e9 a1 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db7f:	90                   	nop
+    db80:	f3 0f 1e fa          	endbr64 
+    db84:	68 b5 00 00 00       	push   $0xb5
+    db89:	f2 e9 91 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db8f:	90                   	nop
+    db90:	f3 0f 1e fa          	endbr64 
+    db94:	68 b6 00 00 00       	push   $0xb6
+    db99:	f2 e9 81 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    db9f:	90                   	nop
+    dba0:	f3 0f 1e fa          	endbr64 
+    dba4:	68 b7 00 00 00       	push   $0xb7
+    dba9:	f2 e9 71 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dbaf:	90                   	nop
+    dbb0:	f3 0f 1e fa          	endbr64 
+    dbb4:	68 b8 00 00 00       	push   $0xb8
+    dbb9:	f2 e9 61 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dbbf:	90                   	nop
+    dbc0:	f3 0f 1e fa          	endbr64 
+    dbc4:	68 b9 00 00 00       	push   $0xb9
+    dbc9:	f2 e9 51 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dbcf:	90                   	nop
+    dbd0:	f3 0f 1e fa          	endbr64 
+    dbd4:	68 ba 00 00 00       	push   $0xba
+    dbd9:	f2 e9 41 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dbdf:	90                   	nop
+    dbe0:	f3 0f 1e fa          	endbr64 
+    dbe4:	68 bb 00 00 00       	push   $0xbb
+    dbe9:	f2 e9 31 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dbef:	90                   	nop
+    dbf0:	f3 0f 1e fa          	endbr64 
+    dbf4:	68 bc 00 00 00       	push   $0xbc
+    dbf9:	f2 e9 21 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dbff:	90                   	nop
+    dc00:	f3 0f 1e fa          	endbr64 
+    dc04:	68 bd 00 00 00       	push   $0xbd
+    dc09:	f2 e9 11 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dc0f:	90                   	nop
+    dc10:	f3 0f 1e fa          	endbr64 
+    dc14:	68 be 00 00 00       	push   $0xbe
+    dc19:	f2 e9 01 f4 ff ff    	bnd jmp d020 <_init+0x20>
+    dc1f:	90                   	nop
+    dc20:	f3 0f 1e fa          	endbr64 
+    dc24:	68 bf 00 00 00       	push   $0xbf
+    dc29:	f2 e9 f1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc2f:	90                   	nop
+    dc30:	f3 0f 1e fa          	endbr64 
+    dc34:	68 c0 00 00 00       	push   $0xc0
+    dc39:	f2 e9 e1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc3f:	90                   	nop
+    dc40:	f3 0f 1e fa          	endbr64 
+    dc44:	68 c1 00 00 00       	push   $0xc1
+    dc49:	f2 e9 d1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc4f:	90                   	nop
+    dc50:	f3 0f 1e fa          	endbr64 
+    dc54:	68 c2 00 00 00       	push   $0xc2
+    dc59:	f2 e9 c1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc5f:	90                   	nop
+    dc60:	f3 0f 1e fa          	endbr64 
+    dc64:	68 c3 00 00 00       	push   $0xc3
+    dc69:	f2 e9 b1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc6f:	90                   	nop
+    dc70:	f3 0f 1e fa          	endbr64 
+    dc74:	68 c4 00 00 00       	push   $0xc4
+    dc79:	f2 e9 a1 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc7f:	90                   	nop
+    dc80:	f3 0f 1e fa          	endbr64 
+    dc84:	68 c5 00 00 00       	push   $0xc5
+    dc89:	f2 e9 91 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc8f:	90                   	nop
+    dc90:	f3 0f 1e fa          	endbr64 
+    dc94:	68 c6 00 00 00       	push   $0xc6
+    dc99:	f2 e9 81 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dc9f:	90                   	nop
+    dca0:	f3 0f 1e fa          	endbr64 
+    dca4:	68 c7 00 00 00       	push   $0xc7
+    dca9:	f2 e9 71 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dcaf:	90                   	nop
+    dcb0:	f3 0f 1e fa          	endbr64 
+    dcb4:	68 c8 00 00 00       	push   $0xc8
+    dcb9:	f2 e9 61 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dcbf:	90                   	nop
+    dcc0:	f3 0f 1e fa          	endbr64 
+    dcc4:	68 c9 00 00 00       	push   $0xc9
+    dcc9:	f2 e9 51 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dccf:	90                   	nop
+    dcd0:	f3 0f 1e fa          	endbr64 
+    dcd4:	68 ca 00 00 00       	push   $0xca
+    dcd9:	f2 e9 41 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dcdf:	90                   	nop
+    dce0:	f3 0f 1e fa          	endbr64 
+    dce4:	68 cb 00 00 00       	push   $0xcb
+    dce9:	f2 e9 31 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dcef:	90                   	nop
+    dcf0:	f3 0f 1e fa          	endbr64 
+    dcf4:	68 cc 00 00 00       	push   $0xcc
+    dcf9:	f2 e9 21 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dcff:	90                   	nop
+    dd00:	f3 0f 1e fa          	endbr64 
+    dd04:	68 cd 00 00 00       	push   $0xcd
+    dd09:	f2 e9 11 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dd0f:	90                   	nop
+    dd10:	f3 0f 1e fa          	endbr64 
+    dd14:	68 ce 00 00 00       	push   $0xce
+    dd19:	f2 e9 01 f3 ff ff    	bnd jmp d020 <_init+0x20>
+    dd1f:	90                   	nop
+    dd20:	f3 0f 1e fa          	endbr64 
+    dd24:	68 cf 00 00 00       	push   $0xcf
+    dd29:	f2 e9 f1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd2f:	90                   	nop
+    dd30:	f3 0f 1e fa          	endbr64 
+    dd34:	68 d0 00 00 00       	push   $0xd0
+    dd39:	f2 e9 e1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd3f:	90                   	nop
+    dd40:	f3 0f 1e fa          	endbr64 
+    dd44:	68 d1 00 00 00       	push   $0xd1
+    dd49:	f2 e9 d1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd4f:	90                   	nop
+    dd50:	f3 0f 1e fa          	endbr64 
+    dd54:	68 d2 00 00 00       	push   $0xd2
+    dd59:	f2 e9 c1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd5f:	90                   	nop
+    dd60:	f3 0f 1e fa          	endbr64 
+    dd64:	68 d3 00 00 00       	push   $0xd3
+    dd69:	f2 e9 b1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd6f:	90                   	nop
+    dd70:	f3 0f 1e fa          	endbr64 
+    dd74:	68 d4 00 00 00       	push   $0xd4
+    dd79:	f2 e9 a1 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd7f:	90                   	nop
+    dd80:	f3 0f 1e fa          	endbr64 
+    dd84:	68 d5 00 00 00       	push   $0xd5
+    dd89:	f2 e9 91 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd8f:	90                   	nop
+    dd90:	f3 0f 1e fa          	endbr64 
+    dd94:	68 d6 00 00 00       	push   $0xd6
+    dd99:	f2 e9 81 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dd9f:	90                   	nop
+    dda0:	f3 0f 1e fa          	endbr64 
+    dda4:	68 d7 00 00 00       	push   $0xd7
+    dda9:	f2 e9 71 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    ddaf:	90                   	nop
+    ddb0:	f3 0f 1e fa          	endbr64 
+    ddb4:	68 d8 00 00 00       	push   $0xd8
+    ddb9:	f2 e9 61 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    ddbf:	90                   	nop
+    ddc0:	f3 0f 1e fa          	endbr64 
+    ddc4:	68 d9 00 00 00       	push   $0xd9
+    ddc9:	f2 e9 51 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    ddcf:	90                   	nop
+    ddd0:	f3 0f 1e fa          	endbr64 
+    ddd4:	68 da 00 00 00       	push   $0xda
+    ddd9:	f2 e9 41 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    dddf:	90                   	nop
+    dde0:	f3 0f 1e fa          	endbr64 
+    dde4:	68 db 00 00 00       	push   $0xdb
+    dde9:	f2 e9 31 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    ddef:	90                   	nop
+    ddf0:	f3 0f 1e fa          	endbr64 
+    ddf4:	68 dc 00 00 00       	push   $0xdc
+    ddf9:	f2 e9 21 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    ddff:	90                   	nop
+    de00:	f3 0f 1e fa          	endbr64 
+    de04:	68 dd 00 00 00       	push   $0xdd
+    de09:	f2 e9 11 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    de0f:	90                   	nop
+    de10:	f3 0f 1e fa          	endbr64 
+    de14:	68 de 00 00 00       	push   $0xde
+    de19:	f2 e9 01 f2 ff ff    	bnd jmp d020 <_init+0x20>
+    de1f:	90                   	nop
+    de20:	f3 0f 1e fa          	endbr64 
+    de24:	68 df 00 00 00       	push   $0xdf
+    de29:	f2 e9 f1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de2f:	90                   	nop
+    de30:	f3 0f 1e fa          	endbr64 
+    de34:	68 e0 00 00 00       	push   $0xe0
+    de39:	f2 e9 e1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de3f:	90                   	nop
+    de40:	f3 0f 1e fa          	endbr64 
+    de44:	68 e1 00 00 00       	push   $0xe1
+    de49:	f2 e9 d1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de4f:	90                   	nop
+    de50:	f3 0f 1e fa          	endbr64 
+    de54:	68 e2 00 00 00       	push   $0xe2
+    de59:	f2 e9 c1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de5f:	90                   	nop
+    de60:	f3 0f 1e fa          	endbr64 
+    de64:	68 e3 00 00 00       	push   $0xe3
+    de69:	f2 e9 b1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de6f:	90                   	nop
+    de70:	f3 0f 1e fa          	endbr64 
+    de74:	68 e4 00 00 00       	push   $0xe4
+    de79:	f2 e9 a1 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de7f:	90                   	nop
+    de80:	f3 0f 1e fa          	endbr64 
+    de84:	68 e5 00 00 00       	push   $0xe5
+    de89:	f2 e9 91 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de8f:	90                   	nop
+    de90:	f3 0f 1e fa          	endbr64 
+    de94:	68 e6 00 00 00       	push   $0xe6
+    de99:	f2 e9 81 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    de9f:	90                   	nop
+    dea0:	f3 0f 1e fa          	endbr64 
+    dea4:	68 e7 00 00 00       	push   $0xe7
+    dea9:	f2 e9 71 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    deaf:	90                   	nop
+    deb0:	f3 0f 1e fa          	endbr64 
+    deb4:	68 e8 00 00 00       	push   $0xe8
+    deb9:	f2 e9 61 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    debf:	90                   	nop
+    dec0:	f3 0f 1e fa          	endbr64 
+    dec4:	68 e9 00 00 00       	push   $0xe9
+    dec9:	f2 e9 51 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    decf:	90                   	nop
+    ded0:	f3 0f 1e fa          	endbr64 
+    ded4:	68 ea 00 00 00       	push   $0xea
+    ded9:	f2 e9 41 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    dedf:	90                   	nop
+    dee0:	f3 0f 1e fa          	endbr64 
+    dee4:	68 eb 00 00 00       	push   $0xeb
+    dee9:	f2 e9 31 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    deef:	90                   	nop
+    def0:	f3 0f 1e fa          	endbr64 
+    def4:	68 ec 00 00 00       	push   $0xec
+    def9:	f2 e9 21 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    deff:	90                   	nop
+    df00:	f3 0f 1e fa          	endbr64 
+    df04:	68 ed 00 00 00       	push   $0xed
+    df09:	f2 e9 11 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    df0f:	90                   	nop
+    df10:	f3 0f 1e fa          	endbr64 
+    df14:	68 ee 00 00 00       	push   $0xee
+    df19:	f2 e9 01 f1 ff ff    	bnd jmp d020 <_init+0x20>
+    df1f:	90                   	nop
+    df20:	f3 0f 1e fa          	endbr64 
+    df24:	68 ef 00 00 00       	push   $0xef
+    df29:	f2 e9 f1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df2f:	90                   	nop
+    df30:	f3 0f 1e fa          	endbr64 
+    df34:	68 f0 00 00 00       	push   $0xf0
+    df39:	f2 e9 e1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df3f:	90                   	nop
+    df40:	f3 0f 1e fa          	endbr64 
+    df44:	68 f1 00 00 00       	push   $0xf1
+    df49:	f2 e9 d1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df4f:	90                   	nop
+    df50:	f3 0f 1e fa          	endbr64 
+    df54:	68 f2 00 00 00       	push   $0xf2
+    df59:	f2 e9 c1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df5f:	90                   	nop
+    df60:	f3 0f 1e fa          	endbr64 
+    df64:	68 f3 00 00 00       	push   $0xf3
+    df69:	f2 e9 b1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df6f:	90                   	nop
+    df70:	f3 0f 1e fa          	endbr64 
+    df74:	68 f4 00 00 00       	push   $0xf4
+    df79:	f2 e9 a1 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df7f:	90                   	nop
+    df80:	f3 0f 1e fa          	endbr64 
+    df84:	68 f5 00 00 00       	push   $0xf5
+    df89:	f2 e9 91 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df8f:	90                   	nop
+    df90:	f3 0f 1e fa          	endbr64 
+    df94:	68 f6 00 00 00       	push   $0xf6
+    df99:	f2 e9 81 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    df9f:	90                   	nop
+    dfa0:	f3 0f 1e fa          	endbr64 
+    dfa4:	68 f7 00 00 00       	push   $0xf7
+    dfa9:	f2 e9 71 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    dfaf:	90                   	nop
+    dfb0:	f3 0f 1e fa          	endbr64 
+    dfb4:	68 f8 00 00 00       	push   $0xf8
+    dfb9:	f2 e9 61 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    dfbf:	90                   	nop
+    dfc0:	f3 0f 1e fa          	endbr64 
+    dfc4:	68 f9 00 00 00       	push   $0xf9
+    dfc9:	f2 e9 51 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    dfcf:	90                   	nop
+    dfd0:	f3 0f 1e fa          	endbr64 
+    dfd4:	68 fa 00 00 00       	push   $0xfa
+    dfd9:	f2 e9 41 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    dfdf:	90                   	nop
+    dfe0:	f3 0f 1e fa          	endbr64 
+    dfe4:	68 fb 00 00 00       	push   $0xfb
+    dfe9:	f2 e9 31 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    dfef:	90                   	nop
+    dff0:	f3 0f 1e fa          	endbr64 
+    dff4:	68 fc 00 00 00       	push   $0xfc
+    dff9:	f2 e9 21 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    dfff:	90                   	nop
+    e000:	f3 0f 1e fa          	endbr64 
+    e004:	68 fd 00 00 00       	push   $0xfd
+    e009:	f2 e9 11 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    e00f:	90                   	nop
+    e010:	f3 0f 1e fa          	endbr64 
+    e014:	68 fe 00 00 00       	push   $0xfe
+    e019:	f2 e9 01 f0 ff ff    	bnd jmp d020 <_init+0x20>
+    e01f:	90                   	nop
+    e020:	f3 0f 1e fa          	endbr64 
+    e024:	68 ff 00 00 00       	push   $0xff
+    e029:	f2 e9 f1 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e02f:	90                   	nop
+    e030:	f3 0f 1e fa          	endbr64 
+    e034:	68 00 01 00 00       	push   $0x100
+    e039:	f2 e9 e1 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e03f:	90                   	nop
+    e040:	f3 0f 1e fa          	endbr64 
+    e044:	68 01 01 00 00       	push   $0x101
+    e049:	f2 e9 d1 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e04f:	90                   	nop
+    e050:	f3 0f 1e fa          	endbr64 
+    e054:	68 02 01 00 00       	push   $0x102
+    e059:	f2 e9 c1 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e05f:	90                   	nop
+    e060:	f3 0f 1e fa          	endbr64 
+    e064:	68 03 01 00 00       	push   $0x103
+    e069:	f2 e9 b1 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e06f:	90                   	nop
+    e070:	f3 0f 1e fa          	endbr64 
+    e074:	68 04 01 00 00       	push   $0x104
+    e079:	f2 e9 a1 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e07f:	90                   	nop
+    e080:	f3 0f 1e fa          	endbr64 
+    e084:	68 05 01 00 00       	push   $0x105
+    e089:	f2 e9 91 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e08f:	90                   	nop
+    e090:	f3 0f 1e fa          	endbr64 
+    e094:	68 06 01 00 00       	push   $0x106
+    e099:	f2 e9 81 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e09f:	90                   	nop
+    e0a0:	f3 0f 1e fa          	endbr64 
+    e0a4:	68 07 01 00 00       	push   $0x107
+    e0a9:	f2 e9 71 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e0af:	90                   	nop
+    e0b0:	f3 0f 1e fa          	endbr64 
+    e0b4:	68 08 01 00 00       	push   $0x108
+    e0b9:	f2 e9 61 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e0bf:	90                   	nop
+    e0c0:	f3 0f 1e fa          	endbr64 
+    e0c4:	68 09 01 00 00       	push   $0x109
+    e0c9:	f2 e9 51 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e0cf:	90                   	nop
+    e0d0:	f3 0f 1e fa          	endbr64 
+    e0d4:	68 0a 01 00 00       	push   $0x10a
+    e0d9:	f2 e9 41 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e0df:	90                   	nop
+    e0e0:	f3 0f 1e fa          	endbr64 
+    e0e4:	68 0b 01 00 00       	push   $0x10b
+    e0e9:	f2 e9 31 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e0ef:	90                   	nop
+    e0f0:	f3 0f 1e fa          	endbr64 
+    e0f4:	68 0c 01 00 00       	push   $0x10c
+    e0f9:	f2 e9 21 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e0ff:	90                   	nop
+    e100:	f3 0f 1e fa          	endbr64 
+    e104:	68 0d 01 00 00       	push   $0x10d
+    e109:	f2 e9 11 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e10f:	90                   	nop
+    e110:	f3 0f 1e fa          	endbr64 
+    e114:	68 0e 01 00 00       	push   $0x10e
+    e119:	f2 e9 01 ef ff ff    	bnd jmp d020 <_init+0x20>
+    e11f:	90                   	nop
+
+Disassembly of section .plt.got:
+
+000000000000e120 <__cxa_finalize@plt>:
+    e120:	f3 0f 1e fa          	endbr64 
+    e124:	f2 ff 25 8d 8d 0d 00 	bnd jmp *0xd8d8d(%rip)        # e6eb8 <__cxa_finalize@GLIBC_2.2.5>
+    e12b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+Disassembly of section .plt.sec:
+
+000000000000e130 <MPI_Type_get_envelope@plt>:
+    e130:	f3 0f 1e fa          	endbr64 
+    e134:	f2 ff 25 bd 84 0d 00 	bnd jmp *0xd84bd(%rip)        # e65f8 <MPI_Type_get_envelope@Base>
+    e13b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e140 <MPI_Abort@plt>:
+    e140:	f3 0f 1e fa          	endbr64 
+    e144:	f2 ff 25 b5 84 0d 00 	bnd jmp *0xd84b5(%rip)        # e6600 <MPI_Abort@Base>
+    e14b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e150 <MPI_Topo_test@plt>:
+    e150:	f3 0f 1e fa          	endbr64 
+    e154:	f2 ff 25 ad 84 0d 00 	bnd jmp *0xd84ad(%rip)        # e6608 <MPI_Topo_test@Base>
+    e15b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e160 <_ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev@plt>:
+    e160:	f3 0f 1e fa          	endbr64 
+    e164:	f2 ff 25 a5 84 0d 00 	bnd jmp *0xd84a5(%rip)        # e6610 <_ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev@GLIBCXX_3.4>
+    e16b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e170 <_ZSt24__throw_out_of_range_fmtPKcz@plt>:
+    e170:	f3 0f 1e fa          	endbr64 
+    e174:	f2 ff 25 9d 84 0d 00 	bnd jmp *0xd849d(%rip)        # e6618 <_ZSt24__throw_out_of_range_fmtPKcz@GLIBCXX_3.4.20>
+    e17b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e180 <_ZSt19__throw_logic_errorPKc@plt>:
+    e180:	f3 0f 1e fa          	endbr64 
+    e184:	f2 ff 25 95 84 0d 00 	bnd jmp *0xd8495(%rip)        # e6620 <_ZSt19__throw_logic_errorPKc@GLIBCXX_3.4>
+    e18b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e190 <MPI_Group_excl@plt>:
+    e190:	f3 0f 1e fa          	endbr64 
+    e194:	f2 ff 25 8d 84 0d 00 	bnd jmp *0xd848d(%rip)        # e6628 <MPI_Group_excl@Base>
+    e19b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e1a0 <__cxa_begin_catch@plt>:
+    e1a0:	f3 0f 1e fa          	endbr64 
+    e1a4:	f2 ff 25 85 84 0d 00 	bnd jmp *0xd8485(%rip)        # e6630 <__cxa_begin_catch@CXXABI_1.3>
+    e1ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e1b0 <MPI_Type_create_subarray@plt>:
+    e1b0:	f3 0f 1e fa          	endbr64 
+    e1b4:	f2 ff 25 7d 84 0d 00 	bnd jmp *0xd847d(%rip)        # e6638 <MPI_Type_create_subarray@Base>
+    e1bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e1c0 <memcpy@plt>:
+    e1c0:	f3 0f 1e fa          	endbr64 
+    e1c4:	f2 ff 25 75 84 0d 00 	bnd jmp *0xd8475(%rip)        # e6640 <memcpy@GLIBC_2.14>
+    e1cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e1d0 <_ZSt17__throw_bad_allocv@plt>:
+    e1d0:	f3 0f 1e fa          	endbr64 
+    e1d4:	f2 ff 25 6d 84 0d 00 	bnd jmp *0xd846d(%rip)        # e6648 <_ZSt17__throw_bad_allocv@GLIBCXX_3.4>
+    e1db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e1e0 <MPI_Win_get_name@plt>:
+    e1e0:	f3 0f 1e fa          	endbr64 
+    e1e4:	f2 ff 25 65 84 0d 00 	bnd jmp *0xd8465(%rip)        # e6650 <MPI_Win_get_name@Base>
+    e1eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e1f0 <stat@plt>:
+    e1f0:	f3 0f 1e fa          	endbr64 
+    e1f4:	f2 ff 25 5d 84 0d 00 	bnd jmp *0xd845d(%rip)        # e6658 <stat@GLIBC_2.33>
+    e1fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e200 <MPI_Wtime@plt>:
+    e200:	f3 0f 1e fa          	endbr64 
+    e204:	f2 ff 25 55 84 0d 00 	bnd jmp *0xd8455(%rip)        # e6660 <MPI_Wtime@Base>
+    e20b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e210 <_ZdlPvm@plt>:
+    e210:	f3 0f 1e fa          	endbr64 
+    e214:	f2 ff 25 4d 84 0d 00 	bnd jmp *0xd844d(%rip)        # e6668 <_ZdlPvm@CXXABI_1.3.9>
+    e21b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e220 <MPI_Comm_dup@plt>:
+    e220:	f3 0f 1e fa          	endbr64 
+    e224:	f2 ff 25 45 84 0d 00 	bnd jmp *0xd8445(%rip)        # e6670 <MPI_Comm_dup@Base>
+    e22b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e230 <MPI_Graph_create@plt>:
+    e230:	f3 0f 1e fa          	endbr64 
+    e234:	f2 ff 25 3d 84 0d 00 	bnd jmp *0xd843d(%rip)        # e6678 <MPI_Graph_create@Base>
+    e23b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e240 <access@plt>:
+    e240:	f3 0f 1e fa          	endbr64 
+    e244:	f2 ff 25 35 84 0d 00 	bnd jmp *0xd8435(%rip)        # e6680 <access@GLIBC_2.2.5>
+    e24b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e250 <exp@plt>:
+    e250:	f3 0f 1e fa          	endbr64 
+    e254:	f2 ff 25 2d 84 0d 00 	bnd jmp *0xd842d(%rip)        # e6688 <exp@GLIBC_2.29>
+    e25b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e260 <MPI_Get_count@plt>:
+    e260:	f3 0f 1e fa          	endbr64 
+    e264:	f2 ff 25 25 84 0d 00 	bnd jmp *0xd8425(%rip)        # e6690 <MPI_Get_count@Base>
+    e26b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e270 <strncpy@plt>:
+    e270:	f3 0f 1e fa          	endbr64 
+    e274:	f2 ff 25 1d 84 0d 00 	bnd jmp *0xd841d(%rip)        # e6698 <strncpy@GLIBC_2.2.5>
+    e27b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e280 <_Znwm@plt>:
+    e280:	f3 0f 1e fa          	endbr64 
+    e284:	f2 ff 25 15 84 0d 00 	bnd jmp *0xd8415(%rip)        # e66a0 <_Znwm@GLIBCXX_3.4>
+    e28b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e290 <MPI_Op_free@plt>:
+    e290:	f3 0f 1e fa          	endbr64 
+    e294:	f2 ff 25 0d 84 0d 00 	bnd jmp *0xd840d(%rip)        # e66a8 <MPI_Op_free@Base>
+    e29b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e2a0 <memmove@plt>:
+    e2a0:	f3 0f 1e fa          	endbr64 
+    e2a4:	f2 ff 25 05 84 0d 00 	bnd jmp *0xd8405(%rip)        # e66b0 <memmove@GLIBC_2.2.5>
+    e2ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e2b0 <GOMP_atomic_end@plt>:
+    e2b0:	f3 0f 1e fa          	endbr64 
+    e2b4:	f2 ff 25 fd 83 0d 00 	bnd jmp *0xd83fd(%rip)        # e66b8 <GOMP_atomic_end@GOMP_1.0>
+    e2bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e2c0 <_ZNSi7getlineEPclc@plt>:
+    e2c0:	f3 0f 1e fa          	endbr64 
+    e2c4:	f2 ff 25 f5 83 0d 00 	bnd jmp *0xd83f5(%rip)        # e66c0 <_ZNSi7getlineEPclc@GLIBCXX_3.4>
+    e2cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e2d0 <__isoc99_fscanf@plt>:
+    e2d0:	f3 0f 1e fa          	endbr64 
+    e2d4:	f2 ff 25 ed 83 0d 00 	bnd jmp *0xd83ed(%rip)        # e66c8 <__isoc99_fscanf@GLIBC_2.7>
+    e2db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e2e0 <MPI_Graph_neighbors@plt>:
+    e2e0:	f3 0f 1e fa          	endbr64 
+    e2e4:	f2 ff 25 e5 83 0d 00 	bnd jmp *0xd83e5(%rip)        # e66d0 <MPI_Graph_neighbors@Base>
+    e2eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e2f0 <MPI_Grequest_complete@plt>:
+    e2f0:	f3 0f 1e fa          	endbr64 
+    e2f4:	f2 ff 25 dd 83 0d 00 	bnd jmp *0xd83dd(%rip)        # e66d8 <MPI_Grequest_complete@Base>
+    e2fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e300 <_ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv@plt>:
+    e300:	f3 0f 1e fa          	endbr64 
+    e304:	f2 ff 25 d5 83 0d 00 	bnd jmp *0xd83d5(%rip)        # e66e0 <_ZNSt13basic_filebufIcSt11char_traitsIcEE5closeEv@GLIBCXX_3.4>
+    e30b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e310 <MPI_Comm_create@plt>:
+    e310:	f3 0f 1e fa          	endbr64 
+    e314:	f2 ff 25 cd 83 0d 00 	bnd jmp *0xd83cd(%rip)        # e66e8 <MPI_Comm_create@Base>
+    e31b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e320 <MPI_Win_test@plt>:
+    e320:	f3 0f 1e fa          	endbr64 
+    e324:	f2 ff 25 c5 83 0d 00 	bnd jmp *0xd83c5(%rip)        # e66f0 <MPI_Win_test@Base>
+    e32b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e330 <MPI_Scan@plt>:
+    e330:	f3 0f 1e fa          	endbr64 
+    e334:	f2 ff 25 bd 83 0d 00 	bnd jmp *0xd83bd(%rip)        # e66f8 <MPI_Scan@Base>
+    e33b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e340 <close@plt>:
+    e340:	f3 0f 1e fa          	endbr64 
+    e344:	f2 ff 25 b5 83 0d 00 	bnd jmp *0xd83b5(%rip)        # e6700 <close@GLIBC_2.2.5>
+    e34b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e350 <MPI_Graphdims_get@plt>:
+    e350:	f3 0f 1e fa          	endbr64 
+    e354:	f2 ff 25 ad 83 0d 00 	bnd jmp *0xd83ad(%rip)        # e6708 <MPI_Graphdims_get@Base>
+    e35b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e360 <MPI_Test_cancelled@plt>:
+    e360:	f3 0f 1e fa          	endbr64 
+    e364:	f2 ff 25 a5 83 0d 00 	bnd jmp *0xd83a5(%rip)        # e6710 <MPI_Test_cancelled@Base>
+    e36b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e370 <strncmp@plt>:
+    e370:	f3 0f 1e fa          	endbr64 
+    e374:	f2 ff 25 9d 83 0d 00 	bnd jmp *0xd839d(%rip)        # e6718 <strncmp@GLIBC_2.2.5>
+    e37b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e380 <gmtime@plt>:
+    e380:	f3 0f 1e fa          	endbr64 
+    e384:	f2 ff 25 95 83 0d 00 	bnd jmp *0xd8395(%rip)        # e6720 <gmtime@GLIBC_2.2.5>
+    e38b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e390 <MPI_Put@plt>:
+    e390:	f3 0f 1e fa          	endbr64 
+    e394:	f2 ff 25 8d 83 0d 00 	bnd jmp *0xd838d(%rip)        # e6728 <MPI_Put@Base>
+    e39b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e3a0 <__fprintf_chk@plt>:
+    e3a0:	f3 0f 1e fa          	endbr64 
+    e3a4:	f2 ff 25 85 83 0d 00 	bnd jmp *0xd8385(%rip)        # e6730 <__fprintf_chk@GLIBC_2.3.4>
+    e3ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e3b0 <MPI_Errhandler_free@plt>:
+    e3b0:	f3 0f 1e fa          	endbr64 
+    e3b4:	f2 ff 25 7d 83 0d 00 	bnd jmp *0xd837d(%rip)        # e6738 <MPI_Errhandler_free@Base>
+    e3bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e3c0 <MPI_Bsend_init@plt>:
+    e3c0:	f3 0f 1e fa          	endbr64 
+    e3c4:	f2 ff 25 75 83 0d 00 	bnd jmp *0xd8375(%rip)        # e6740 <MPI_Bsend_init@Base>
+    e3cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e3d0 <mkdir@plt>:
+    e3d0:	f3 0f 1e fa          	endbr64 
+    e3d4:	f2 ff 25 6d 83 0d 00 	bnd jmp *0xd836d(%rip)        # e6748 <mkdir@GLIBC_2.2.5>
+    e3db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e3e0 <GOMP_barrier@plt>:
+    e3e0:	f3 0f 1e fa          	endbr64 
+    e3e4:	f2 ff 25 65 83 0d 00 	bnd jmp *0xd8365(%rip)        # e6750 <GOMP_barrier@GOMP_1.0>
+    e3eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e3f0 <MPI_Group_incl@plt>:
+    e3f0:	f3 0f 1e fa          	endbr64 
+    e3f4:	f2 ff 25 5d 83 0d 00 	bnd jmp *0xd835d(%rip)        # e6758 <MPI_Group_incl@Base>
+    e3fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e400 <strtok@plt>:
+    e400:	f3 0f 1e fa          	endbr64 
+    e404:	f2 ff 25 55 83 0d 00 	bnd jmp *0xd8355(%rip)        # e6760 <strtok@GLIBC_2.2.5>
+    e40b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e410 <lseek@plt>:
+    e410:	f3 0f 1e fa          	endbr64 
+    e414:	f2 ff 25 4d 83 0d 00 	bnd jmp *0xd834d(%rip)        # e6768 <lseek@GLIBC_2.2.5>
+    e41b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e420 <__stack_chk_fail@plt>:
+    e420:	f3 0f 1e fa          	endbr64 
+    e424:	f2 ff 25 45 83 0d 00 	bnd jmp *0xd8345(%rip)        # e6770 <__stack_chk_fail@GLIBC_2.4>
+    e42b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e430 <perror@plt>:
+    e430:	f3 0f 1e fa          	endbr64 
+    e434:	f2 ff 25 3d 83 0d 00 	bnd jmp *0xd833d(%rip)        # e6778 <perror@GLIBC_2.2.5>
+    e43b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e440 <MPI_Type_get_attr@plt>:
+    e440:	f3 0f 1e fa          	endbr64 
+    e444:	f2 ff 25 35 83 0d 00 	bnd jmp *0xd8335(%rip)        # e6780 <MPI_Type_get_attr@Base>
+    e44b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e450 <MPI_Group_range_excl@plt>:
+    e450:	f3 0f 1e fa          	endbr64 
+    e454:	f2 ff 25 2d 83 0d 00 	bnd jmp *0xd832d(%rip)        # e6788 <MPI_Group_range_excl@Base>
+    e45b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e460 <MPI_Op_commutative@plt>:
+    e460:	f3 0f 1e fa          	endbr64 
+    e464:	f2 ff 25 25 83 0d 00 	bnd jmp *0xd8325(%rip)        # e6790 <MPI_Op_commutative@Base>
+    e46b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e470 <MPI_Comm_get_attr@plt>:
+    e470:	f3 0f 1e fa          	endbr64 
+    e474:	f2 ff 25 1d 83 0d 00 	bnd jmp *0xd831d(%rip)        # e6798 <MPI_Comm_get_attr@Base>
+    e47b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e480 <memset@plt>:
+    e480:	f3 0f 1e fa          	endbr64 
+    e484:	f2 ff 25 15 83 0d 00 	bnd jmp *0xd8315(%rip)        # e67a0 <memset@GLIBC_2.2.5>
+    e48b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e490 <MPI_Init@plt>:
+    e490:	f3 0f 1e fa          	endbr64 
+    e494:	f2 ff 25 0d 83 0d 00 	bnd jmp *0xd830d(%rip)        # e67a8 <MPI_Init@Base>
+    e49b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e4a0 <_ZNSolsEi@plt>:
+    e4a0:	f3 0f 1e fa          	endbr64 
+    e4a4:	f2 ff 25 05 83 0d 00 	bnd jmp *0xd8305(%rip)        # e67b0 <_ZNSolsEi@GLIBCXX_3.4>
+    e4ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e4b0 <_ZSt16__throw_bad_castv@plt>:
+    e4b0:	f3 0f 1e fa          	endbr64 
+    e4b4:	f2 ff 25 fd 82 0d 00 	bnd jmp *0xd82fd(%rip)        # e67b8 <_ZSt16__throw_bad_castv@GLIBCXX_3.4>
+    e4bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e4c0 <drand48@plt>:
+    e4c0:	f3 0f 1e fa          	endbr64 
+    e4c4:	f2 ff 25 f5 82 0d 00 	bnd jmp *0xd82f5(%rip)        # e67c0 <drand48@GLIBC_2.2.5>
+    e4cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e4d0 <_ZNSi5seekgElSt12_Ios_Seekdir@plt>:
+    e4d0:	f3 0f 1e fa          	endbr64 
+    e4d4:	f2 ff 25 ed 82 0d 00 	bnd jmp *0xd82ed(%rip)        # e67c8 <_ZNSi5seekgElSt12_Ios_Seekdir@GLIBCXX_3.4>
+    e4db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e4e0 <MPI_Reduce_scatter@plt>:
+    e4e0:	f3 0f 1e fa          	endbr64 
+    e4e4:	f2 ff 25 e5 82 0d 00 	bnd jmp *0xd82e5(%rip)        # e67d0 <MPI_Reduce_scatter@Base>
+    e4eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e4f0 <pow@plt>:
+    e4f0:	f3 0f 1e fa          	endbr64 
+    e4f4:	f2 ff 25 dd 82 0d 00 	bnd jmp *0xd82dd(%rip)        # e67d8 <pow@GLIBC_2.29>
+    e4fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e500 <sin@plt>:
+    e500:	f3 0f 1e fa          	endbr64 
+    e504:	f2 ff 25 d5 82 0d 00 	bnd jmp *0xd82d5(%rip)        # e67e0 <sin@GLIBC_2.2.5>
+    e50b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e510 <MPI_Type_get_contents@plt>:
+    e510:	f3 0f 1e fa          	endbr64 
+    e514:	f2 ff 25 cd 82 0d 00 	bnd jmp *0xd82cd(%rip)        # e67e8 <MPI_Type_get_contents@Base>
+    e51b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e520 <MPI_Info_get_valuelen@plt>:
+    e520:	f3 0f 1e fa          	endbr64 
+    e524:	f2 ff 25 c5 82 0d 00 	bnd jmp *0xd82c5(%rip)        # e67f0 <MPI_Info_get_valuelen@Base>
+    e52b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e530 <_ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E@plt>:
+    e530:	f3 0f 1e fa          	endbr64 
+    e534:	f2 ff 25 bd 82 0d 00 	bnd jmp *0xd82bd(%rip)        # e67f8 <_ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E@GLIBCXX_3.4>
+    e53b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e540 <_ZdaPv@plt>:
+    e540:	f3 0f 1e fa          	endbr64 
+    e544:	f2 ff 25 b5 82 0d 00 	bnd jmp *0xd82b5(%rip)        # e6800 <_ZdaPv@GLIBCXX_3.4>
+    e54b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e550 <dspev_@plt>:
+    e550:	f3 0f 1e fa          	endbr64 
+    e554:	f2 ff 25 ad 82 0d 00 	bnd jmp *0xd82ad(%rip)        # e6808 <dspev_@Base>
+    e55b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e560 <_ZNSo9_M_insertIlEERSoT_@plt>:
+    e560:	f3 0f 1e fa          	endbr64 
+    e564:	f2 ff 25 a5 82 0d 00 	bnd jmp *0xd82a5(%rip)        # e6810 <_ZNSo9_M_insertIlEERSoT_@GLIBCXX_3.4.9>
+    e56b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e570 <_ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev@plt>:
+    e570:	f3 0f 1e fa          	endbr64 
+    e574:	f2 ff 25 9d 82 0d 00 	bnd jmp *0xd829d(%rip)        # e6818 <_ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev@GLIBCXX_3.4.21>
+    e57b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e580 <MPI_Irsend@plt>:
+    e580:	f3 0f 1e fa          	endbr64 
+    e584:	f2 ff 25 95 82 0d 00 	bnd jmp *0xd8295(%rip)        # e6820 <MPI_Irsend@Base>
+    e58b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e590 <_ZNKSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEE3strEv@plt>:
+    e590:	f3 0f 1e fa          	endbr64 
+    e594:	f2 ff 25 8d 82 0d 00 	bnd jmp *0xd828d(%rip)        # e6828 <_ZNKSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEE3strEv@GLIBCXX_3.4.21>
+    e59b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e5a0 <MPI_Bcast@plt>:
+    e5a0:	f3 0f 1e fa          	endbr64 
+    e5a4:	f2 ff 25 85 82 0d 00 	bnd jmp *0xd8285(%rip)        # e6830 <MPI_Bcast@Base>
+    e5ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e5b0 <strlen@plt>:
+    e5b0:	f3 0f 1e fa          	endbr64 
+    e5b4:	f2 ff 25 7d 82 0d 00 	bnd jmp *0xd827d(%rip)        # e6838 <strlen@GLIBC_2.2.5>
+    e5bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e5c0 <omp_get_num_threads@plt>:
+    e5c0:	f3 0f 1e fa          	endbr64 
+    e5c4:	f2 ff 25 75 82 0d 00 	bnd jmp *0xd8275(%rip)        # e6840 <omp_get_num_threads@OMP_1.0>
+    e5cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e5d0 <strcpy@plt>:
+    e5d0:	f3 0f 1e fa          	endbr64 
+    e5d4:	f2 ff 25 6d 82 0d 00 	bnd jmp *0xd826d(%rip)        # e6848 <strcpy@GLIBC_2.2.5>
+    e5db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e5e0 <MPI_Pack_external_size@plt>:
+    e5e0:	f3 0f 1e fa          	endbr64 
+    e5e4:	f2 ff 25 65 82 0d 00 	bnd jmp *0xd8265(%rip)        # e6850 <MPI_Pack_external_size@Base>
+    e5eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e5f0 <MPI_Info_free@plt>:
+    e5f0:	f3 0f 1e fa          	endbr64 
+    e5f4:	f2 ff 25 5d 82 0d 00 	bnd jmp *0xd825d(%rip)        # e6858 <MPI_Info_free@Base>
+    e5fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e600 <csqrt@plt>:
+    e600:	f3 0f 1e fa          	endbr64 
+    e604:	f2 ff 25 55 82 0d 00 	bnd jmp *0xd8255(%rip)        # e6860 <csqrt@GLIBC_2.2.5>
+    e60b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e610 <MPI_Sendrecv_replace@plt>:
+    e610:	f3 0f 1e fa          	endbr64 
+    e614:	f2 ff 25 4d 82 0d 00 	bnd jmp *0xd824d(%rip)        # e6868 <MPI_Sendrecv_replace@Base>
+    e61b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e620 <fclose@plt>:
+    e620:	f3 0f 1e fa          	endbr64 
+    e624:	f2 ff 25 45 82 0d 00 	bnd jmp *0xd8245(%rip)        # e6870 <fclose@GLIBC_2.2.5>
+    e62b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e630 <MPI_Info_dup@plt>:
+    e630:	f3 0f 1e fa          	endbr64 
+    e634:	f2 ff 25 3d 82 0d 00 	bnd jmp *0xd823d(%rip)        # e6878 <MPI_Info_dup@Base>
+    e63b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e640 <MPI_Comm_remote_group@plt>:
+    e640:	f3 0f 1e fa          	endbr64 
+    e644:	f2 ff 25 35 82 0d 00 	bnd jmp *0xd8235(%rip)        # e6880 <MPI_Comm_remote_group@Base>
+    e64b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e650 <omp_get_thread_num@plt>:
+    e650:	f3 0f 1e fa          	endbr64 
+    e654:	f2 ff 25 2d 82 0d 00 	bnd jmp *0xd822d(%rip)        # e6888 <omp_get_thread_num@OMP_1.0>
+    e65b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e660 <MPI_Ssend_init@plt>:
+    e660:	f3 0f 1e fa          	endbr64 
+    e664:	f2 ff 25 25 82 0d 00 	bnd jmp *0xd8225(%rip)        # e6890 <MPI_Ssend_init@Base>
+    e66b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e670 <open@plt>:
+    e670:	f3 0f 1e fa          	endbr64 
+    e674:	f2 ff 25 1d 82 0d 00 	bnd jmp *0xd821d(%rip)        # e6898 <open@GLIBC_2.2.5>
+    e67b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e680 <_ZSt28__throw_bad_array_new_lengthv@plt>:
+    e680:	f3 0f 1e fa          	endbr64 
+    e684:	f2 ff 25 15 82 0d 00 	bnd jmp *0xd8215(%rip)        # e68a0 <_ZSt28__throw_bad_array_new_lengthv@GLIBCXX_3.4.29>
+    e68b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e690 <MPI_Alltoallv@plt>:
+    e690:	f3 0f 1e fa          	endbr64 
+    e694:	f2 ff 25 0d 82 0d 00 	bnd jmp *0xd820d(%rip)        # e68a8 <MPI_Alltoallv@Base>
+    e69b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e6a0 <MPI_Win_set_errhandler@plt>:
+    e6a0:	f3 0f 1e fa          	endbr64 
+    e6a4:	f2 ff 25 05 82 0d 00 	bnd jmp *0xd8205(%rip)        # e68b0 <MPI_Win_set_errhandler@Base>
+    e6ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e6b0 <_Znam@plt>:
+    e6b0:	f3 0f 1e fa          	endbr64 
+    e6b4:	f2 ff 25 fd 81 0d 00 	bnd jmp *0xd81fd(%rip)        # e68b8 <_Znam@GLIBCXX_3.4>
+    e6bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e6c0 <MPI_Scatter@plt>:
+    e6c0:	f3 0f 1e fa          	endbr64 
+    e6c4:	f2 ff 25 f5 81 0d 00 	bnd jmp *0xd81f5(%rip)        # e68c0 <MPI_Scatter@Base>
+    e6cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e6d0 <MPI_Win_start@plt>:
+    e6d0:	f3 0f 1e fa          	endbr64 
+    e6d4:	f2 ff 25 ed 81 0d 00 	bnd jmp *0xd81ed(%rip)        # e68c8 <MPI_Win_start@Base>
+    e6db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e6e0 <MPI_Cart_create@plt>:
+    e6e0:	f3 0f 1e fa          	endbr64 
+    e6e4:	f2 ff 25 e5 81 0d 00 	bnd jmp *0xd81e5(%rip)        # e68d0 <MPI_Cart_create@Base>
+    e6eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e6f0 <_ZNKSt5ctypeIcE13_M_widen_initEv@plt>:
+    e6f0:	f3 0f 1e fa          	endbr64 
+    e6f4:	f2 ff 25 dd 81 0d 00 	bnd jmp *0xd81dd(%rip)        # e68d8 <_ZNKSt5ctypeIcE13_M_widen_initEv@GLIBCXX_3.4.11>
+    e6fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e700 <MPI_Comm_set_name@plt>:
+    e700:	f3 0f 1e fa          	endbr64 
+    e704:	f2 ff 25 d5 81 0d 00 	bnd jmp *0xd81d5(%rip)        # e68e0 <MPI_Comm_set_name@Base>
+    e70b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e710 <MPI_Info_set@plt>:
+    e710:	f3 0f 1e fa          	endbr64 
+    e714:	f2 ff 25 cd 81 0d 00 	bnd jmp *0xd81cd(%rip)        # e68e8 <MPI_Info_set@Base>
+    e71b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e720 <sqrt@plt>:
+    e720:	f3 0f 1e fa          	endbr64 
+    e724:	f2 ff 25 c5 81 0d 00 	bnd jmp *0xd81c5(%rip)        # e68f0 <sqrt@GLIBC_2.2.5>
+    e72b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e730 <MPI_Accumulate@plt>:
+    e730:	f3 0f 1e fa          	endbr64 
+    e734:	f2 ff 25 bd 81 0d 00 	bnd jmp *0xd81bd(%rip)        # e68f8 <MPI_Accumulate@Base>
+    e73b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e740 <MPI_Scatterv@plt>:
+    e740:	f3 0f 1e fa          	endbr64 
+    e744:	f2 ff 25 b5 81 0d 00 	bnd jmp *0xd81b5(%rip)        # e6900 <MPI_Scatterv@Base>
+    e74b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e750 <_ZNSo5flushEv@plt>:
+    e750:	f3 0f 1e fa          	endbr64 
+    e754:	f2 ff 25 ad 81 0d 00 	bnd jmp *0xd81ad(%rip)        # e6908 <_ZNSo5flushEv@GLIBCXX_3.4>
+    e75b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e760 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_replaceEmmPKcm@plt>:
+    e760:	f3 0f 1e fa          	endbr64 
+    e764:	f2 ff 25 a5 81 0d 00 	bnd jmp *0xd81a5(%rip)        # e6910 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_replaceEmmPKcm@GLIBCXX_3.4.21>
+    e76b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e770 <MPI_Initialized@plt>:
+    e770:	f3 0f 1e fa          	endbr64 
+    e774:	f2 ff 25 9d 81 0d 00 	bnd jmp *0xd819d(%rip)        # e6918 <MPI_Initialized@Base>
+    e77b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e780 <_ZNSo9_M_insertImEERSoT_@plt>:
+    e780:	f3 0f 1e fa          	endbr64 
+    e784:	f2 ff 25 95 81 0d 00 	bnd jmp *0xd8195(%rip)        # e6920 <_ZNSo9_M_insertImEERSoT_@GLIBCXX_3.4.9>
+    e78b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e790 <MPI_Request_get_status@plt>:
+    e790:	f3 0f 1e fa          	endbr64 
+    e794:	f2 ff 25 8d 81 0d 00 	bnd jmp *0xd818d(%rip)        # e6928 <MPI_Request_get_status@Base>
+    e79b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e7a0 <_ZNSt12__basic_fileIcED1Ev@plt>:
+    e7a0:	f3 0f 1e fa          	endbr64 
+    e7a4:	f2 ff 25 85 81 0d 00 	bnd jmp *0xd8185(%rip)        # e6930 <_ZNSt12__basic_fileIcED1Ev@GLIBCXX_3.4>
+    e7ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e7b0 <MPI_Graph_neighbors_count@plt>:
+    e7b0:	f3 0f 1e fa          	endbr64 
+    e7b4:	f2 ff 25 7d 81 0d 00 	bnd jmp *0xd817d(%rip)        # e6938 <MPI_Graph_neighbors_count@Base>
+    e7bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e7c0 <MPI_Iprobe@plt>:
+    e7c0:	f3 0f 1e fa          	endbr64 
+    e7c4:	f2 ff 25 75 81 0d 00 	bnd jmp *0xd8175(%rip)        # e6940 <MPI_Iprobe@Base>
+    e7cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e7d0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_mutateEmmPKcm@plt>:
+    e7d0:	f3 0f 1e fa          	endbr64 
+    e7d4:	f2 ff 25 6d 81 0d 00 	bnd jmp *0xd816d(%rip)        # e6948 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_mutateEmmPKcm@GLIBCXX_3.4.21>
+    e7db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e7e0 <MPI_Probe@plt>:
+    e7e0:	f3 0f 1e fa          	endbr64 
+    e7e4:	f2 ff 25 65 81 0d 00 	bnd jmp *0xd8165(%rip)        # e6950 <MPI_Probe@Base>
+    e7eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e7f0 <MPI_Type_delete_attr@plt>:
+    e7f0:	f3 0f 1e fa          	endbr64 
+    e7f4:	f2 ff 25 5d 81 0d 00 	bnd jmp *0xd815d(%rip)        # e6958 <MPI_Type_delete_attr@Base>
+    e7fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e800 <tan@plt>:
+    e800:	f3 0f 1e fa          	endbr64 
+    e804:	f2 ff 25 55 81 0d 00 	bnd jmp *0xd8155(%rip)        # e6960 <tan@GLIBC_2.2.5>
+    e80b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e810 <fread@plt>:
+    e810:	f3 0f 1e fa          	endbr64 
+    e814:	f2 ff 25 4d 81 0d 00 	bnd jmp *0xd814d(%rip)        # e6968 <fread@GLIBC_2.2.5>
+    e81b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e820 <MPI_Allgatherv@plt>:
+    e820:	f3 0f 1e fa          	endbr64 
+    e824:	f2 ff 25 45 81 0d 00 	bnd jmp *0xd8145(%rip)        # e6970 <MPI_Allgatherv@Base>
+    e82b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e830 <MPI_Issend@plt>:
+    e830:	f3 0f 1e fa          	endbr64 
+    e834:	f2 ff 25 3d 81 0d 00 	bnd jmp *0xd813d(%rip)        # e6978 <MPI_Issend@Base>
+    e83b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e840 <__muldc3@plt>:
+    e840:	f3 0f 1e fa          	endbr64 
+    e844:	f2 ff 25 35 81 0d 00 	bnd jmp *0xd8135(%rip)        # e6980 <__muldc3@GCC_4.0.0>
+    e84b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e850 <MPI_Comm_disconnect@plt>:
+    e850:	f3 0f 1e fa          	endbr64 
+    e854:	f2 ff 25 2d 81 0d 00 	bnd jmp *0xd812d(%rip)        # e6988 <MPI_Comm_disconnect@Base>
+    e85b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e860 <_ZNSo3putEc@plt>:
+    e860:	f3 0f 1e fa          	endbr64 
+    e864:	f2 ff 25 25 81 0d 00 	bnd jmp *0xd8125(%rip)        # e6990 <_ZNSo3putEc@GLIBCXX_3.4>
+    e86b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e870 <MPI_Win_set_attr@plt>:
+    e870:	f3 0f 1e fa          	endbr64 
+    e874:	f2 ff 25 1d 81 0d 00 	bnd jmp *0xd811d(%rip)        # e6998 <MPI_Win_set_attr@Base>
+    e87b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e880 <MPI_Info_get@plt>:
+    e880:	f3 0f 1e fa          	endbr64 
+    e884:	f2 ff 25 15 81 0d 00 	bnd jmp *0xd8115(%rip)        # e69a0 <MPI_Info_get@Base>
+    e88b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e890 <MPI_Comm_group@plt>:
+    e890:	f3 0f 1e fa          	endbr64 
+    e894:	f2 ff 25 0d 81 0d 00 	bnd jmp *0xd810d(%rip)        # e69a8 <MPI_Comm_group@Base>
+    e89b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e8a0 <cabs@plt>:
+    e8a0:	f3 0f 1e fa          	endbr64 
+    e8a4:	f2 ff 25 05 81 0d 00 	bnd jmp *0xd8105(%rip)        # e69b0 <cabs@GLIBC_2.2.5>
+    e8ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e8b0 <_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc@plt>:
+    e8b0:	f3 0f 1e fa          	endbr64 
+    e8b4:	f2 ff 25 fd 80 0d 00 	bnd jmp *0xd80fd(%rip)        # e69b8 <_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc@GLIBCXX_3.4>
+    e8bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e8c0 <MPI_Cancel@plt>:
+    e8c0:	f3 0f 1e fa          	endbr64 
+    e8c4:	f2 ff 25 f5 80 0d 00 	bnd jmp *0xd80f5(%rip)        # e69c0 <MPI_Cancel@Base>
+    e8cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e8d0 <MPI_Cart_sub@plt>:
+    e8d0:	f3 0f 1e fa          	endbr64 
+    e8d4:	f2 ff 25 ed 80 0d 00 	bnd jmp *0xd80ed(%rip)        # e69c8 <MPI_Cart_sub@Base>
+    e8db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e8e0 <MPI_Unpack_external@plt>:
+    e8e0:	f3 0f 1e fa          	endbr64 
+    e8e4:	f2 ff 25 e5 80 0d 00 	bnd jmp *0xd80e5(%rip)        # e69d0 <MPI_Unpack_external@Base>
+    e8eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e8f0 <MPI_Comm_split@plt>:
+    e8f0:	f3 0f 1e fa          	endbr64 
+    e8f4:	f2 ff 25 dd 80 0d 00 	bnd jmp *0xd80dd(%rip)        # e69d8 <MPI_Comm_split@Base>
+    e8fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e900 <MPI_Win_wait@plt>:
+    e900:	f3 0f 1e fa          	endbr64 
+    e904:	f2 ff 25 d5 80 0d 00 	bnd jmp *0xd80d5(%rip)        # e69e0 <MPI_Win_wait@Base>
+    e90b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e910 <_ZSt20__throw_length_errorPKc@plt>:
+    e910:	f3 0f 1e fa          	endbr64 
+    e914:	f2 ff 25 cd 80 0d 00 	bnd jmp *0xd80cd(%rip)        # e69e8 <_ZSt20__throw_length_errorPKc@GLIBCXX_3.4>
+    e91b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e920 <MPI_Comm_get_errhandler@plt>:
+    e920:	f3 0f 1e fa          	endbr64 
+    e924:	f2 ff 25 c5 80 0d 00 	bnd jmp *0xd80c5(%rip)        # e69f0 <MPI_Comm_get_errhandler@Base>
+    e92b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e930 <isprint@plt>:
+    e930:	f3 0f 1e fa          	endbr64 
+    e934:	f2 ff 25 bd 80 0d 00 	bnd jmp *0xd80bd(%rip)        # e69f8 <isprint@GLIBC_2.2.5>
+    e93b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e940 <fgets@plt>:
+    e940:	f3 0f 1e fa          	endbr64 
+    e944:	f2 ff 25 b5 80 0d 00 	bnd jmp *0xd80b5(%rip)        # e6a00 <fgets@GLIBC_2.2.5>
+    e94b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e950 <MPI_Send@plt>:
+    e950:	f3 0f 1e fa          	endbr64 
+    e954:	f2 ff 25 ad 80 0d 00 	bnd jmp *0xd80ad(%rip)        # e6a08 <MPI_Send@Base>
+    e95b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e960 <MPI_Win_complete@plt>:
+    e960:	f3 0f 1e fa          	endbr64 
+    e964:	f2 ff 25 a5 80 0d 00 	bnd jmp *0xd80a5(%rip)        # e6a10 <MPI_Win_complete@Base>
+    e96b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e970 <MPI_Type_size@plt>:
+    e970:	f3 0f 1e fa          	endbr64 
+    e974:	f2 ff 25 9d 80 0d 00 	bnd jmp *0xd809d(%rip)        # e6a18 <MPI_Type_size@Base>
+    e97b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e980 <MPI_Graph_map@plt>:
+    e980:	f3 0f 1e fa          	endbr64 
+    e984:	f2 ff 25 95 80 0d 00 	bnd jmp *0xd8095(%rip)        # e6a20 <MPI_Graph_map@Base>
+    e98b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e990 <_Unwind_Resume@plt>:
+    e990:	f3 0f 1e fa          	endbr64 
+    e994:	f2 ff 25 8d 80 0d 00 	bnd jmp *0xd808d(%rip)        # e6a28 <_Unwind_Resume@GCC_3.0>
+    e99b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e9a0 <MPI_Allreduce@plt>:
+    e9a0:	f3 0f 1e fa          	endbr64 
+    e9a4:	f2 ff 25 85 80 0d 00 	bnd jmp *0xd8085(%rip)        # e6a30 <MPI_Allreduce@Base>
+    e9ab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e9b0 <MPI_Comm_remote_size@plt>:
+    e9b0:	f3 0f 1e fa          	endbr64 
+    e9b4:	f2 ff 25 7d 80 0d 00 	bnd jmp *0xd807d(%rip)        # e6a38 <MPI_Comm_remote_size@Base>
+    e9bb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e9c0 <MPI_Reduce_local@plt>:
+    e9c0:	f3 0f 1e fa          	endbr64 
+    e9c4:	f2 ff 25 75 80 0d 00 	bnd jmp *0xd8075(%rip)        # e6a40 <MPI_Reduce_local@Base>
+    e9cb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e9d0 <exit@plt>:
+    e9d0:	f3 0f 1e fa          	endbr64 
+    e9d4:	f2 ff 25 6d 80 0d 00 	bnd jmp *0xd806d(%rip)        # e6a48 <exit@GLIBC_2.2.5>
+    e9db:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e9e0 <MPI_Info_delete@plt>:
+    e9e0:	f3 0f 1e fa          	endbr64 
+    e9e4:	f2 ff 25 65 80 0d 00 	bnd jmp *0xd8065(%rip)        # e6a50 <MPI_Info_delete@Base>
+    e9eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000e9f0 <MPI_Send_init@plt>:
+    e9f0:	f3 0f 1e fa          	endbr64 
+    e9f4:	f2 ff 25 5d 80 0d 00 	bnd jmp *0xd805d(%rip)        # e6a58 <MPI_Send_init@Base>
+    e9fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea00 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm@plt>:
+    ea00:	f3 0f 1e fa          	endbr64 
+    ea04:	f2 ff 25 55 80 0d 00 	bnd jmp *0xd8055(%rip)        # e6a60 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERmm@GLIBCXX_3.4.21>
+    ea0b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea10 <MPI_Exscan@plt>:
+    ea10:	f3 0f 1e fa          	endbr64 
+    ea14:	f2 ff 25 4d 80 0d 00 	bnd jmp *0xd804d(%rip)        # e6a68 <MPI_Exscan@Base>
+    ea1b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea20 <MPI_Comm_set_errhandler@plt>:
+    ea20:	f3 0f 1e fa          	endbr64 
+    ea24:	f2 ff 25 45 80 0d 00 	bnd jmp *0xd8045(%rip)        # e6a70 <MPI_Comm_set_errhandler@Base>
+    ea2b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea30 <MPI_Status_set_cancelled@plt>:
+    ea30:	f3 0f 1e fa          	endbr64 
+    ea34:	f2 ff 25 3d 80 0d 00 	bnd jmp *0xd803d(%rip)        # e6a78 <MPI_Status_set_cancelled@Base>
+    ea3b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea40 <MPI_Rsend@plt>:
+    ea40:	f3 0f 1e fa          	endbr64 
+    ea44:	f2 ff 25 35 80 0d 00 	bnd jmp *0xd8035(%rip)        # e6a80 <MPI_Rsend@Base>
+    ea4b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea50 <_ZNSt8ios_baseD2Ev@plt>:
+    ea50:	f3 0f 1e fa          	endbr64 
+    ea54:	f2 ff 25 2d 80 0d 00 	bnd jmp *0xd802d(%rip)        # e6a88 <_ZNSt8ios_baseD2Ev@GLIBCXX_3.4>
+    ea5b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea60 <MPI_Win_get_group@plt>:
+    ea60:	f3 0f 1e fa          	endbr64 
+    ea64:	f2 ff 25 25 80 0d 00 	bnd jmp *0xd8025(%rip)        # e6a90 <MPI_Win_get_group@Base>
+    ea6b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea70 <MPI_Type_get_true_extent@plt>:
+    ea70:	f3 0f 1e fa          	endbr64 
+    ea74:	f2 ff 25 1d 80 0d 00 	bnd jmp *0xd801d(%rip)        # e6a98 <MPI_Type_get_true_extent@Base>
+    ea7b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea80 <MPI_Bsend@plt>:
+    ea80:	f3 0f 1e fa          	endbr64 
+    ea84:	f2 ff 25 15 80 0d 00 	bnd jmp *0xd8015(%rip)        # e6aa0 <MPI_Bsend@Base>
+    ea8b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ea90 <MPI_Get@plt>:
+    ea90:	f3 0f 1e fa          	endbr64 
+    ea94:	f2 ff 25 0d 80 0d 00 	bnd jmp *0xd800d(%rip)        # e6aa8 <MPI_Get@Base>
+    ea9b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eaa0 <MPI_Cartdim_get@plt>:
+    eaa0:	f3 0f 1e fa          	endbr64 
+    eaa4:	f2 ff 25 05 80 0d 00 	bnd jmp *0xd8005(%rip)        # e6ab0 <MPI_Cartdim_get@Base>
+    eaab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eab0 <MPI_Irecv@plt>:
+    eab0:	f3 0f 1e fa          	endbr64 
+    eab4:	f2 ff 25 fd 7f 0d 00 	bnd jmp *0xd7ffd(%rip)        # e6ab8 <MPI_Irecv@Base>
+    eabb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eac0 <time@plt>:
+    eac0:	f3 0f 1e fa          	endbr64 
+    eac4:	f2 ff 25 f5 7f 0d 00 	bnd jmp *0xd7ff5(%rip)        # e6ac0 <time@GLIBC_2.2.5>
+    eacb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ead0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcm@plt>:
+    ead0:	f3 0f 1e fa          	endbr64 
+    ead4:	f2 ff 25 ed 7f 0d 00 	bnd jmp *0xd7fed(%rip)        # e6ac8 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcm@GLIBCXX_3.4.21>
+    eadb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eae0 <MPI_Win_lock@plt>:
+    eae0:	f3 0f 1e fa          	endbr64 
+    eae4:	f2 ff 25 e5 7f 0d 00 	bnd jmp *0xd7fe5(%rip)        # e6ad0 <MPI_Win_lock@Base>
+    eaeb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eaf0 <MPI_Type_contiguous@plt>:
+    eaf0:	f3 0f 1e fa          	endbr64 
+    eaf4:	f2 ff 25 dd 7f 0d 00 	bnd jmp *0xd7fdd(%rip)        # e6ad8 <MPI_Type_contiguous@Base>
+    eafb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb00 <MPI_Cart_coords@plt>:
+    eb00:	f3 0f 1e fa          	endbr64 
+    eb04:	f2 ff 25 d5 7f 0d 00 	bnd jmp *0xd7fd5(%rip)        # e6ae0 <MPI_Cart_coords@Base>
+    eb0b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb10 <MPI_Recv@plt>:
+    eb10:	f3 0f 1e fa          	endbr64 
+    eb14:	f2 ff 25 cd 7f 0d 00 	bnd jmp *0xd7fcd(%rip)        # e6ae8 <MPI_Recv@Base>
+    eb1b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb20 <MPI_Type_create_indexed_block@plt>:
+    eb20:	f3 0f 1e fa          	endbr64 
+    eb24:	f2 ff 25 c5 7f 0d 00 	bnd jmp *0xd7fc5(%rip)        # e6af0 <MPI_Type_create_indexed_block@Base>
+    eb2b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb30 <MPI_Win_fence@plt>:
+    eb30:	f3 0f 1e fa          	endbr64 
+    eb34:	f2 ff 25 bd 7f 0d 00 	bnd jmp *0xd7fbd(%rip)        # e6af8 <MPI_Win_fence@Base>
+    eb3b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb40 <read@plt>:
+    eb40:	f3 0f 1e fa          	endbr64 
+    eb44:	f2 ff 25 b5 7f 0d 00 	bnd jmp *0xd7fb5(%rip)        # e6b00 <read@GLIBC_2.2.5>
+    eb4b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb50 <MPI_Comm_free@plt>:
+    eb50:	f3 0f 1e fa          	endbr64 
+    eb54:	f2 ff 25 ad 7f 0d 00 	bnd jmp *0xd7fad(%rip)        # e6b08 <MPI_Comm_free@Base>
+    eb5b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb60 <_ZNSo9_M_insertIdEERSoT_@plt>:
+    eb60:	f3 0f 1e fa          	endbr64 
+    eb64:	f2 ff 25 a5 7f 0d 00 	bnd jmp *0xd7fa5(%rip)        # e6b10 <_ZNSo9_M_insertIdEERSoT_@GLIBCXX_3.4.9>
+    eb6b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb70 <__cxa_end_catch@plt>:
+    eb70:	f3 0f 1e fa          	endbr64 
+    eb74:	f2 ff 25 9d 7f 0d 00 	bnd jmp *0xd7f9d(%rip)        # e6b18 <__cxa_end_catch@CXXABI_1.3>
+    eb7b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb80 <MPI_Type_get_extent@plt>:
+    eb80:	f3 0f 1e fa          	endbr64 
+    eb84:	f2 ff 25 95 7f 0d 00 	bnd jmp *0xd7f95(%rip)        # e6b20 <MPI_Type_get_extent@Base>
+    eb8b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eb90 <_ZNSt14basic_ofstreamIcSt11char_traitsIcEED1Ev@plt>:
+    eb90:	f3 0f 1e fa          	endbr64 
+    eb94:	f2 ff 25 8d 7f 0d 00 	bnd jmp *0xd7f8d(%rip)        # e6b28 <_ZNSt14basic_ofstreamIcSt11char_traitsIcEED1Ev@GLIBCXX_3.4>
+    eb9b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000eba0 <_ZNSt6localeC1Ev@plt>:
+    eba0:	f3 0f 1e fa          	endbr64 
+    eba4:	f2 ff 25 85 7f 0d 00 	bnd jmp *0xd7f85(%rip)        # e6b30 <_ZNSt6localeC1Ev@GLIBCXX_3.4>
+    ebab:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ebb0 <MPI_Type_dup@plt>:
+    ebb0:	f3 0f 1e fa          	endbr64 
+    ebb4:	f2 ff 25 7d 7f 0d 00 	bnd jmp *0xd7f7d(%rip)        # e6b38 <MPI_Type_dup@Base>
+    ebbb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ebc0 <MPI_Group_rank@plt>:
+    ebc0:	f3 0f 1e fa          	endbr64 
+    ebc4:	f2 ff 25 75 7f 0d 00 	bnd jmp *0xd7f75(%rip)        # e6b40 <MPI_Group_rank@Base>
+    ebcb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ebd0 <MPI_Reduce@plt>:
+    ebd0:	f3 0f 1e fa          	endbr64 
+    ebd4:	f2 ff 25 6d 7f 0d 00 	bnd jmp *0xd7f6d(%rip)        # e6b48 <MPI_Reduce@Base>
+    ebdb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ebe0 <MPI_Pack@plt>:
+    ebe0:	f3 0f 1e fa          	endbr64 
+    ebe4:	f2 ff 25 65 7f 0d 00 	bnd jmp *0xd7f65(%rip)        # e6b50 <MPI_Pack@Base>
+    ebeb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ebf0 <__cxa_rethrow@plt>:
+    ebf0:	f3 0f 1e fa          	endbr64 
+    ebf4:	f2 ff 25 5d 7f 0d 00 	bnd jmp *0xd7f5d(%rip)        # e6b58 <__cxa_rethrow@CXXABI_1.3>
+    ebfb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ec00 <MPI_Cart_rank@plt>:
+    ec00:	f3 0f 1e fa          	endbr64 
+    ec04:	f2 ff 25 55 7f 0d 00 	bnd jmp *0xd7f55(%rip)        # e6b60 <MPI_Cart_rank@Base>
+    ec0b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ec10 <__cxa_throw_bad_array_new_length@plt>:
+    ec10:	f3 0f 1e fa          	endbr64 
+    ec14:	f2 ff 25 4d 7f 0d 00 	bnd jmp *0xd7f4d(%rip)        # e6b68 <__cxa_throw_bad_array_new_length@CXXABI_1.3.8>
+    ec1b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ec20 <MPI_Gatherv@plt>:
+    ec20:	f3 0f 1e fa          	endbr64 
+    ec24:	f2 ff 25 45 7f 0d 00 	bnd jmp *0xd7f45(%rip)        # e6b70 <MPI_Gatherv@Base>
+    ec2b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+000000000000ec30 <MPI_Comm_delete_attr@plt>:
+    ec30:	f3 0f 1e fa          	endbr64 
